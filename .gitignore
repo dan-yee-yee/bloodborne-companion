@@ -1,3 +1,6 @@
+# Game folder path saved by setup.sh
+.game_dir
+
 # OS / editor
 .DS_Store
 .vscode/

@@ -5,6 +5,7 @@
 # Env: BB_GAME_DIR, BB_FPS_LIMIT (default 30), BB_VOLUME (default 1).
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$HERE/bloodborne_mac_port" || exit 1
+[ -z "${BB_GAME_DIR:-}" ] && [ -f "$HERE/.game_dir" ] && BB_GAME_DIR=$(cat "$HERE/.game_dir")   # saved by setup.sh
 restart=0
 for a in "$@"; do case $a in --restart) restart=1;; *) echo "unknown option $a"; exit 1;; esac; done
 if pgrep -x bb-probe >/dev/null; then

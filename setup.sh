@@ -1,13 +1,14 @@
 #!/bin/bash
-# One-time setup. Safe to run again.
+# One-time setup. Safe to run again. Anything missing is installed after you say yes.
 #   ./setup.sh [--dry-run] [--skip-port] [--skip-models] [--skip-helpers]
-# Env: BB_GAME_DIR = your decrypted Bloodborne 1.09 folder (default ~/Bloodborne/CUSA03173).
+# Env: BB_GAME_DIR = your decrypted Bloodborne 1.09 folder (else you are asked, default ~/Bloodborne/CUSA03173).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT"
 PORT="$ROOT/bloodborne_mac_port"
-GAME="${BB_GAME_DIR:-$HOME/Bloodborne/CUSA03173}"
+GAME="${BB_GAME_DIR:-$(cat .game_dir 2>/dev/null || echo "$HOME/Bloodborne/CUSA03173")}"
 BREW_FORMULAE="cmake ninja nasm glslang pkgconf boost cryptopp"
+export PYTHONDONTWRITEBYTECODE=1
 
 DRY=0; DO_PORT=1; DO_MODELS=1; DO_HELPERS=1
 for a in "$@"; do
@@ -23,37 +24,103 @@ done
 
 step() { echo; echo "== $*"; }
 run() { if [ "$DRY" = 1 ]; then echo "+ $*"; else "$@"; fi; }
+ask() { local a; printf '%s [y/N] ' "$1"; read -r a || a=n; [[ $a == [yY]* ]]; }
+fail() { echo "$*" >&2; exit 2; }
+
+missing=0
+# ensure NAME CHECK INSTALL [SHOWN]: if CHECK fails, offer to run INSTALL (SHOWN = what the user sees)
+ensure() {
+  local name="$1" check="$2" install="$3" shown="${4:-$3}"
+  if eval "$check" >/dev/null 2>&1; then echo "ok: $name"; return 0; fi
+  echo "missing: $name"
+  if [ "$DRY" = 1 ]; then echo "  would ask to run: $shown"; return 0; fi
+  if ask "  Install now? ($shown)"; then
+    eval "$install" || true
+    if eval "$check" >/dev/null 2>&1; then echo "ok: $name"; return 0; fi
+  fi
+  echo "  still missing. Run: $shown"
+  missing=1
+}
+
+install_clt() {
+  xcode-select --install || true
+  echo "Finish the installer window, then press Enter."
+  read -r _ || true
+}
+load_brew() { if ! command -v brew >/dev/null && [ -x /opt/homebrew/bin/brew ]; then eval "$(/opt/homebrew/bin/brew shellenv)"; fi; }
+find_python() {
+  local p
+  for p in python3.13 python3.12 python3.11 python3; do
+    if command -v "$p" >/dev/null && "$p" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then echo "$p"; return 0; fi
+  done
+  return 1
+}
 
 step "Checking requirements"
-missing=0
-need() { echo "missing: $1"; echo "  fix: $2"; missing=1; }
-[ "$(uname -m)" = arm64 ] || need "Apple Silicon Mac" "this project does not run on Intel Macs"
-{ xcode-select -p >/dev/null 2>&1 && command -v swiftc >/dev/null; } || need "Xcode command line tools" "xcode-select --install"
-[ -f "$GAME/eboot.bin" ] || need "game files in $GAME" "set BB_GAME_DIR to your own decrypted Bloodborne 1.09 folder"
-PY=""
-for p in python3.13 python3.12 python3.11 python3; do
-  if command -v $p >/dev/null && $p -c 'import sys; sys.exit(sys.version_info < (3, 11))'; then PY=$p; break; fi
-done
-[ -n "$PY" ] || need "Python 3.11 or newer" "brew install python@3.13"
+[ "$(uname -m)" = arm64 ] || fail "This project needs an Apple Silicon Mac."
+load_brew
+ensure "Xcode command line tools" 'xcode-select -p && command -v swiftc' install_clt "xcode-select --install"
 if [ "$DO_PORT" = 1 ]; then
-  arch -x86_64 /usr/bin/true >/dev/null 2>&1 || need "Rosetta 2" "softwareupdate --install-rosetta"
-  if command -v brew >/dev/null; then
-    for f in $BREW_FORMULAE; do brew list --formula "$f" >/dev/null 2>&1 || need "$f" "brew install $f"; done
+  ensure "Rosetta 2" 'arch -x86_64 /usr/bin/true' 'softwareupdate --install-rosetta' "softwareupdate --install-rosetta"
+fi
+if [ "$DO_PORT" = 1 ] || ! find_python >/dev/null; then
+  ensure "Homebrew" 'load_brew; command -v brew' \
+    '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"' \
+    "the installer from https://brew.sh"
+fi
+if [ "$DO_PORT" = 1 ] && command -v brew >/dev/null; then
+  need=""
+  for f in $BREW_FORMULAE; do brew list --formula "$f" >/dev/null 2>&1 || need="$need $f"; done
+  need="${need# }"
+  if [ -n "$need" ]; then
+    ensure "build tools ($need)" "brew list --formula $need" "brew install $need"
   else
-    need "Homebrew" "https://brew.sh"
+    echo "ok: build tools"
   fi
 fi
-if [ "$missing" = 1 ]; then
-  [ "$DRY" = 1 ] || { echo; echo "Fix the above, then run ./setup.sh again."; exit 2; }
-else
-  echo "all found"
-fi
+ensure "Python 3.11 or newer" find_python "brew install python@3.13"
+[ "$missing" = 0 ] || fail "Fix the above, then run ./setup.sh again."
+PY="$(find_python || echo python3)"
 
 step "Port source (submodule)"
 run git submodule update --init --recursive
 
+step "Game folder"
+if [ "$DRY" != 1 ] && [ ! -f "$GAME/eboot.bin" ]; then
+  echo "No game found in $GAME"
+  printf 'Path to your decrypted CUSA03173 folder (you can drag it here): '
+  answer=""
+  read answer || true   # no -r: a dragged path escapes spaces with backslashes
+  answer="${answer/#\~/$HOME}"
+  [ -z "$answer" ] || GAME="${answer%/}"
+fi
+if [ ! -f "$GAME/eboot.bin" ]; then
+  [ "$DRY" = 1 ] || fail "No eboot.bin in $GAME. This needs your own decrypted Bloodborne with the 1.09 update."
+  echo "missing: game files in $GAME"
+elif [ -f "$PORT/scripts/game_check.py" ]; then
+  result="$("$PY" "$PORT/scripts/game_check.py" "$GAME" 2>&1)" || fail "${result:-game check failed}"
+  echo "ok: CUSA03173 1.09 in $GAME"
+  [ "$DRY" = 1 ] || printf '%s\n' "$GAME" > .game_dir   # tools/launch_game.sh reads this
+fi
+
+step "Screen Recording permission (menu tools read the game window)"
+can_capture() { swift -e 'import CoreGraphics; import Foundation; exit(CGPreflightScreenCaptureAccess() ? 0 : 1)' >/dev/null 2>&1; }
+CAPTURE_NOTE=""
+if can_capture; then
+  echo "ok: allowed for this terminal"
+elif [ "$DRY" = 1 ]; then
+  echo "missing: would ask macOS for it and open System Settings"
+else
+  echo "Asking macOS for it: turn on your terminal app in the window that opens."
+  swift -e 'import CoreGraphics; _ = CGRequestScreenCaptureAccess()' || true
+  open "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture" || true
+  printf 'Press Enter when done.'
+  read -r _ || true
+  CAPTURE_NOTE="Quit and reopen your terminal so Screen Recording takes effect."
+fi
+
 step "Python packages"
-[ -x .venv/bin/python ] || run "${PY:-python3}" -m venv .venv
+[ -x .venv/bin/python ] || run "$PY" -m venv .venv
 run .venv/bin/python -m pip install -r requirements.txt
 
 if [ "$DO_HELPERS" = 1 ]; then
@@ -82,4 +149,5 @@ if [ "$DO_PORT" = 1 ]; then
 fi
 
 step "Done"
-echo "Next: README.md, 'Run'. Grant your terminal Screen Recording in System Settings > Privacy & Security."
+[ -z "$CAPTURE_NOTE" ] || echo "$CAPTURE_NOTE"
+echo "Next: README.md, 'Run'."

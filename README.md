@@ -19,15 +19,14 @@ can end up in your save.
 ```
 git clone --recurse-submodules <this repo> bloodborne-companion
 cd bloodborne-companion
-export BB_GAME_DIR=/path/to/CUSA03173   # not needed if it is ~/Bloodborne/CUSA03173
 ./setup.sh
 ```
 
-`setup.sh` tells you what is missing, then installs the Python packages, the memory helpers, the
-screen reader and the models, and builds the port. `./setup.sh --dry-run` shows the steps first.
-
-Then allow your terminal under System Settings > Privacy & Security > Screen Recording. The tools
-capture only the game window, to read menus and prompts.
+`setup.sh` offers to install what is missing (Xcode tools, Rosetta 2, Homebrew, build tools,
+Python), asks where your game folder is, asks for Screen Recording permission (the tools capture
+only the game window, to read menus and prompts), then installs the Python packages, the memory
+helpers, the screen reader and the models, and builds the port. `./setup.sh --dry-run` shows the
+steps first.
 
 ## Run
 
