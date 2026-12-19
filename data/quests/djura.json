@@ -1,0 +1,118 @@
+{
+  "id": "djura",
+  "name": "Retired Hunter Djura",
+  "aliases": [
+    "djura",
+    "old yharnam hunter",
+    "powder keg",
+    "powder keg hunter badge",
+    "gatling gun"
+  ],
+  "category": "npc",
+  "giver": "Djura (tower in Old Yharnam)",
+  "summary": "He guards the beasts of Old Yharnam with a Gatling gun. Reach him from behind without harming beasts near him and he gives you his badge.",
+  "reward": [
+    "Powder Keg Hunter Badge",
+    "Brush Off Dust gesture"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m23 12300700-12300705; talk 230323.",
+  "failure_rules": [
+    "Coming from the front (Old Yharnam lamp) he shoots at you and is hostile when you climb up.",
+    "Once he is your friend, killing a beast near the tower or hitting him makes him hostile."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Reach him from behind",
+      "area": "Old Yharnam",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "djura_state_dead"
+        ]
+      },
+      "text": "Defeat the Blood-starved Beast, get into the Hypogean Gaol (killed by a Snatcher, or later through Yahar'gul), defeat Darkbeast Paarl and open the door behind its arena: it leads to the foot of Djura's tower. Climb the ladder. You can also just run past the gunfire and climb, but then he fights.",
+      "goal": {
+        "place": "Djura (top of the clock tower, Old Yharnam)",
+        "map": "m23_00_00_00",
+        "packed_map": "0x17000000",
+        "pos": [
+          15.4,
+          -53.9,
+          -63.2
+        ],
+        "source": "MSB character 2300710 (talk 230323)",
+        "warp_lamp": "Graveyard of the Darkbeast"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Defeat Darkbeast Paarl (opens the back way)",
+          "flag": "boss_darkbeast_paarl",
+          "optional": true
+        },
+        {
+          "id": "s1.b",
+          "text": "Talk to him peacefully",
+          "any_flag": [
+            "djura_talk_back",
+            "djura_state_friendly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Promise to spare the beasts",
+      "area": "Old Yharnam",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "djura_state_dead"
+        ]
+      },
+      "text": "Answer that you will spare the beasts of Old Yharnam. He gives you the badge at once.",
+      "goal": {
+        "place": "Djura (top of the clock tower, Old Yharnam)",
+        "map": "m23_00_00_00",
+        "packed_map": "0x17000000",
+        "pos": [
+          15.4,
+          -53.9,
+          -63.2
+        ],
+        "source": "MSB character 2300710 (talk 230323)",
+        "warp_lamp": "Graveyard of the Darkbeast"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Promise to spare the beasts",
+          "flag": "djura_talk_spare"
+        },
+        {
+          "id": "s2.b",
+          "text": "Powder Keg Hunter Badge",
+          "any_flag": [
+            "djura_gift_badge",
+            "djura_badge_looted"
+          ]
+        },
+        {
+          "id": "s2.c",
+          "text": "'Brush Off Dust' gesture",
+          "flag": "djura_gesture_dust",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "djura_state_dead"
+      ],
+      "text": "Djura is dead (his body still holds the Powder Keg Hunter Badge)"
+    }
+  ]
+}

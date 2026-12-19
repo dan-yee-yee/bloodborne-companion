@@ -1,0 +1,172 @@
+{
+  "id": "umbilical-cords",
+  "name": "One Third of Umbilical Cord",
+  "aliases": [
+    "umbilical cord",
+    "umbilical cords",
+    "cords",
+    "third umbilical cord",
+    "one third of umbilical cord",
+    "secret ending",
+    "moon presence",
+    "childhood's beginning"
+  ],
+  "category": "main",
+  "giver": "none (items found in the world)",
+  "summary": "Four cords exist, three are needed. Use three of them before Gehrman dies to fight the Moon Presence and see the third ending.",
+  "reward": [
+    "+3 Insight per cord",
+    "Moon Presence fight",
+    "Childhood's Beginning ending"
+  ],
+  "source": "Fextralife wiki One Third of Umbilical Cord (logic and locations only). Scripts: gift/pickup flags from gifts.txt and drops.txt (m21_01 12110301, m24_01 50000805 and 50001205, m26 12601800), counter from common 9905/9909 (flag 9900), Gehrman branch from m21_00 12100000, 12100002, 12101852. Positions from drops.txt, lamp_positions.json, boss_standpoints.json.",
+  "failure_rules": [
+    "You need three of the four; each can be taken once per playthrough.",
+    "A cord only counts when you USE it from the inventory. Use them any time before Gehrman is dead.",
+    "Iosefka's clinic: kill the impostor only after Rom (blood moon).",
+    "Arianna: send her to Oedon Chapel before Rom, and keep Adella from killing her."
+  ],
+  "_note_flags": "cords_three_used (9900) is set by the game's common event 9909 when its counter (event 9905) reaches 3 used cords. The single cords use their item lot pickup flags.",
+  "steps": [
+    {
+      "id": "u1",
+      "name": "Cord of the Abandoned Old Workshop",
+      "area": "Abandoned Old Workshop",
+      "missable": false,
+      "optional": true,
+      "text": "After the Blood-starved Beast, open the right door at the Cathedral Ward lamp, take the lift up and cross the bridge. Do not enter the next tower: walk around its right side, drop down and enter the dark tower. Drop from beam to beam to the door halfway down. The cord lies on the altar inside the old workshop.",
+      "goal": {
+        "place": "Altar in the Abandoned Old Workshop",
+        "map": "m21_01_00_00",
+        "packed_map": "0x15010000",
+        "pos": [
+          136.2,
+          -19.2,
+          139.8
+        ],
+        "source": "MSB object 2111101 (event m21_01 12110301)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "u1.a",
+          "text": "Take the cord from the altar",
+          "flag": "cord_old_workshop_looted"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Cord of the impostor Iosefka",
+      "area": "Central Yharnam",
+      "missable": true,
+      "optional": true,
+      "text": "After Rom, enter the clinic from the back: in the Forbidden Woods, from the lamp go through the cave with the poison swamp and the giants, climb the long ladders to the clinic graveyard, go in through the broken window and upstairs. She lies on the table. Kill her and take the umbilical cord.",
+      "goal": {
+        "place": "Iosefka's clinic, upstairs room (back entrance from the Forbidden Woods)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -272.7,
+          -29.4,
+          173.3
+        ],
+        "source": "MSB character 2410711 (talk 241334)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "missed": {
+        "any_flag": [
+          "impostor_state_killed_early"
+        ]
+      },
+      "substeps": [
+        {
+          "id": "u2.a",
+          "text": "Kill her after the blood moon and take the cord",
+          "flag": "impostor_cord_looted"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Cord of Arianna's child",
+      "area": "Central Yharnam",
+      "missable": true,
+      "optional": true,
+      "text": "She falls ill after the blood moon and is pregnant after The One Reborn. After Micolash dies she is gone from her chair: go down the passage by the chapel into the sewer toward the Tomb of Oedon, where she sits crying. Kill the small creature beside her and take the cord.",
+      "goal": {
+        "place": "Arianna's child (sewer below Oedon Chapel)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          18.8,
+          -30.0,
+          108.7
+        ],
+        "source": "MSB character 2410771",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "missed": {
+        "any_flag": [
+          "arianna_state_killed",
+          "arianna_state_killed_by_adella",
+          "arianna_state_killed_by_beggar",
+          "arianna_state_too_late",
+          "arianna_state_clinic"
+        ]
+      },
+      "substeps": [
+        {
+          "id": "u3.a",
+          "text": "Take the cord from Arianna's child",
+          "flag": "arianna_cord_looted"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "name": "Cord of Mergo's Wet Nurse",
+      "area": "Nightmare of Mensis",
+      "missable": false,
+      "optional": true,
+      "text": "Defeat Mergo's Wet Nurse (main path): you always get this one.",
+      "goal": {
+        "place": "Mergo's Wet Nurse boss mist",
+        "map": "m26_00_00_00",
+        "packed_map": "0x1a000000",
+        "pos": [
+          121.14,
+          1125.33,
+          -37.84
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Mergo's Loft: Middle"
+      },
+      "substeps": [
+        {
+          "id": "u4.a",
+          "text": "Defeat Mergo's Wet Nurse",
+          "flag": "boss_mergos_wet_nurse"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "name": "Use three cords",
+      "area": "Hunter's Dream",
+      "missable": true,
+      "deadline": "before Gehrman is dead",
+      "text": "Open the inventory and use three cords (each gives Insight). Then refuse Gehrman's offer and beat him: the Moon Presence appears.",
+      "goal": {
+        "lamp": "Hunter's Dream"
+      },
+      "substeps": [
+        {
+          "id": "u5.a",
+          "text": "Use three cords",
+          "flag": "cords_three_used"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "brador",
+  "name": "Brador, Church Assassin",
+  "aliases": [
+    "brador",
+    "church assassin",
+    "bloodletter",
+    "bell in the nightmare",
+    "bell ringer"
+  ],
+  "category": "dlc",
+  "giver": "Brador (cell below the Research Hall)",
+  "summary": "The man whose bell sends a killer after you. Get the key from Simon and end it in his cell.",
+  "reward": [
+    "Bloodletter",
+    "Brador's Testimony and beast hide set"
+  ],
+  "source": "Quest logic: Fextralife wiki (The Old Hunters pages), checked against and corrected by the game's own scripts. Talk 350505; events m35 13500900, 13500940-13500978, 13505900-13505904, m36 13605900-13605940.",
+  "failure_rules": [
+    "His copies invade you in the Fishing Hamlet and near his cell until he is dead. Kill the copies first if you want his clothes."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get the key to his cell",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "text": "Simon drops the Underground Cell Inner Chamber Key when he dies near the Lighthouse Hut shortcut (quest 'Simon the Harrowed').",
+      "goal": {
+        "item": "Underground Cell Inner Chamber Key",
+        "map": "m36_00_00_00",
+        "warp_lamp": "[DLC] Lighthouse Hut"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Take the Underground Cell Inner Chamber Key",
+          "flag": "dlc_cell_inner_key_pickup"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Beat his copies (optional)",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "optional": true,
+      "text": "After Simon's death a killer invades you in the hamlet. Each copy drops one piece of his outfit; the one near the cells drops his Testimony.",
+      "goal": {
+        "place": "First invasion spot (Fishing Hamlet)",
+        "map": "m36_00_00_00",
+        "packed_map": "0x24000000",
+        "pos": [
+          -609.8,
+          1605.4,
+          -899.5
+        ],
+        "source": "MSB character 3600900",
+        "warp_lamp": "[DLC] Lighthouse Hut"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Bloodied Arm Bands",
+          "flag": "dlc_brador_set_arms"
+        },
+        {
+          "id": "s2.b",
+          "text": "Bloodied Trousers",
+          "flag": "dlc_brador_set_trousers"
+        },
+        {
+          "id": "s2.c",
+          "text": "Beast Hide Garb",
+          "flag": "dlc_brador_set_garb"
+        },
+        {
+          "id": "s2.d",
+          "text": "Brador's Testimony (near the cells)",
+          "flag": "dlc_brador_set_head"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Kill Brador in his cell",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "From the Underground Corpse Pile lamp go to the cells and down to the last door. Open it with the key and kill the man on the floor. He does not fight back.",
+      "goal": {
+        "place": "Brador (cell below the Research Hall)",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -317.1,
+          1496.7,
+          -789.1
+        ],
+        "source": "MSB character 3500901 (talk 350505)",
+        "warp_lamp": "[DLC] Underground Corpse Pile"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Kill Brador",
+          "flag": "dlc_brador_dead"
+        }
+      ]
+    }
+  ],
+  "_note_flags": "1735 (cell set up) is switched on by the map itself, so it is not used as progress."
+}

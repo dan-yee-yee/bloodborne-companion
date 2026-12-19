@@ -1,0 +1,136 @@
+{
+  "id": "annalise",
+  "name": "Annalise, Queen of the Vilebloods",
+  "aliases": [
+    "annalise",
+    "queen annalise",
+    "vilebloods",
+    "vileblood queen",
+    "cainhurst covenant",
+    "corruption rune",
+    "queenly flesh"
+  ],
+  "category": "npc",
+  "giver": "Queen Annalise (Castle Cainhurst)",
+  "summary": "Join the Vilebloods by drinking the Queen's blood. If she is destroyed, her flesh can be revived at the Altar of Despair.",
+  "reward": [
+    "Cainhurst Badge",
+    "Corruption covenant rune",
+    "Respect and Deep Respect gestures"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m25 12500010-12500021, m24_02 12420500; talk 250307.",
+  "failure_rules": [
+    "Kneel (walk into the candle circle and press Cross) before you speak, or she sends you away.",
+    "If you give Alfred the Unopened Summons she is destroyed; take the Queenly Flesh to the Altar of Despair to bring her back.",
+    "Do not travel to the lamp Vileblood Queen's Chamber before the crown has revealed it: there is no floor yet and you fall to your death (seen live)."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Reach her throne",
+      "area": "Forsaken Castle Cainhurst",
+      "missable": false,
+      "text": "Take the Cainhurst Summons from Iosefka's clinic, ride the carriage at the Hemwick crossroads, defeat Martyr Logarius and put on the Crown of Illusions at his throne.",
+      "goal": {
+        "place": "Martyr Logarius (castle roof)",
+        "map": "m25_00_00_00",
+        "packed_map": "0x19000000",
+        "pos": [
+          33.36,
+          112.47,
+          -329.74
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Forsaken Castle Cainhurst"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Defeat Martyr Logarius",
+          "flag": "boss_martyr_logarius"
+        },
+        {
+          "id": "s1.b",
+          "text": "Use the Crown of Illusions at his throne: the way to the Queen appears",
+          "any_flag": [
+            "logarius_crown_used",
+            "lamp_vileblood_queens_chamber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Join the Vilebloods",
+      "area": "Forsaken Castle Cainhurst",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "annalise_state_beaten",
+          "annalise_state_flesh"
+        ]
+      },
+      "text": "Kneel before her, speak, and choose to drink her blood.",
+      "goal": {
+        "place": "Queen Annalise (throne)",
+        "map": "m25_00_00_00",
+        "packed_map": "0x19000000",
+        "pos": [
+          129.4,
+          130.5,
+          -467.9
+        ],
+        "source": "MSB character 2500600 (talk 250307)",
+        "warp_lamp": "Vileblood Queen's Chamber"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Drink her blood: Corruption rune",
+          "flag": "annalise_gift_corruption"
+        },
+        {
+          "id": "s2.b",
+          "text": "Cainhurst Badge",
+          "flag": "cainhurst_badge_held"
+        },
+        {
+          "id": "s2.c",
+          "text": "'Respect' gesture",
+          "flag": "annalise_gesture_respect",
+          "optional": true
+        },
+        {
+          "id": "s2.d",
+          "text": "Offer Blood Dregs: 'Deep Respect' gesture",
+          "flag": "annalise_gesture_deep_respect",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Revive her (only if she was destroyed)",
+      "area": "Upper Cathedral Ward",
+      "missable": false,
+      "optional": true,
+      "text": "Take the Queenly Flesh from her throne and bring it to the Altar of Despair, behind Ebrietas in Upper Cathedral Ward. Use it on the altar, then return to Cainhurst.",
+      "goal": {
+        "lamp": "Altar of Despair"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Take the Queenly Flesh",
+          "flag": "annalise_queenly_flesh"
+        },
+        {
+          "id": "s3.b",
+          "text": "Revive her at the Altar of Despair",
+          "flag": "annalise_revived"
+        }
+      ]
+    }
+  ],
+  "_note_flags": "annalise_revived is cleared by the game when you next enter Cainhurst (she is back on the throne): step s3 is optional and can then show as open again."
+}

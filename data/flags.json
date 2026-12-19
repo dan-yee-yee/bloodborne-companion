@@ -1,0 +1,2760 @@
+{
+  "_doc": "Catalogue of game event flags we know the meaning of. Quest files reference these by key (substep 'flag': KEY). Agent tool check_flag(key) reads them LIVE. verified: live = read/changed in our running game; decompile = from our decompile of the game's scripts; community = third-party id, not yet checked in our build. Add a flag here only with a meaning; unknown/unexplained ones stay in docs/proj_history.md. live_read = the value was read in the running game and matched what we know of the world (or was forced on and read back): the READ path works. live_set = we saw the GAME ITSELF switch it at that moment, and how. 'verified: live' needs live_set (the only exceptions are entries verified before 2026-12-11), or a live_read that matched a world state we saw independently.",
+  "flags": {
+    "boss_cleric_beast": {
+      "flag": 12411700,
+      "kind": "boss_defeated",
+      "desc": "Cleric Beast defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "live",
+      "live_read": "2026-11-10: set via bb_write and read back; met flag 12411702 read ON. In-game effect not checked."
+    },
+    "boss_father_gascoigne": {
+      "flag": 12411800,
+      "kind": "boss_defeated",
+      "desc": "Father Gascoigne defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community",
+      "live_read": "2026-12-11 instance 2 (copy of the real save): forced on with bb_write and read back through the API: the READ path works; the real kill was not seen"
+    },
+    "boss_blood_starved_beast": {
+      "flag": 12301800,
+      "kind": "boss_defeated",
+      "desc": "Blood-starved Beast defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_vicar_amelia": {
+      "flag": 12401800,
+      "kind": "boss_defeated",
+      "desc": "Vicar Amelia defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community",
+      "note": "Eileen step s2.a",
+      "live_read": "2026-12-11 instance 2 (copy of the real save): forced on with bb_write and read back through the API: the READ path works; the real kill was not seen. The game reacted to it (altar skull became usable)"
+    },
+    "boss_witch_of_hemwick": {
+      "flag": 12201800,
+      "kind": "boss_defeated",
+      "desc": "Witch of Hemwick defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_darkbeast_paarl": {
+      "flag": 12301700,
+      "kind": "boss_defeated",
+      "desc": "Darkbeast Paarl defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_shadow_of_yharnam": {
+      "flag": 12701800,
+      "kind": "boss_defeated",
+      "desc": "Shadow of Yharnam defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_rom": {
+      "flag": 13201800,
+      "kind": "boss_defeated",
+      "desc": "Rom, the Vacuous Spider defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community",
+      "note": "Eileen step s4.a",
+      "live_read": "2026-12-11 instance 2 (copy of the real save): forced on with bb_write and read back through the API: the READ path works; the real kill was not seen. The game reacted to it (blood moon cutscene)"
+    },
+    "boss_one_reborn": {
+      "flag": 12801800,
+      "kind": "boss_defeated",
+      "desc": "One Reborn defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_martyr_logarius": {
+      "flag": 12501800,
+      "kind": "boss_defeated",
+      "desc": "Martyr Logarius defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community",
+      "live_read": "2026-12-11 instance 2 (copy of the real save): forced on with bb_write and read back through the API: the READ path works; the real kill was not seen"
+    },
+    "boss_amygdala": {
+      "flag": 13301800,
+      "kind": "boss_defeated",
+      "desc": "Amygdala defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_celestial_emissary": {
+      "flag": 12421700,
+      "kind": "boss_defeated",
+      "desc": "Celestial Emissary defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_ebrietas": {
+      "flag": 12421800,
+      "kind": "boss_defeated",
+      "desc": "Ebrietas defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_mergos_wet_nurse": {
+      "flag": 12601800,
+      "kind": "boss_defeated",
+      "desc": "Mergo's Wet Nurse defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_micolash": {
+      "flag": 12601850,
+      "kind": "boss_defeated",
+      "desc": "Micolash defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_gehrman": {
+      "flag": 12101800,
+      "kind": "boss_defeated",
+      "desc": "Gehrman defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_moon_presence": {
+      "flag": 12101850,
+      "kind": "boss_defeated",
+      "desc": "Moon Presence defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_ludwig": {
+      "flag": 13401800,
+      "kind": "boss_defeated",
+      "desc": "Ludwig (DLC) defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_living_failures": {
+      "flag": 13501850,
+      "kind": "boss_defeated",
+      "desc": "Living Failures (DLC) defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_lady_maria": {
+      "flag": 13501800,
+      "kind": "boss_defeated",
+      "desc": "Lady Maria (DLC) defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_laurence": {
+      "flag": 13401850,
+      "kind": "boss_defeated",
+      "desc": "Laurence (DLC) defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "boss_orphan_of_kos": {
+      "flag": 13601800,
+      "kind": "boss_defeated",
+      "desc": "Orphan of Kos (DLC) defeated",
+      "source": "community: bb-tools BossRevival.cs (1.09)",
+      "verified": "community"
+    },
+    "eileen_talk_met": {
+      "flag": 72410541,
+      "kind": "npc_talk",
+      "desc": "Eileen (Central Yharnam) has been talked to: first-meeting dialogue done",
+      "source": "own: decompile of talk script t241325",
+      "verified": "live",
+      "quest": "eileen",
+      "live_read": "Set ON by the game after a real talk (2026-11-25). Role vs 72410540 is not exactly first/second talk."
+    },
+    "eileen_talk_first": {
+      "flag": 72410540,
+      "kind": "npc_talk",
+      "desc": "Eileen (Central Yharnam) talk-state flag 540 (set by the first talk in the script; did not set in a live talk)",
+      "source": "own: decompile of talk script t241325",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_gesture_shake_off_cape": {
+      "flag": 6744,
+      "kind": "gesture",
+      "desc": "Eileen gave the 'Shake Off Cape' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "live",
+      "quest": "eileen",
+      "live_read": "Set ON by the game in the same talk as 72410541 (2026-11-25)."
+    },
+    "eileen_gesture_wait": {
+      "flag": 6750,
+      "kind": "gesture",
+      "desc": "Eileen 'Wait' gesture (wounded, Grand Cathedral steps). Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "eileen"
+    },
+    "eileen_gesture_shh": {
+      "flag": 6751,
+      "kind": "gesture",
+      "desc": "Eileen gave the 'Shhh!' gesture (Cathedral Ward talk). Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "eileen"
+    },
+    "eileen_gesture_approval": {
+      "flag": 6754,
+      "kind": "gesture",
+      "desc": "Eileen gave the 'Approval' gesture (after Henryk at Tomb of Oedon). Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "eileen"
+    },
+    "eileen_gift_bold_marks": {
+      "flag": 9074,
+      "kind": "gift",
+      "desc": "Eileen gave 4 Bold Hunter's Mark",
+      "source": "community: BBSC-Yharnam-Together NpcGift 9074 -> lot 35000",
+      "verified": "community",
+      "note": "Stayed off in one live first talk: gift may come later in the dialogue.",
+      "quest": "eileen"
+    },
+    "crow_hunter_badge_held": {
+      "flag": 6643,
+      "kind": "item_held",
+      "desc": "Player holds the Crow Hunter Badge",
+      "source": "community: BBSC-Yharnam-Together HeldItemFlag 6643 <- item 4111",
+      "verified": "community",
+      "quest": "eileen"
+    },
+    "hunter_chief_emblem_bought": {
+      "flag": 70009250,
+      "kind": "shop",
+      "desc": "Hunter Chief Emblem bought (shop slot sold out)",
+      "source": "community: BBSC-Yharnam-Together ShopStockFlag",
+      "verified": "community",
+      "note": "Only the Emblem route to the Grand Cathedral gate; the Old Workshop route has no known flag.",
+      "quest": "eileen"
+    },
+    "central_yharnam_reached": {
+      "flag": 9401,
+      "kind": "area",
+      "desc": "Central Yharnam reached",
+      "source": "community: BBSC-Yharnam-Together FLAGS.md",
+      "verified": "live",
+      "live_read": "Read ON on the real save 2026-11-06."
+    },
+    "workshop_doors_open": {
+      "flag": 9403,
+      "kind": "area",
+      "desc": "Abandoned Old Workshop doors open",
+      "source": "community: BBSC-Yharnam-Together FLAGS.md",
+      "verified": "community"
+    },
+    "eileen_stage_first_meeting": {
+      "flag": 1360,
+      "kind": "npc_stage",
+      "desc": "Eileen (Central Yharnam) stage: FIRST-MEETING branch (ON before you meet her)",
+      "source": "own: decompile of talk script t241325 (machine 4 State_2: 1360 ON -> talk 3500000 'Oh, a hunter, are ya?' + gift + gesture)",
+      "verified": "decompile",
+      "note": "Currently OFF in the played save. What sets/clears it (EMEVD) is unknown; the reset sets it ON.",
+      "quest": "eileen"
+    },
+    "eileen_stage_met": {
+      "flag": 1361,
+      "kind": "npc_stage",
+      "desc": "Eileen (Central Yharnam) stage: ALREADY-MET branches (72410541 off 'Still lingering about?', on 'Enough trembling in your boots')",
+      "source": "own: decompile of talk script t241325 (machine 4 State_2) + live talk 2026-11-25 (line 2500103 with 541 off)",
+      "verified": "live",
+      "quest": "eileen",
+      "live_read": "ON in the played save. The reset sets it OFF."
+    },
+    "starter_pick_saw_cleaver": {
+      "flag": 72101000,
+      "kind": "starter_pick",
+      "desc": "Starting weapon taken from the Hunter's Dream messengers: Saw Cleaver",
+      "source": "own: game files ShopLineupParam rows 2000-2011 (price 0) QuantityFlag; Dream talk t210690 is the only m21_00 talk that references rows 2000 and 2011 (raw scan). Range matches community BBSC FLAGS.md 72101000-72101099 'the pick in the Dream messengers' talk'",
+      "verified": "live",
+      "quest": "main-path",
+      "live_read": "2026-12-10 instance 2 (clone of the real save): ON; inventory holds exactly Saw Cleaver + Hunter Pistol of the 5 starter weapons."
+    },
+    "starter_pick_hunter_axe": {
+      "flag": 72101001,
+      "kind": "starter_pick",
+      "desc": "Starting weapon taken from the Hunter's Dream messengers: Hunter Axe",
+      "source": "own: game files ShopLineupParam rows 2000-2011 (price 0) QuantityFlag; Dream talk t210690 is the only m21_00 talk that references rows 2000 and 2011 (raw scan). Range matches community BBSC FLAGS.md 72101000-72101099 'the pick in the Dream messengers' talk'",
+      "verified": "decompile",
+      "note": "2026-12-10 instance 2: OFF, consistent (weapon not held). Never seen ON.",
+      "quest": "main-path"
+    },
+    "starter_pick_threaded_cane": {
+      "flag": 72101002,
+      "kind": "starter_pick",
+      "desc": "Starting weapon taken from the Hunter's Dream messengers: Threaded Cane",
+      "source": "own: game files ShopLineupParam rows 2000-2011 (price 0) QuantityFlag; Dream talk t210690 is the only m21_00 talk that references rows 2000 and 2011 (raw scan). Range matches community BBSC FLAGS.md 72101000-72101099 'the pick in the Dream messengers' talk'",
+      "verified": "decompile",
+      "note": "2026-12-10 instance 2: OFF, consistent (weapon not held). Never seen ON.",
+      "quest": "main-path"
+    },
+    "starter_pick_hunter_blunderbuss": {
+      "flag": 72101010,
+      "kind": "starter_pick",
+      "desc": "Starting weapon taken from the Hunter's Dream messengers: Hunter Blunderbuss",
+      "source": "own: game files ShopLineupParam rows 2000-2011 (price 0) QuantityFlag; Dream talk t210690 is the only m21_00 talk that references rows 2000 and 2011 (raw scan). Range matches community BBSC FLAGS.md 72101000-72101099 'the pick in the Dream messengers' talk'",
+      "verified": "decompile",
+      "note": "2026-12-10 instance 2: OFF, consistent (weapon not held). Never seen ON.",
+      "quest": "main-path"
+    },
+    "starter_pick_hunter_pistol": {
+      "flag": 72101011,
+      "kind": "starter_pick",
+      "desc": "Starting weapon taken from the Hunter's Dream messengers: Hunter Pistol",
+      "source": "own: game files ShopLineupParam rows 2000-2011 (price 0) QuantityFlag; Dream talk t210690 is the only m21_00 talk that references rows 2000 and 2011 (raw scan). Range matches community BBSC FLAGS.md 72101000-72101099 'the pick in the Dream messengers' talk'",
+      "verified": "live",
+      "quest": "main-path",
+      "live_read": "2026-12-10 instance 2 (clone of the real save): ON; inventory holds exactly Saw Cleaver + Hunter Pistol of the 5 starter weapons."
+    },
+    "lamp_1st_floor_sickroom": {
+      "flag": 12417810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: 1st Floor Sickroom",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_read": "2026-12-10 instance 2 (clone of the real save, Cleric Beast dead, Gascoigne alive): ON. Which index is which lamp follows BBSC's list order; not distinguished live."
+    },
+    "lamp_central_yharnam": {
+      "flag": 12417830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Central Yharnam",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_read": "2026-12-10 instance 2 (clone of the real save, Cleric Beast dead, Gascoigne alive): ON. Which index is which lamp follows BBSC's list order; not distinguished live."
+    },
+    "lamp_great_bridge": {
+      "flag": 12417850,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Great Bridge",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_read": "2026-12-10 instance 2 (clone of the real save, Cleric Beast dead, Gascoigne alive): ON. Which index is which lamp follows BBSC's list order; not distinguished live."
+    },
+    "lamp_tomb_of_oedon": {
+      "flag": 12417870,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Tomb of Oedon",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "community",
+      "quest": "main-path",
+      "note": "2026-12-10 instance 2: OFF, consistent with progress (Gascoigne alive). Never seen ON."
+    },
+    "lamp_cathedral_ward": {
+      "flag": 12407810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Cathedral Ward",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Cathedral Ward, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_grand_cathedral": {
+      "flag": 12407830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Grand Cathedral",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "community",
+      "quest": "main-path",
+      "note": "2026-12-10 instance 2: OFF, consistent with progress (Gascoigne alive). Never seen ON."
+    },
+    "lamp_forbidden_woods": {
+      "flag": 12707810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Forbidden Woods",
+      "source": "community: BBSC-Yharnam-Together bloodborne_flags.h (lamp active flag = 10007810 + map*10000 + lamp*20; HeadstoneLamps lists 12417810..12417870, 12407810/30, 12707810/30). Lamp index = data/lamps.json lamp_id - (map*10000+2950)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Forbidden Woods, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "eileen_state_first_seen_cw": {
+      "flag": 1362,
+      "kind": "npc_state",
+      "desc": "Eileen state: waits outside the Cathedral Ward lamp, never spoken to before",
+      "source": "own: game event script m24_00 12400651",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_warned_wait": {
+      "flag": 1363,
+      "kind": "npc_state",
+      "desc": "Eileen state: outside the Cathedral Ward lamp, Henryk is in the Tomb of Oedon",
+      "source": "own: game event script m24_00 12400652 / 12400650",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_henryk_fight": {
+      "flag": 1365,
+      "kind": "npc_state",
+      "desc": "Eileen state: fighting Henryk together with the player",
+      "source": "own: game event script m24_01 12410811",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_henryk_solo": {
+      "flag": 1366,
+      "kind": "npc_state",
+      "desc": "Eileen state: Henryk was killed without her",
+      "source": "own: game event script m24_01 12410803",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_henryk_together": {
+      "flag": 1367,
+      "kind": "npc_state",
+      "desc": "Eileen state: Henryk was killed together",
+      "source": "own: game event script m24_01 12410804",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_dead": {
+      "flag": 1368,
+      "kind": "npc_state",
+      "desc": "Eileen state: dead (also set after the last talk of a finished questline)",
+      "source": "own: game event script m24_00 12400657, 12400650; m24_01 12410805",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_hostile": {
+      "flag": 1369,
+      "kind": "npc_state",
+      "desc": "Eileen state: hostile",
+      "source": "own: game event script m24_00 12400658; m24_01 12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_wounded": {
+      "flag": 1370,
+      "kind": "npc_state",
+      "desc": "Eileen state: wounded on the Grand Cathedral steps",
+      "source": "own: game event script common 9722",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_avenged": {
+      "flag": 1371,
+      "kind": "npc_state",
+      "desc": "Eileen state: wounded, and the hunter in the Grand Cathedral is dead",
+      "source": "own: game event script m24_00 12400654",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_mad": {
+      "flag": 1372,
+      "kind": "npc_state",
+      "desc": "Eileen state: gone mad, hostile in the Grand Cathedral",
+      "source": "own: game event script common 9723 / m24_00 12400656",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_away": {
+      "flag": 1373,
+      "kind": "npc_state",
+      "desc": "Eileen state: away until the blood moon, good route",
+      "source": "own: game event script m27 12701000",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_dark_away": {
+      "flag": 1374,
+      "kind": "npc_state",
+      "desc": "Eileen state: away until the blood moon, will be mad",
+      "source": "own: game event script m27 12701001",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_state_gone": {
+      "flag": 1375,
+      "kind": "npc_state",
+      "desc": "Eileen state: gone for good (never spoken to in time)",
+      "source": "own: game event script m27 12701002",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_stage1": {
+      "flag": 1700,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile in Central Yharnam",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_stage2": {
+      "flag": 1701,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile outside the Cathedral Ward lamp",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_henryk_fight": {
+      "flag": 1702,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile during or after the shared Henryk fight",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_after_henryk": {
+      "flag": 1703,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile after Henryk was killed without her",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_wounded": {
+      "flag": 1704,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile while wounded at the Grand Cathedral",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_lost_mad": {
+      "flag": 1705,
+      "kind": "npc_fail",
+      "desc": "Eileen was killed or made hostile after she went mad",
+      "source": "own: game event script m24_00 12400657/12400658, m24_01 12410805/12410806",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_cw_talk_first": {
+      "flag": 72400520,
+      "kind": "npc_talk",
+      "desc": "Eileen (Cathedral Ward) first talk done when she was never met before",
+      "source": "own: game talk script t240325 machine 13",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_cw_talk_second": {
+      "flag": 72400521,
+      "kind": "npc_talk",
+      "desc": "Eileen (Cathedral Ward) second first-meeting talk done (gives the gesture)",
+      "source": "own: game talk script t240325 machine 13",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_talk_warning": {
+      "flag": 72400522,
+      "kind": "npc_talk",
+      "desc": "Eileen warned about Henryk at the Tomb of Oedon",
+      "source": "own: game talk script t240325 machine 14 ('not to go near the tomb below Oedon Chapel')",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_talk_after_henryk": {
+      "flag": 72410542,
+      "kind": "npc_talk",
+      "desc": "Eileen talked to after Henryk's death",
+      "source": "own: game talk script t241325 machine 14",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_talk_wounded": {
+      "flag": 72400523,
+      "kind": "npc_talk",
+      "desc": "Wounded Eileen talked to at the Grand Cathedral steps",
+      "source": "own: game talk script t240342 machine 12",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_talk_final": {
+      "flag": 72400524,
+      "kind": "npc_talk",
+      "desc": "Eileen's last talk after the hunter was killed",
+      "source": "own: game talk script t240342 machine 13; read by event m24_00 12400650",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "henryk_dead": {
+      "flag": 12410810,
+      "kind": "enemy_dead",
+      "desc": "Henryk killed in the Tomb of Oedon",
+      "source": "own: game event script m24_01 12410810 (an ended event leaves its own id on as a flag; read by 12410809 and common 50)",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "crow_of_cainhurst_dead": {
+      "flag": 12400654,
+      "kind": "enemy_dead",
+      "desc": "The hunter in the Grand Cathedral (entity 2400901) killed",
+      "source": "own: game event script m24_00 12400654; also read by common 50",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "henryk_rune_looted": {
+      "flag": 50003400,
+      "kind": "pickup",
+      "desc": "Rune taken from Henryk's body (lot 55000)",
+      "source": "own: NpcParam 6400 -> ItemLotParam 55000 ItemFlag",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_badge_looted": {
+      "flag": 50001900,
+      "kind": "pickup",
+      "desc": "Crow Hunter Badge taken from Eileen's body (lot 35020)",
+      "source": "own: NpcParam 6160/6161 -> ItemLotParam 35020 ItemFlag",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "eileen_gift_hunter_rune": {
+      "flag": 9075,
+      "kind": "gift",
+      "desc": "Eileen's last talk gave the covenant rune (lot 35010)",
+      "source": "own: game talk script t240342 machine 13 sets it; event common 9040 awards lot 35010. Community (BBSC NpcGift 9075 -> lot 35010) agrees on the lot; its 'Heir rune' reading was ours and wrong",
+      "verified": "decompile",
+      "quest": "eileen"
+    },
+    "forbidden_woods_second_half": {
+      "flag": 9467,
+      "kind": "area",
+      "desc": "Reached the second half of the Forbidden Woods (region 2702300): deadline for several questlines",
+      "source": "own: game event script m27 12700710",
+      "verified": "decompile"
+    },
+    "dlc_eye_received": {
+      "flag": 50000100,
+      "kind": "pickup",
+      "desc": "Eye of a Blood-drunk Hunter received (lot 10040)",
+      "source": "own: item lot pickup flag (game params), lot 10040; event m21_00 12101028",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): took the messengers' gift in the Hunter's Dream at night"
+    },
+    "dlc_moonlight_sword": {
+      "flag": 50002351,
+      "kind": "pickup",
+      "desc": "Holy Moonlight Sword received (lots 43211, 43300)",
+      "source": "own: item lot pickup flag (game params), lot 43211 / 43300; events m34 13400942, 13400980",
+      "verified": "decompile"
+    },
+    "dlc_eye_pendant": {
+      "flag": 9470,
+      "kind": "pickup",
+      "desc": "Eye Pendant taken (lot 3401810)",
+      "source": "own: item lot pickup flag (game params), lot 3401810; event m34 13400320",
+      "verified": "decompile"
+    },
+    "lamp_dlc_research_hall": {
+      "flag": 13507810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: [DLC] Research Hall",
+      "source": "community: lamp formula (map 350, lamp index 0); own: tested in m21_00 12105024",
+      "verified": "community"
+    },
+    "dlc_laurence_skull_pickup": {
+      "flag": 53502000,
+      "kind": "pickup",
+      "desc": "Laurence's Skull picked up from the Research Hall altar (lot 3502000)",
+      "source": "own: event m35 13501141 skips its award if F53502000 is on (persistent pickup flag)",
+      "verified": "decompile"
+    },
+    "dlc_clocktower_key": {
+      "flag": 53501850,
+      "kind": "pickup",
+      "desc": "Astral Clocktower Key received (lot 3501850)",
+      "source": "own: item lot pickup flag (game params), lot 3501850; event m35 13501850",
+      "verified": "decompile"
+    },
+    "dlc_celestial_dial": {
+      "flag": 53501800,
+      "kind": "pickup",
+      "desc": "Celestial Dial taken (lot 3501800)",
+      "source": "own: item lot pickup flag (game params), lot 3501800; event m35 13501803",
+      "verified": "decompile"
+    },
+    "lamp_dlc_fishing_hamlet": {
+      "flag": 13607810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: [DLC] Fishing Hamlet",
+      "source": "community: lamp formula (map 360, lamp index 0); own: tested in m21_00 12105024",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to [DLC] Fishing Hamlet, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "dlc_accursed_brew": {
+      "flag": 50002500,
+      "kind": "pickup",
+      "desc": "Accursed Brew received in the Fishing Hamlet (lot 43600)",
+      "source": "own: item lot pickup flag (game params), lot 43600; event m36 13600943",
+      "verified": "decompile"
+    },
+    "dlc_nightmare_slain": {
+      "flag": 9469,
+      "kind": "story",
+      "desc": "Nightmare slain: the black shadow on the beach was killed",
+      "source": "own: game event script m36 13601803",
+      "verified": "decompile"
+    },
+    "dlc_simon_dead_meet1": {
+      "flag": 1710,
+      "kind": "npc_fail",
+      "desc": "Simon killed at meeting 1 (Hunter's Nightmare)",
+      "source": "own: npcidx 1710 (13400953 bowblade gift, state 1710)",
+      "verified": "decompile"
+    },
+    "dlc_simon_dead_meet2": {
+      "flag": 1711,
+      "kind": "npc_fail",
+      "desc": "Simon killed at meeting 2 (Ludwig's head)",
+      "source": "own: npcidx 1711 (13400953)",
+      "verified": "decompile"
+    },
+    "dlc_simon_dead_meet3": {
+      "flag": 1712,
+      "kind": "npc_fail",
+      "desc": "Simon killed in the Research Hall",
+      "source": "own: npcidx 1712 (13500953)",
+      "verified": "decompile"
+    },
+    "dlc_simon_hostile_1": {
+      "flag": 1725,
+      "kind": "npc_state",
+      "desc": "Simon state: hostile at the first meeting",
+      "source": "own: game event script m34 13400920",
+      "verified": "decompile"
+    },
+    "dlc_simon_hostile_2": {
+      "flag": 1726,
+      "kind": "npc_state",
+      "desc": "Simon state: hostile beside Ludwig's head",
+      "source": "own: game event script m34 13400920",
+      "verified": "decompile"
+    },
+    "dlc_simon_hostile_3": {
+      "flag": 1727,
+      "kind": "npc_state",
+      "desc": "Simon state: hostile in the Research Hall",
+      "source": "own: game event script m35 13500920",
+      "verified": "decompile"
+    },
+    "dlc_simon_talk_first": {
+      "flag": 73400402,
+      "kind": "npc_talk",
+      "desc": "Simon the Harrowed: first talk done (either answer)",
+      "source": "own: talk t340504 machine x5, both branches set 73400402",
+      "verified": "decompile"
+    },
+    "dlc_simon_head_talk_first": {
+      "flag": 73400404,
+      "kind": "npc_talk",
+      "desc": "Simon beside Ludwig's head: first talk",
+      "source": "own: talk t340509 machine x6 S6 sets 73400404 (path without 1671)",
+      "verified": "decompile"
+    },
+    "dlc_simon_head_talk_second": {
+      "flag": 73400405,
+      "kind": "npc_talk",
+      "desc": "Simon beside Ludwig's head: second talk",
+      "source": "own: talk t340509 machine x6 S5 sets 73400405",
+      "verified": "decompile"
+    },
+    "dlc_simon_research_talk": {
+      "flag": 73500601,
+      "kind": "npc_talk",
+      "desc": "Simon in the Research Hall: first talk",
+      "source": "own: talk t350510 machine x5 S3 sets 73500601",
+      "verified": "decompile"
+    },
+    "dlc_simon_research_talk2": {
+      "flag": 73500602,
+      "kind": "npc_talk",
+      "desc": "Simon in the Research Hall: second talk",
+      "source": "own: talk t350510 machine x5 S5 sets 73500602",
+      "verified": "decompile"
+    },
+    "dlc_simon_bowblade_fishing": {
+      "flag": 73600530,
+      "kind": "gift",
+      "desc": "Simon's Bowblade from Simon's death in the Fishing Hamlet (lot 43220)",
+      "source": "own: gifts.txt m36 event 13600954 (flag 1713 dead, gift 73600530, lot 43220)",
+      "verified": "decompile"
+    },
+    "dlc_simon_dead_fishing": {
+      "flag": 1713,
+      "kind": "npc_state",
+      "desc": "Simon dead in the Fishing Hamlet (normal end)",
+      "source": "own: npcidx 1713 (13600954 gives Bowblade lot 43220, flag 73600530)",
+      "verified": "decompile"
+    },
+    "dlc_cell_inner_key_pickup": {
+      "flag": 50002360,
+      "kind": "pickup",
+      "desc": "Underground Cell Inner Chamber Key picked up (Fishing Hamlet corpse, lot 43221)",
+      "source": "own: drops.txt / item_locations.json m36 lot 43221",
+      "verified": "decompile"
+    },
+    "dlc_brador_dead": {
+      "flag": 1730,
+      "kind": "npc_state",
+      "desc": "Brador state: killed in his cell",
+      "source": "own: game event script m35 13500900",
+      "verified": "decompile"
+    },
+    "dlc_brador_set_arms": {
+      "flag": 50002580,
+      "kind": "pickup",
+      "desc": "Bloodied Arm Bands (invasion, Fishing Hamlet bridge)",
+      "source": "own: drops.txt m36 3600910 (lot 43730, flag 50002580)",
+      "verified": "decompile"
+    },
+    "dlc_brador_set_trousers": {
+      "flag": 50002590,
+      "kind": "pickup",
+      "desc": "Bloodied Trousers (invasion, Fishing Hamlet caverns)",
+      "source": "own: drops.txt m36 3600911 (lot 43740, flag 50002590)",
+      "verified": "decompile"
+    },
+    "dlc_brador_set_garb": {
+      "flag": 50002570,
+      "kind": "pickup",
+      "desc": "Beast Hide Garb (invasion, Fishing Hamlet)",
+      "source": "own: drops.txt m36 3600912 (lot 43720, flag 50002570)",
+      "verified": "decompile"
+    },
+    "dlc_brador_set_head": {
+      "flag": 50002560,
+      "kind": "pickup",
+      "desc": "Brador's Testimony (head invasion, Research Hall)",
+      "source": "own: drops.txt m35 3500937 (lot 43710, flag 50002560)",
+      "verified": "decompile"
+    },
+    "dlc_adeline_killed_early": {
+      "flag": 1750,
+      "kind": "npc_fail",
+      "desc": "Saint Adeline killed before the Milkweed rune",
+      "source": "own: npcidx 1750 (event 13500960 GOTO label on 1750, 13500963 death)",
+      "verified": "decompile"
+    },
+    "dlc_brain_fluid_a_pickup": {
+      "flag": 50002400,
+      "kind": "pickup",
+      "desc": "Brain Fluid A from the sibling patients (lot 43400)",
+      "source": "own: drops.txt m35 3500661 (talk 350574, lot 43400, flag 50002400)",
+      "verified": "decompile"
+    },
+    "dlc_brain_fluid_b_pickup": {
+      "flag": 50002450,
+      "kind": "pickup",
+      "desc": "Brain Fluid B from the beam-passage patient (lot 43500)",
+      "source": "own: drops.txt m35 3500662 (talk 350575, lot 43500, flag 50002450)",
+      "verified": "decompile"
+    },
+    "dlc_adeline_balcony_given": {
+      "flag": 73500321,
+      "kind": "gift",
+      "desc": "Adeline gave the Balcony Key (lot 43010)",
+      "source": "own: gifts.txt m35 13501920 (flag 73500321 -> lot 43010 Balcony Key)",
+      "verified": "decompile"
+    },
+    "dlc_balcony_key_pickup": {
+      "flag": 50002250,
+      "kind": "pickup",
+      "desc": "Balcony Key from Saint Adeline (lot 43030)",
+      "source": "own: drops.txt m35 3500910 (talk 350506, lot 43030, flag 50002250)",
+      "verified": "decompile"
+    },
+    "dlc_brain_fluid_head_pickup": {
+      "flag": 50002270,
+      "kind": "pickup",
+      "desc": "Brain Fluid from Saint Adeline (her head, lot 43040)",
+      "source": "own: drops.txt m35 3500911 (talk 350512, lot 43040, flag 50002270)",
+      "verified": "decompile"
+    },
+    "dlc_milkweed_rune": {
+      "flag": 50002260,
+      "kind": "pickup",
+      "desc": "Milkweed rune received from Adeline (lot 43020)",
+      "source": "own: item lot pickup flag (game params), lot 43020; talk t350512, event m35 13501920",
+      "verified": "decompile"
+    },
+    "dlc_league_joined": {
+      "flag": 6676,
+      "kind": "gift",
+      "desc": "Joined the League: Impurity rune received (lot 43120)",
+      "source": "own: item lot pickup flag (game params), lot 43120; talk t270503, event m27 12700906",
+      "verified": "decompile"
+    },
+    "dlc_league_staff": {
+      "flag": 6678,
+      "kind": "gift",
+      "desc": "League Staff received (lot 43130)",
+      "source": "own: item lot pickup flag (game params), lot 43130; talk t270503, event m27 12700906",
+      "verified": "decompile"
+    },
+    "dlc_gesture_league_oath": {
+      "flag": 6770,
+      "kind": "gesture",
+      "desc": "Valtr gave the 'League Oath' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t270503)",
+      "verified": "community"
+    },
+    "dlc_valtr_last_talk": {
+      "flag": 72700306,
+      "kind": "npc_talk",
+      "desc": "Valtr: last talk done (five vermin crushed)",
+      "source": "own: game talk script t270503; read by event m27 12700901",
+      "verified": "decompile"
+    },
+    "dlc_masters_helm": {
+      "flag": 50002300,
+      "kind": "pickup",
+      "desc": "Master's Iron Helm taken (lot 43100)",
+      "source": "own: item lot pickup flag (game params), lot 43100; event m27 12700902",
+      "verified": "decompile"
+    },
+    "dlc_valtr_killed": {
+      "flag": 1790,
+      "kind": "npc_state",
+      "desc": "Valtr state: killed",
+      "source": "own: game event script m27 12700903",
+      "verified": "decompile"
+    },
+    "dlc_valtr_hostile": {
+      "flag": 1805,
+      "kind": "npc_state",
+      "desc": "Valtr state: hostile",
+      "source": "own: game event script m27 12700905",
+      "verified": "decompile"
+    },
+    "lamp_byrgenwerth": {
+      "flag": 13207810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Byrgenwerth",
+      "source": "own: lamp formula (data/lamps.json, lamp index 0 of map m32); event 12105022 tests lamp flags of this kind",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Byrgenwerth, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_moonside_lake": {
+      "flag": 13207850,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Moonside Lake (Rom's arena lamp)",
+      "source": "own: lamp formula (lamp index 2 of map m32); event m28 12800140 also sets it after Rom",
+      "verified": "live",
+      "quest": "main-path",
+      "note": "Set by event 12800140 in m28 after Rom (set on Yahar'gul arrival); the lamp can also be lit by touching it.",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): lit by the game during the blood-moon cutscene"
+    },
+    "lamp_yahargul_unseen_village": {
+      "flag": 12807810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Yahar'gul, Unseen Village",
+      "source": "own: lamp formula (lamp index 0 of map m28); event 12105022 tests 12807810",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Yahar'gul, Unseen Village, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_advent_plaza": {
+      "flag": 12807830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Advent Plaza",
+      "source": "own: lamp formula (lamp index 1 of map m28); event 12105022 tests 12807830",
+      "verified": "decompile",
+      "quest": "main-path"
+    },
+    "lamp_lecture_building_2nd_floor": {
+      "flag": 13207870,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Lecture Building 2nd Floor",
+      "source": "own: lamp formula (lamp index 3 of map m32)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Lecture Building 2nd Floor, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_nightmare_of_mensis": {
+      "flag": 12607810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Nightmare of Mensis",
+      "source": "own: lamp formula (lamp index 0 of map m26)",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Nightmare of Mensis, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_abandoned_old_workshop": {
+      "flag": 12117810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Abandoned Old Workshop",
+      "source": "own: lamp formula (lamp index 0 of map m21_01); event 12105022 and 12107000 test 12117810",
+      "verified": "live",
+      "quest": "umbilical-cords",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Abandoned Old Workshop, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "ending_yharnam_sunrise": {
+      "flag": 21,
+      "kind": "story",
+      "desc": "Ending A (Yharnam Sunrise) seen",
+      "source": "own: game event script m21_00 12100180 (sets F21, after flag 72100130)",
+      "verified": "decompile",
+      "quest": "main-path",
+      "note": "Set by the script in the same moment New Game Plus starts. In the live test (ending B) it was never seen on: use ending_seen_* to ask about endings."
+    },
+    "ending_honoring_wishes": {
+      "flag": 22,
+      "kind": "story",
+      "desc": "Ending B (Honoring Wishes) seen",
+      "source": "own: game event script m21_00 12100000 (needs boss_gehrman and F9900 = 0)",
+      "verified": "decompile",
+      "quest": "main-path",
+      "note": "Set by the script in the same moment New Game Plus starts. In the live test (ending B) it was never seen on: use ending_seen_* to ask about endings."
+    },
+    "ending_childhood_beginning": {
+      "flag": 23,
+      "kind": "story",
+      "desc": "Ending C (Childhood's Beginning) seen",
+      "source": "own: game event script m21_00 12100002 (needs boss_moon_presence)",
+      "verified": "decompile",
+      "quest": "main-path",
+      "note": "Set by the script in the same moment New Game Plus starts. In the live test (ending B) it was never seen on: use ending_seen_* to ask about endings."
+    },
+    "gehrman_submit_yes": {
+      "flag": 72100130,
+      "kind": "npc_talk",
+      "desc": "Said yes to Gehrman: Submit Your Life (ending A possible)",
+      "source": "own: game talk script t210305 machine x2 (SetFlagState 72100130 on the yes branch)",
+      "verified": "decompile",
+      "quest": "main-path"
+    },
+    "cords_three_used": {
+      "flag": 9900,
+      "kind": "story",
+      "desc": "Three One Third of Umbilical Cord used",
+      "source": "own: game event common 9909 (sets F9900 when the cord counter F9901 >= 3); counter is 9905 (one per cord effect)",
+      "verified": "decompile",
+      "quest": "umbilical-cords",
+      "note": "Stays on. Ending B needs it off, ending C needs it on."
+    },
+    "cord_old_workshop_altar": {
+      "flag": 12110301,
+      "kind": "gift",
+      "desc": "Cord taken at the Abandoned Old Workshop altar",
+      "source": "own: game event m21_01 12110301 (Award Item Lot 2110810 = One Third of Umbilical Cord)",
+      "verified": "live",
+      "quest": "umbilical-cords",
+      "note": "Route into the Abandoned Old Workshop is not in our scripts (the Dream gravestone shows it only after its lamp is lit).",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): inspected the shelf / the altar in the Abandoned Old Workshop"
+    },
+    "lunarium_key_looted": {
+      "flag": 53200810,
+      "kind": "pickup",
+      "desc": "Lunarium Key picked up in Byrgenwerth",
+      "source": "own: item lot pickup flag (game params), lot 3200810",
+      "verified": "decompile",
+      "quest": "main-path"
+    },
+    "upper_cathedral_key_looted": {
+      "flag": 52800290,
+      "kind": "pickup",
+      "desc": "Upper Cathedral Key picked up in Yahar'gul",
+      "source": "own: item lot pickup flag (game params), lot 2800290",
+      "verified": "decompile",
+      "quest": "main-path"
+    },
+    "cord_old_workshop_looted": {
+      "flag": 52110810,
+      "kind": "pickup",
+      "desc": "One Third of Umbilical Cord taken in the Abandoned Old Workshop",
+      "source": "own: item lot pickup flag (game params), lot 2110810",
+      "verified": "live",
+      "quest": "umbilical-cords",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): inspected the shelf / the altar in the Abandoned Old Workshop"
+    },
+    "time_evening": {
+      "flag": 9800,
+      "kind": "story",
+      "desc": "World time: evening. Starts with the cutscene when you open the big door from the Tomb of Oedon side into Oedon Chapel (or at the latest with the night)",
+      "source": "own: game event script m24_00 12400750 ('Play Cutscene, Change Time Period ... ID=1')",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): Amelia flag forced on, then touched the altar skull: the cutscene switched both on (evening alone, by the chapel door, not seen)"
+    },
+    "time_night": {
+      "flag": 9801,
+      "kind": "story",
+      "desc": "World time: night. Starts when you touch the skull on the altar after Vicar Amelia",
+      "source": "own: game event script m24_00 12401803 (Change Time Period ID=2)",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): Amelia flag forced on, then touched the altar skull: the cutscene switched both on (evening alone, by the chapel door, not seen)"
+    },
+    "time_blood_moon": {
+      "flag": 9802,
+      "kind": "story",
+      "desc": "World time: blood moon. Starts with the cutscene in the lake after Rom",
+      "source": "own: game event script m32 13201803 (Change Time Period ID=3)",
+      "verified": "live",
+      "quest": "gilbert",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): Rom flag forced on, warped to Moonside Lake: the cutscene switched it on"
+    },
+    "refuge_known": {
+      "flag": 9430,
+      "kind": "story",
+      "desc": "You know Oedon Chapel as a refuge and can send survivors there",
+      "source": "own: game talk script t240312 (Chapel Dweller)",
+      "verified": "live",
+      "quest": "oedon-chapel",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked to the Chapel Dweller until he finished; the game switched it on"
+    },
+    "clinic_known": {
+      "flag": 9431,
+      "kind": "story",
+      "desc": "You know Iosefka's Clinic as a refuge and can send survivors there",
+      "source": "own: game talk script t241314 (impostor)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at the clinic door at night; the game switched it on"
+    },
+    "gilbert_gift_flamesprayer": {
+      "flag": 9066,
+      "kind": "gift",
+      "desc": "Gilbert gave the Flamesprayer (lot 29000)",
+      "source": "own: game talk script t241319 machine 11; event common 9040",
+      "verified": "decompile",
+      "quest": "gilbert"
+    },
+    "gilbert_state_gone": {
+      "flag": 1243,
+      "kind": "npc_state",
+      "desc": "Gilbert state: stopped answering",
+      "source": "own: game event script m24_01 12410762",
+      "verified": "decompile",
+      "quest": "gilbert"
+    },
+    "gilbert_state_beast": {
+      "flag": 1246,
+      "kind": "npc_state",
+      "desc": "Gilbert state: turned into a beast (blood moon)",
+      "source": "own: game event script m24_01 12410762",
+      "verified": "live",
+      "quest": "gilbert",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game when Central Yharnam loaded after the blood moon"
+    },
+    "gilbert_state_dead": {
+      "flag": 1245,
+      "kind": "npc_state",
+      "desc": "Gilbert state: beast killed",
+      "source": "own: game event script m24_01 12410761",
+      "verified": "decompile",
+      "quest": "gilbert"
+    },
+    "gilbert_talk_first": {
+      "flag": 72410500,
+      "kind": "npc_talk",
+      "desc": "Gilbert: first talk done",
+      "source": "own: game talk script t241319",
+      "verified": "live",
+      "quest": "gilbert",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at his window; the game switched it on"
+    },
+    "gilbert_rune_looted": {
+      "flag": 50001300,
+      "kind": "pickup",
+      "desc": "Rune taken from the beast Gilbert became (lot 29010)",
+      "source": "own: item lot pickup flag (game params), lot 29010",
+      "verified": "decompile",
+      "quest": "gilbert"
+    },
+    "clinic_reward_skeptical_man": {
+      "flag": 9047,
+      "kind": "gift",
+      "desc": "Clinic reward for sending the narrow-minded man: Numbing Mist x2 (lot 24000)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_beggar": {
+      "flag": 9049,
+      "kind": "gift",
+      "desc": "Clinic reward for sending the afflicted beggar: Beast Blood Pellet x2 (lot 24020)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_girl": {
+      "flag": 9052,
+      "kind": "gift",
+      "desc": "Clinic reward for sending the little girl: Lead Elixir x2 (lot 24050)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_old_woman": {
+      "flag": 9048,
+      "kind": "gift",
+      "desc": "Clinic reward for sending the lonely old woman: Numbing Mist x2 (lot 24010)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_arianna": {
+      "flag": 9051,
+      "kind": "gift",
+      "desc": "Clinic reward for sending Arianna: Numbing Mist x2 (lot 24040)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_adella": {
+      "flag": 9050,
+      "kind": "gift",
+      "desc": "Clinic reward for sending Adella: Numbing Mist x2 (lot 24030)",
+      "source": "own: game talk script t241314 (reward machine: each survivor has its own flag); event common 9040",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "clinic_reward_all_six": {
+      "flag": 72410359,
+      "kind": "gift",
+      "desc": "Clinic reward for sending all six survivors: Blue Elixir x3 (lot 24060)",
+      "source": "own: game talk script t241314; event common 9100",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "impostor_cord_looted": {
+      "flag": 50000805,
+      "kind": "pickup",
+      "desc": "One Third of Umbilical Cord taken from the impostor Iosefka (lot 24075)",
+      "source": "own: item lot pickup flag (game params), lot 24075 (NpcParam 6071)",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "impostor_state_killed_early": {
+      "flag": 1148,
+      "kind": "npc_state",
+      "desc": "Impostor Iosefka state: killed before the blood moon",
+      "source": "own: game event script m24_01 12410658",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "impostor_state_mad": {
+      "flag": 1146,
+      "kind": "npc_state",
+      "desc": "Impostor Iosefka state: on the operating table, mad (blood moon)",
+      "source": "own: game event script m24_01 12410656",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game when Central Yharnam loaded after the blood moon"
+    },
+    "impostor_state_dead": {
+      "flag": 1149,
+      "kind": "npc_state",
+      "desc": "Impostor Iosefka state: dead after the blood moon",
+      "source": "own: game event script m24_01 12410677",
+      "verified": "decompile",
+      "quest": "iosefka"
+    },
+    "iosefka_talk_first": {
+      "flag": 72410300,
+      "kind": "npc_talk",
+      "desc": "Iosefka: first talk done",
+      "source": "own: game talk script t241313",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at the clinic door; the game switched it on"
+    },
+    "impostor_talk_first": {
+      "flag": 72410320,
+      "kind": "npc_talk",
+      "desc": "Impostor Iosefka: first talk done",
+      "source": "own: game talk script t241314",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at the clinic door at night; the game switched it on"
+    },
+    "arianna_state_chapel": {
+      "flag": 1224,
+      "kind": "npc_state",
+      "desc": "Arianna state: in Oedon Chapel",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_chapel_moon": {
+      "flag": 1225,
+      "kind": "npc_state",
+      "desc": "Arianna state: in the chapel, blood moon",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_pregnant": {
+      "flag": 1226,
+      "kind": "npc_state",
+      "desc": "Arianna state: in the chapel, pregnant (after The One Reborn)",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_birth": {
+      "flag": 1228,
+      "kind": "npc_state",
+      "desc": "Arianna state: gave birth in the sewer below the chapel (after Micolash)",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_birth_mad": {
+      "flag": 1229,
+      "kind": "npc_state",
+      "desc": "Arianna state: after the birth, spoken to",
+      "source": "own: game event script m24_01 12410830",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_to_clinic": {
+      "flag": 1233,
+      "kind": "npc_state",
+      "desc": "Arianna state: on the way to the clinic",
+      "source": "own: game event script m24_00 12400524",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_clinic": {
+      "flag": 1223,
+      "kind": "npc_state",
+      "desc": "Arianna state: in the clinic",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_to_chapel": {
+      "flag": 1232,
+      "kind": "npc_state",
+      "desc": "Arianna state: on the way to the chapel",
+      "source": "own: game event script m24_00 12400523",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_killed": {
+      "flag": 1222,
+      "kind": "npc_state",
+      "desc": "Arianna state: killed in the chapel",
+      "source": "own: game event script m24_00 12400521",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_killed_by_adella": {
+      "flag": 1230,
+      "kind": "npc_state",
+      "desc": "Arianna state: killed by Adella",
+      "source": "own: game event script m24_00 12400900",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_killed_by_beggar": {
+      "flag": 1231,
+      "kind": "npc_state",
+      "desc": "Arianna state: killed by the afflicted beggar",
+      "source": "own: game event script m24_00 12400629",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_state_too_late": {
+      "flag": 1234,
+      "kind": "npc_state",
+      "desc": "Arianna state: never sent anywhere before the blood moon",
+      "source": "own: game event script m24_00 12400520",
+      "verified": "live",
+      "quest": "arianna",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game right after the blood moon"
+    },
+    "arianna_state_dead_sewer": {
+      "flag": 1235,
+      "kind": "npc_state",
+      "desc": "Arianna state: dead after the birth",
+      "source": "own: game event script m24_01 12410831",
+      "verified": "decompile",
+      "quest": "oedon-chapel"
+    },
+    "arianna_state_dead_child": {
+      "flag": 1236,
+      "kind": "npc_state",
+      "desc": "Arianna state: died when her child was killed",
+      "source": "own: game event script m24_01 12410833",
+      "verified": "decompile",
+      "quest": "oedon-chapel"
+    },
+    "arianna_cord_looted": {
+      "flag": 50001205,
+      "kind": "pickup",
+      "desc": "One Third of Umbilical Cord taken from Arianna's child (lot 28040)",
+      "source": "own: item lot pickup flag (game params), lot 28040 (MSB character 2410771)",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_talk_window": {
+      "flag": 72400500,
+      "kind": "npc_talk",
+      "desc": "Arianna (window): first talk done",
+      "source": "own: game talk script t240218",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_sent_chapel": {
+      "flag": 72400501,
+      "kind": "npc_talk",
+      "desc": "Arianna was told to go to Oedon Chapel",
+      "source": "own: game talk script t240218",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_sent_clinic": {
+      "flag": 72400502,
+      "kind": "npc_talk",
+      "desc": "Arianna was told to go to the clinic",
+      "source": "own: game talk script t240218",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_blood_taken": {
+      "flag": 72400499,
+      "kind": "gift",
+      "desc": "Took Blood of Arianna at least once",
+      "source": "own: game talk script t240318",
+      "verified": "decompile",
+      "quest": "arianna"
+    },
+    "arianna_gesture_curtsy": {
+      "flag": 6746,
+      "kind": "gesture",
+      "desc": "Arianna gave the 'Curtsy' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "arianna"
+    },
+    "adella_state_chapel": {
+      "flag": 1304,
+      "kind": "npc_state",
+      "desc": "Adella state: in Oedon Chapel",
+      "source": "own: game event script m24_00 12400900",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_jealous": {
+      "flag": 1305,
+      "kind": "npc_state",
+      "desc": "Adella state: in the chapel, jealous of Arianna",
+      "source": "own: game event script m24_00 12400901",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_killed_arianna": {
+      "flag": 1306,
+      "kind": "npc_state",
+      "desc": "Adella state: in the chapel, killed Arianna",
+      "source": "own: game event script m24_00 12400900",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_mad": {
+      "flag": 1307,
+      "kind": "npc_state",
+      "desc": "Adella state: in the chapel, mad",
+      "source": "own: game event script m24_00 12400900",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_mad_killer": {
+      "flag": 1308,
+      "kind": "npc_state",
+      "desc": "Adella state: in the chapel, mad, killed Arianna",
+      "source": "own: game event script m24_00 12400900",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_trusts": {
+      "flag": 1301,
+      "kind": "npc_state",
+      "desc": "Adella state: trusts you (you wore Church attire)",
+      "source": "own: game event script m28 12800902",
+      "verified": "decompile"
+    },
+    "adella_state_to_chapel": {
+      "flag": 1313,
+      "kind": "npc_state",
+      "desc": "Adella state: on the way to the chapel",
+      "source": "own: game event script m28 12800903",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_to_clinic": {
+      "flag": 1314,
+      "kind": "npc_state",
+      "desc": "Adella state: on the way to the clinic",
+      "source": "own: game event script m28 12800904",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_to_ward": {
+      "flag": 1311,
+      "kind": "npc_state",
+      "desc": "Adella state: on the way to Cathedral Ward, no refuge",
+      "source": "own: game event script m28 12800905",
+      "verified": "decompile"
+    },
+    "adella_state_clinic": {
+      "flag": 1309,
+      "kind": "npc_state",
+      "desc": "Adella state: in the clinic",
+      "source": "own: game event script m24_01 12410813 / m28 12800911",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_killed": {
+      "flag": 1303,
+      "kind": "npc_state",
+      "desc": "Adella state: killed in the chapel",
+      "source": "own: game event script m24_00 12400903",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_killed_mad": {
+      "flag": 1317,
+      "kind": "npc_state",
+      "desc": "Adella state: killed in the chapel after she went mad",
+      "source": "own: game event script m24_00 12400903",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_killed_gaol": {
+      "flag": 1315,
+      "kind": "npc_state",
+      "desc": "Adella state: killed in the gaol",
+      "source": "own: game event script m28 12800901",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_killed_by_beggar": {
+      "flag": 1312,
+      "kind": "npc_state",
+      "desc": "Adella state: killed by the afflicted beggar",
+      "source": "own: game event script m24_00 12400629",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_state_too_late": {
+      "flag": 1316,
+      "kind": "npc_state",
+      "desc": "Adella state: left in the gaol until the blood moon",
+      "source": "own: game event script m28 12800911",
+      "verified": "live",
+      "quest": "adella",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game right after the blood moon"
+    },
+    "adella_state_dead_gaol": {
+      "flag": 1310,
+      "kind": "npc_state",
+      "desc": "Adella state: gone from the gaol, no refuge",
+      "source": "own: game event script m28 12800911",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_talk_gaol": {
+      "flag": 72800301,
+      "kind": "npc_talk",
+      "desc": "Adella (gaol): first talk after she trusts you",
+      "source": "own: game talk script t280322",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_gift_madman": {
+      "flag": 9069,
+      "kind": "gift",
+      "desc": "Adella gave Madman's Knowledge (lot 32000)",
+      "source": "own: game talk script t280322; event common 9040",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_sent_first": {
+      "flag": 72800305,
+      "kind": "npc_talk",
+      "desc": "Adella was told about a refuge (answer 1)",
+      "source": "own: game talk script t280322",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_sent_second": {
+      "flag": 72800306,
+      "kind": "npc_talk",
+      "desc": "Adella was told about a refuge (answer 2)",
+      "source": "own: game talk script t280322",
+      "verified": "decompile",
+      "quest": "adella"
+    },
+    "adella_blood_taken": {
+      "flag": 72400380,
+      "kind": "npc_talk",
+      "desc": "Adella (chapel): blood offered and first talk done",
+      "source": "community: BBSC-Yharnam-Together FLAGS.md (Adella gift talk 72400380); own: talk t240322",
+      "verified": "community",
+      "quest": "adella"
+    },
+    "adella_gesture_church_bow": {
+      "flag": 6747,
+      "kind": "gesture",
+      "desc": "Adella gave the 'Church Bow' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "adella"
+    },
+    "adella_gesture_church_bow_mad": {
+      "flag": 70000007,
+      "kind": "gesture",
+      "desc": "Adella gave the 'Church Bow' gesture (after killing Arianna). Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag",
+      "verified": "community",
+      "quest": "adella"
+    },
+    "girl_state_told_mother_dead": {
+      "flag": 1264,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: got the brooch and knows her mother is dead",
+      "source": "own: game event script m24_01 12410704",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_to_chapel": {
+      "flag": 1265,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: left for Oedon Chapel",
+      "source": "own: game event script m24_01 12410705",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_to_clinic": {
+      "flag": 1266,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: left for the clinic",
+      "source": "own: game event script m24_01 12410706",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_gone": {
+      "flag": 1267,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: gone (killed on the way)",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_clinic": {
+      "flag": 1268,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: in the clinic",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_sister": {
+      "flag": 1271,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: her older sister is at the window (blood moon)",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_sister_ribbon": {
+      "flag": 1272,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: the sister has the ribbon",
+      "source": "own: game event script m24_01 12410721",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_sister_dead": {
+      "flag": 1273,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: the sister is dead",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_state_silent": {
+      "flag": 1270,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: never spoken to before night: no answer",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "live",
+      "quest": "little-girl",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game at the next map load after night fell"
+    },
+    "girl_state_lost": {
+      "flag": 1269,
+      "kind": "npc_state",
+      "desc": "Gascoigne's daughter state: no longer there",
+      "source": "own: game event script m24_01 12410701",
+      "verified": "live",
+      "quest": "little-girl",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game when Central Yharnam loaded after the blood moon"
+    },
+    "red_ribbon_found": {
+      "flag": 50001400,
+      "kind": "pickup",
+      "desc": "Red Messenger Ribbon taken from the giant pig (lot 30010)",
+      "source": "own: item lot pickup flag (game params), lot 30010; event m24_01 12410713",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_gift_music_box": {
+      "flag": 9067,
+      "kind": "gift",
+      "desc": "The little girl gave the Tiny Music Box (lot 30000)",
+      "source": "own: game talk script t241320; event common 9040",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "girl_brooch_looted": {
+      "flag": 52410920,
+      "kind": "pickup",
+      "desc": "Red Jeweled Brooch picked up (Gascoigne's arena)",
+      "source": "own: data/item_locations.json (lot 2410920)",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "white_ribbon_looted": {
+      "flag": 50002200,
+      "kind": "pickup",
+      "desc": "White Messenger Ribbon picked up (below the girl's window)",
+      "source": "own: data/item_locations.json (lot 42000)",
+      "verified": "decompile",
+      "quest": "little-girl"
+    },
+    "old_woman_state_to_chapel": {
+      "flag": 1193,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: on the way to the chapel",
+      "source": "own: game event script m24_01 12410742",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_chapel": {
+      "flag": 1181,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: in the chapel",
+      "source": "own: game event script m24_01 12410744",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_chapel_night": {
+      "flag": 1185,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: in the chapel, night",
+      "source": "own: game event script m24_00 12400500",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_chapel_sedatives": {
+      "flag": 1186,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: in the chapel, thinks you are her child (after the second half of the Forbidden Woods)",
+      "source": "own: game event script m24_00 12400500",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_away": {
+      "flag": 1187,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: left the chapel to look for sedatives",
+      "source": "own: game event script m24_00 12400500",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_back": {
+      "flag": 1188,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: back in the chapel",
+      "source": "own: game event script m24_00 12400500",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_final": {
+      "flag": 1189,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: last state",
+      "source": "own: game event script m24_00 12400500",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_to_clinic": {
+      "flag": 1194,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: on the way to the clinic",
+      "source": "own: game event script m24_01 12410743",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_clinic": {
+      "flag": 1190,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: in the clinic",
+      "source": "own: game event script m24_01 12410745",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_killed": {
+      "flag": 1183,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: killed",
+      "source": "own: game event script m24_00 12400501",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_killed_by_beggar": {
+      "flag": 1191,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: killed by the afflicted beggar",
+      "source": "own: game event script m24_00 12400629",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_state_too_late": {
+      "flag": 1195,
+      "kind": "npc_state",
+      "desc": "Lonely old woman state: died at home at the blood moon",
+      "source": "own: game event script m24_01 12410741",
+      "verified": "live",
+      "quest": "old-woman",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game when Central Yharnam loaded after the blood moon"
+    },
+    "old_woman_talk_first": {
+      "flag": 72410380,
+      "kind": "npc_talk",
+      "desc": "Lonely old woman (window): first talk done",
+      "source": "own: game talk script t241316",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_sent": {
+      "flag": 72410384,
+      "kind": "npc_talk",
+      "desc": "Lonely old woman was told about a refuge",
+      "source": "own: game talk script t241316",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_gift_1": {
+      "flag": 9054,
+      "kind": "gift",
+      "desc": "Old woman gave Sedative x3 (lot 26000)",
+      "source": "own: game event script common 9040",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_gift_2": {
+      "flag": 9055,
+      "kind": "gift",
+      "desc": "Old woman gave Sedative x2 (lot 26010)",
+      "source": "own: game event script common 9040",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_gift_3": {
+      "flag": 9056,
+      "kind": "gift",
+      "desc": "Old woman gave Sedative (lot 26020)",
+      "source": "own: game event script common 9040",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "old_woman_gift_4": {
+      "flag": 9057,
+      "kind": "gift",
+      "desc": "Old woman gave Sedative (lot 26030)",
+      "source": "own: game event script common 9040",
+      "verified": "decompile",
+      "quest": "old-woman"
+    },
+    "skeptic_state_to_chapel": {
+      "flag": 1168,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: on the way to the chapel",
+      "source": "own: game event script m24_00 12400566",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_chapel": {
+      "flag": 1164,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: in the chapel",
+      "source": "own: game event script m24_00 12400560",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_chapel_moon": {
+      "flag": 1165,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: in the chapel, blood moon",
+      "source": "own: game event script m24_00 12400560",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_to_clinic": {
+      "flag": 1169,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: on the way to the clinic",
+      "source": "own: game event script m24_00 12400567",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_clinic": {
+      "flag": 1163,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: in the clinic",
+      "source": "own: game event script m24_00 12400560",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_killed": {
+      "flag": 1161,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: killed in the chapel",
+      "source": "own: game event script m24_00 12400561",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_killed_by_beggar": {
+      "flag": 1166,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: killed by the afflicted beggar",
+      "source": "own: game event script m24_00 12400629",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_state_too_late": {
+      "flag": 1170,
+      "kind": "npc_state",
+      "desc": "Narrow-minded man state: never sent away before the blood moon",
+      "source": "own: game event script m24_00 12400560",
+      "verified": "live",
+      "quest": "narrow-minded-man",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game right after the blood moon"
+    },
+    "skeptic_sent_chapel": {
+      "flag": 72400962,
+      "kind": "npc_talk",
+      "desc": "Narrow-minded man was told about a refuge (answer 1)",
+      "source": "own: game talk script t240215",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_sent_clinic": {
+      "flag": 72400963,
+      "kind": "npc_talk",
+      "desc": "Narrow-minded man was told about a refuge (answer 2)",
+      "source": "own: game talk script t240215",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "skeptic_talk_first": {
+      "flag": 72400960,
+      "kind": "npc_talk",
+      "desc": "Narrow-minded man (window): first talk done",
+      "source": "own: game talk script t240215",
+      "verified": "decompile",
+      "quest": "narrow-minded-man"
+    },
+    "beggar_state_to_chapel": {
+      "flag": 1208,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: on the way to the chapel",
+      "source": "own: game event script m27 12700705",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_chapel": {
+      "flag": 1205,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: in the chapel",
+      "source": "own: game event script m24_00 12400622",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_chapel_beast": {
+      "flag": 1207,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: in the chapel, beast form",
+      "source": "own: game event script m24_00 12405150",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_satisfied": {
+      "flag": 1211,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: done (everyone in the chapel is dead, or the blood moon came)",
+      "source": "own: game event script m24_00 12400624 / m27 12700720",
+      "verified": "live",
+      "quest": "afflicted-beggar",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game when Central Yharnam loaded after the blood moon"
+    },
+    "beggar_state_to_clinic": {
+      "flag": 1209,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: on the way to the clinic",
+      "source": "own: game event script m27 12700704",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_clinic": {
+      "flag": 1204,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: in the clinic",
+      "source": "own: game event script m24_00 12400623",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_dead_woods": {
+      "flag": 1203,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: killed in the Forbidden Woods",
+      "source": "own: game event script m27 12700701",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_dead_chapel": {
+      "flag": 1210,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: killed at the chapel",
+      "source": "own: game event script m24_00 12400611",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_state_beast_woods": {
+      "flag": 1202,
+      "kind": "npc_state",
+      "desc": "Afflicted beggar state: turned into a beast in the Forbidden Woods",
+      "source": "own: game event script m27 12705550",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_gift_cocktail": {
+      "flag": 9058,
+      "kind": "gift",
+      "desc": "Beggar gave Pungent Blood Cocktail x2 (lot 27000)",
+      "source": "own: game talk script t270317; event common 9040",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "beggar_rune_looted": {
+      "flag": 50001100,
+      "kind": "pickup",
+      "desc": "Caryll rune taken from the afflicted beggar (lot 27070)",
+      "source": "own: item lot pickup flag (game params), lot 27070",
+      "verified": "decompile",
+      "quest": "afflicted-beggar"
+    },
+    "dweller_state_killed": {
+      "flag": 1106,
+      "kind": "npc_state",
+      "desc": "Chapel Dweller state: killed",
+      "source": "own: game event script m24_00 12400706",
+      "verified": "decompile",
+      "quest": "oedon-chapel"
+    },
+    "dweller_state_killed_by_beggar": {
+      "flag": 1108,
+      "kind": "npc_state",
+      "desc": "Chapel Dweller state: killed by the afflicted beggar",
+      "source": "own: game event script m24_00 12400629",
+      "verified": "decompile",
+      "quest": "oedon-chapel"
+    },
+    "dweller_talk_first": {
+      "flag": 72400300,
+      "kind": "npc_talk",
+      "desc": "Chapel Dweller: first talk done",
+      "source": "own: game talk script t240312",
+      "verified": "live",
+      "quest": "oedon-chapel",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked to the Chapel Dweller until he finished; the game switched it on"
+    },
+    "dweller_gesture_triumph": {
+      "flag": 6753,
+      "kind": "gesture",
+      "desc": "Chapel Dweller gave the 'Triumph' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t240312)",
+      "verified": "community",
+      "quest": "oedon-chapel"
+    },
+    "alfred_state_moved": {
+      "flag": 1344,
+      "kind": "npc_state",
+      "desc": "Alfred state: moved near the Forbidden Woods gate (night)",
+      "source": "own: game event script m24_00 12400590",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): switched on by the game at the next map load after night fell"
+    },
+    "alfred_state_summons_given": {
+      "flag": 1347,
+      "kind": "npc_state",
+      "desc": "Alfred state: has the Unopened Summons",
+      "source": "own: game event script m24_00 12400591",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_in_cainhurst": {
+      "flag": 1348,
+      "kind": "npc_state",
+      "desc": "Alfred state: in the Queen's chamber",
+      "source": "own: game event script m25 12500050",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_cainhurst_talked": {
+      "flag": 1351,
+      "kind": "npc_state",
+      "desc": "Alfred state: in the Queen's chamber, spoken to",
+      "source": "own: game event script m25 12500051",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_dead_altar": {
+      "flag": 1343,
+      "kind": "npc_state",
+      "desc": "Alfred state: dead at the altar where you met him",
+      "source": "own: game event script m24_00 12400590",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_hostile_1": {
+      "flag": 1341,
+      "kind": "npc_state",
+      "desc": "Alfred state: hostile at the first spot",
+      "source": "own: game event script m24_00 (state block, talk 240333)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_killed_1": {
+      "flag": 1342,
+      "kind": "npc_state",
+      "desc": "Alfred state: killed at the first spot",
+      "source": "own: game event script m24_00 (state block)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_hostile_2": {
+      "flag": 1345,
+      "kind": "npc_state",
+      "desc": "Alfred state: hostile at the second spot",
+      "source": "own: game event script m24_00 (state block)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_killed_2": {
+      "flag": 1346,
+      "kind": "npc_state",
+      "desc": "Alfred state: killed at the second spot",
+      "source": "own: game event script m24_00 (state block)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_hostile_cainhurst": {
+      "flag": 1349,
+      "kind": "npc_state",
+      "desc": "Alfred state: hostile in Cainhurst",
+      "source": "own: game event script m25 12500053",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_state_killed_cainhurst": {
+      "flag": 1350,
+      "kind": "npc_state",
+      "desc": "Alfred state: killed in Cainhurst",
+      "source": "own: game event script m25 (state block)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "unopened_summons_looted": {
+      "flag": 52500910,
+      "kind": "pickup",
+      "desc": "Unopened Summons taken in the Vileblood Queen's chamber (lot 2500910)",
+      "source": "own: item lot pickup flag (game params), lot 2500910; event m25 12500600",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "cainhurst_summons_looted": {
+      "flag": 52410990,
+      "kind": "pickup",
+      "desc": "Cainhurst Summons taken in Iosefka's clinic (lot 2410990)",
+      "source": "own: item lot pickup flag (game params), lot 2410990; event m24_01 12410510",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_summons_given": {
+      "flag": 72400474,
+      "kind": "npc_talk",
+      "desc": "Gave Alfred the Unopened Summons (talk done)",
+      "source": "own: game talk script t240343",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_talk_first": {
+      "flag": 72400460,
+      "kind": "npc_talk",
+      "desc": "Alfred: first talk done",
+      "source": "own: game talk script t240333/t240343",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_gift_fire_paper": {
+      "flag": 9072,
+      "kind": "gift",
+      "desc": "Alfred gave Fire Paper x3 (lot 34000)",
+      "source": "own: game talk script t240333; event common 9040",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_gesture_pray": {
+      "flag": 6749,
+      "kind": "gesture",
+      "desc": "Alfred gave the 'Pray' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t240333)",
+      "verified": "community",
+      "quest": "alfred"
+    },
+    "alfred_gift_wheel_badge": {
+      "flag": 9073,
+      "kind": "gift",
+      "desc": "Alfred gave the Wheel Hunter Badge (lot 34010)",
+      "source": "own: game event script common 9040",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_talk_cainhurst": {
+      "flag": 72500340,
+      "kind": "npc_talk",
+      "desc": "Alfred (Queen's chamber): talked to",
+      "source": "own: game talk script t250324",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "alfred_gesture_roar": {
+      "flag": 6755,
+      "kind": "gesture",
+      "desc": "Alfred gave the 'Roar' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t250324)",
+      "verified": "community",
+      "quest": "alfred"
+    },
+    "alfred_rune_looted": {
+      "flag": 50001820,
+      "kind": "pickup",
+      "desc": "Rune taken from Alfred's body",
+      "source": "own: item lot pickup flag (game params), lot 34020 (NpcParam 6154)",
+      "verified": "decompile",
+      "quest": "alfred"
+    },
+    "annalise_state_alive": {
+      "flag": 1040,
+      "kind": "npc_state",
+      "desc": "Queen Annalise state: on her throne",
+      "source": "own: game event script m25 12500010",
+      "verified": "decompile"
+    },
+    "annalise_state_beaten": {
+      "flag": 1041,
+      "kind": "npc_state",
+      "desc": "Queen Annalise state: beaten by you",
+      "source": "own: game event script m25 12500015",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "annalise_state_flesh": {
+      "flag": 1042,
+      "kind": "npc_state",
+      "desc": "Queen Annalise state: only writhing flesh is left",
+      "source": "own: game event script m25 12500010",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "lamp_vileblood_queens_chamber": {
+      "flag": 12507830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Vileblood Queen's Chamber",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "community",
+      "quest": "annalise"
+    },
+    "annalise_gift_corruption": {
+      "flag": 9042,
+      "kind": "gift",
+      "desc": "Annalise gave the Corruption covenant rune (lot 17000)",
+      "source": "own: game talk script t250307; event common 9040",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "cainhurst_badge_held": {
+      "flag": 6649,
+      "kind": "item_held",
+      "desc": "Player holds the Cainhurst Badge",
+      "source": "community: BBSC-Yharnam-Together HeldItemFlag 6649 <- item 4117",
+      "verified": "community",
+      "quest": "annalise"
+    },
+    "annalise_gesture_respect": {
+      "flag": 6758,
+      "kind": "gesture",
+      "desc": "Annalise gave the 'Respect' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t250307)",
+      "verified": "community",
+      "quest": "annalise"
+    },
+    "annalise_gesture_deep_respect": {
+      "flag": 6759,
+      "kind": "gesture",
+      "desc": "Annalise gave the 'Deep Respect' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t250307)",
+      "verified": "community",
+      "quest": "annalise"
+    },
+    "annalise_queenly_flesh": {
+      "flag": 9043,
+      "kind": "gift",
+      "desc": "Queenly Flesh taken from the throne (lot 17010); given again each time you hold none",
+      "source": "own: game event script m25 12500020; common 9100",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "annalise_revived": {
+      "flag": 72500328,
+      "kind": "story",
+      "desc": "Annalise revived at the Altar of Despair (cleared again when you return to her)",
+      "source": "own: game event script m24_02 12420500; cleared by m25 12500010",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "djura_state_hostile": {
+      "flag": 1323,
+      "kind": "npc_state",
+      "desc": "Djura state: hostile",
+      "source": "own: game event script m23 12300703",
+      "verified": "decompile"
+    },
+    "djura_state_dead": {
+      "flag": 1324,
+      "kind": "npc_state",
+      "desc": "Djura state: dead",
+      "source": "own: game event script m23 12300704",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_state_friendly": {
+      "flag": 1325,
+      "kind": "npc_state",
+      "desc": "Djura state: friendly",
+      "source": "own: game event script m23 12300705",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_talk_back": {
+      "flag": 72300304,
+      "kind": "npc_talk",
+      "desc": "Djura: peaceful talk started (you came from behind)",
+      "source": "own: game talk script t230323",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_talk_spare": {
+      "flag": 72300305,
+      "kind": "npc_talk",
+      "desc": "Djura: promised to spare the beasts",
+      "source": "own: game talk script t230323",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_gift_badge": {
+      "flag": 9071,
+      "kind": "gift",
+      "desc": "Djura gave the Powder Keg Hunter Badge (lot 33000)",
+      "source": "own: game talk script t230323; event common 9040",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_badge_looted": {
+      "flag": 50001700,
+      "kind": "pickup",
+      "desc": "Powder Keg Hunter Badge taken from Djura's body (lot 33010)",
+      "source": "own: item lot pickup flag (game params), lot 33010",
+      "verified": "decompile",
+      "quest": "djura"
+    },
+    "djura_gesture_dust": {
+      "flag": 6757,
+      "kind": "gesture",
+      "desc": "Djura gave the 'Brush Off Dust' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t230323)",
+      "verified": "community",
+      "quest": "djura"
+    },
+    "patches_state_hostile": {
+      "flag": 1430,
+      "kind": "npc_state",
+      "desc": "Patches state: hostile",
+      "source": "own: game event script m32 13200108",
+      "verified": "decompile",
+      "quest": "patches"
+    },
+    "patches_state_dead": {
+      "flag": 1431,
+      "kind": "npc_state",
+      "desc": "Patches state: dead",
+      "source": "own: game event script m32 13200110",
+      "verified": "decompile",
+      "quest": "patches"
+    },
+    "tonsil_window_sickroom": {
+      "flag": 73200334,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Gilbert, Central Yharnam lamp)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241354); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_old_woman": {
+      "flag": 73200332,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (old woman, Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241352); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_girl": {
+      "flag": 73200335,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (little girl, Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241355); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_arianna": {
+      "flag": 73200333,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Arianna, Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240353); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_central_1": {
+      "flag": 73200330,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241350); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_1": {
+      "flag": 73200331,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240351); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_central_2": {
+      "flag": 73200340,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241360); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_central_3": {
+      "flag": 73200341,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241361); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_2": {
+      "flag": 73200342,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240362); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_3": {
+      "flag": 73200343,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240363); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_4": {
+      "flag": 73200344,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240364); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_central_4": {
+      "flag": 73200350,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241370); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_central_5": {
+      "flag": 73200351,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Central Yharnam)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t241371); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_5": {
+      "flag": 73200352,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240372); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_cathedral_6": {
+      "flag": 73200353,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Cathedral Ward)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t240373); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_hemwick": {
+      "flag": 73200354,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Hemwick)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t220374); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_woods": {
+      "flag": 73200355,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at a window (Forbidden Woods house)",
+      "source": "community: BBSC-Yharnam-Together GiftTalkFlag (t270375); own: talk scripts",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "tonsil_window_skeptic": {
+      "flag": 72400972,
+      "kind": "npc_talk",
+      "desc": "Tonsil Stone talk done at the narrow-minded man's window (Cathedral Ward)",
+      "source": "own: game talk script t240215",
+      "verified": "decompile",
+      "quest": "patches"
+    },
+    "lamp_lecture_building": {
+      "flag": 13207830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Lecture Building",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "quest": "patches",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Lecture Building, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_nightmare_frontier": {
+      "flag": 13307810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Nightmare Frontier",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "quest": "patches",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Nightmare Frontier, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "patches_talk_face": {
+      "flag": 73200321,
+      "kind": "npc_talk",
+      "desc": "Patches (Lecture Building): talked to",
+      "source": "own: game talk script t320329",
+      "verified": "decompile",
+      "quest": "patches"
+    },
+    "patches_gift_rune": {
+      "flag": 9077,
+      "kind": "gift",
+      "desc": "Patches gave a Caryll rune (lot 39010)",
+      "source": "own: game talk script t320329; event common 9040",
+      "verified": "decompile",
+      "quest": "patches"
+    },
+    "patches_gesture_beg": {
+      "flag": 6756,
+      "kind": "gesture",
+      "desc": "Patches gave the 'Beg for Life' gesture. Stays on in New Game Plus",
+      "source": "community: BBSC-Yharnam-Together GestureFlag (t320329)",
+      "verified": "community",
+      "quest": "patches"
+    },
+    "hair_ornament_looted": {
+      "flag": 52110800,
+      "kind": "pickup",
+      "desc": "Small Hair Ornament taken in the Abandoned Old Workshop (lot 2110800)",
+      "source": "own: item lot pickup flag (game params), lot 2110800; event m21_01 12110300",
+      "verified": "live",
+      "quest": "doll",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): inspected the shelf / the altar in the Abandoned Old Workshop"
+    },
+    "doll_tear_stone": {
+      "flag": 72100112,
+      "kind": "npc_talk",
+      "desc": "The Doll got the hair ornament and gave the Tear Stone",
+      "source": "own: game talk script t210304; event m21_00 12100123",
+      "verified": "live",
+      "quest": "doll",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): handed the hair ornament to the Doll"
+    },
+    "logarius_crown_used": {
+      "flag": 12500810,
+      "kind": "story",
+      "desc": "Crown of Illusions used at Martyr Logarius' throne: the way to the Queen is visible",
+      "source": "own: game event script m25 12500810 (ends when the castle appears)",
+      "verified": "decompile",
+      "quest": "annalise"
+    },
+    "dlc_nightmare_entered": {
+      "flag": 13401000,
+      "kind": "area",
+      "desc": "Arrived in the Hunter's Nightmare after being grabbed outside Oedon Chapel (12401000 is only on during the warp)",
+      "source": "own: game event script m34 13401000",
+      "verified": "live",
+      "quest": "old-hunters",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): grabbed in the graveyard below Oedon Chapel with the Eye in the inventory"
+    },
+    "iosefka_gave_vial": {
+      "flag": 72410301,
+      "kind": "gift",
+      "desc": "Iosefka has just given her Blood Vial (cleared again when evening comes)",
+      "source": "own: game talk script t241313",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at the clinic door; the game switched it on"
+    },
+    "iosefka_talk_after_vial": {
+      "flag": 72410302,
+      "kind": "npc_talk",
+      "desc": "Iosefka: talked to again after she gave her Blood Vial",
+      "source": "own: game talk script t241313",
+      "verified": "live",
+      "quest": "iosefka",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): talked at the clinic door; the game switched it on"
+    },
+    "lamp_mergos_loft_base": {
+      "flag": 12607870,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Mergo's Loft: Base",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Mergo's Loft: Base, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_hypogean_gaol": {
+      "flag": 12807850,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Hypogean Gaol",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Hypogean Gaol, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_old_yharnam": {
+      "flag": 12307810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Old Yharnam",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Old Yharnam, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_hemwick_charnel_lane": {
+      "flag": 12207810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Hemwick Charnel Lane",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Hemwick Charnel Lane, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_upper_cathedral_ward": {
+      "flag": 12427810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Upper Cathedral Ward",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Upper Cathedral Ward, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_mergos_loft_middle": {
+      "flag": 12607850,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Mergo's Loft: Middle",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Mergo's Loft: Middle, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_dlc_hunters_nightmare": {
+      "flag": 13407810,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: [DLC] Hunter's Nightmare",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to [DLC] Hunter's Nightmare, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_dlc_nightmare_church": {
+      "flag": 13407830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: [DLC] Nightmare Church",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to [DLC] Nightmare Church, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_yahargul_chapel": {
+      "flag": 12807870,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: Yahar'gul Chapel",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to Yahar'gul Chapel, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "lamp_dlc_lighthouse_hut": {
+      "flag": 13607830,
+      "kind": "lamp_lit",
+      "desc": "Lamp lit: [DLC] Lighthouse Hut",
+      "source": "community: BBSC-Yharnam-Together lamp formula (10007810 + map*10000 + lamp*20)",
+      "verified": "live",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): warped to [DLC] Lighthouse Hut, walked to the unlit lamp, pressed Cross: the game switched the flag on"
+    },
+    "ending_seen_sunrise": {
+      "flag": 6600,
+      "kind": "story",
+      "desc": "The ending 'Yharnam Sunrise' was reached once. Stays on in New Game Plus",
+      "source": "own: game event scripts m21_00 12100000 / 12100002 / 12100180",
+      "verified": "decompile",
+      "quest": "main-path"
+    },
+    "ending_seen_honoring_wishes": {
+      "flag": 6601,
+      "kind": "story",
+      "desc": "The ending 'Honoring Wishes' was reached once. Stays on in New Game Plus",
+      "source": "own: game event scripts m21_00 12100000 / 12100002 / 12100180",
+      "verified": "live",
+      "quest": "main-path",
+      "live_set": "2026-12-11 instance 2 (copy of the real save): Gehrman flag forced on, walked into his field: the game played ending B, switched this on, started New Game Plus, and it was still on afterwards"
+    },
+    "ending_seen_childhood": {
+      "flag": 6602,
+      "kind": "story",
+      "desc": "The ending 'Childhood's Beginning' was reached once. Stays on in New Game Plus",
+      "source": "own: game event scripts m21_00 12100000 / 12100002 / 12100180",
+      "verified": "decompile",
+      "quest": "main-path"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "old-woman",
+  "name": "Lonely Old Woman",
+  "aliases": [
+    "old woman",
+    "lonely old woman",
+    "old lady",
+    "sedatives"
+  ],
+  "category": "npc",
+  "giver": "Old woman (window above the Central Yharnam sewer)",
+  "summary": "A grumpy old woman you can send to safety. In Oedon Chapel she later gives you Sedatives.",
+  "reward": [
+    "Sedative (several times)"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_00 12400500-12400514, m24_01 12410740-12410750; talks 241316, 240316.",
+  "failure_rules": [
+    "Send her away before the blood moon (Rom) or she dies at home.",
+    "Sent to the clinic she is lost (reward: Numbing Mist x2).",
+    "If she leaves the chapel to fetch more sedatives and you keep asking, she may not come back.",
+    "The afflicted beggar kills her if he is in the chapel."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Talk to her at her window",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "old_woman_state_too_late"
+        ]
+      },
+      "text": "Near Eileen's room above the sewer, a dog barks in a cage next to her window.",
+      "goal": {
+        "place": "Old woman's window (Central Yharnam sewer side)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -121.1,
+          -43.5,
+          -46.5
+        ],
+        "source": "MSB character 2410730 (talk 241316)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to her",
+          "flag": "old_woman_talk_first"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Send her to Oedon Chapel",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "old_woman_state_too_late"
+        ]
+      },
+      "text": "You can only offer a refuge you know: talk to the Oedon Chapel Dweller first (chapel), or to the voice at Iosefka's clinic door after Father Gascoigne (clinic). Tell her about Oedon Chapel; she moves after you reload the area.",
+      "goal": {
+        "place": "Old woman's window (Central Yharnam sewer side)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -121.1,
+          -43.5,
+          -46.5
+        ],
+        "source": "MSB character 2410730 (talk 241316)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Send her to a refuge",
+          "any_flag": [
+            "old_woman_sent",
+            "old_woman_state_to_chapel",
+            "old_woman_state_chapel",
+            "old_woman_state_chapel_night",
+            "old_woman_state_chapel_sedatives",
+            "old_woman_state_away",
+            "old_woman_state_back",
+            "old_woman_state_final",
+            "old_woman_state_to_clinic",
+            "old_woman_state_clinic",
+            "old_woman_state_killed",
+            "old_woman_state_killed_by_beggar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Get Sedatives from her",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "old_woman_state_killed",
+          "old_woman_state_killed_by_beggar",
+          "old_woman_state_to_clinic",
+          "old_woman_state_clinic"
+        ]
+      },
+      "text": "She changes after night falls and you reach the second half of the Forbidden Woods: then she takes you for her child. Say that you have your woes and she gives you Sedatives; come back for more.",
+      "goal": {
+        "place": "Lonely old woman (Oedon Chapel)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          2.9,
+          -10.6,
+          105.8
+        ],
+        "source": "MSB character 2400730 (talk 240316)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Receive Sedatives",
+          "any_flag": [
+            "old_woman_gift_1",
+            "old_woman_gift_2",
+            "old_woman_gift_3",
+            "old_woman_gift_4"
+          ]
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "old_woman_state_too_late"
+      ],
+      "text": "She died at home: the blood moon came before you sent her away"
+    },
+    {
+      "any_flag": [
+        "old_woman_state_killed",
+        "old_woman_state_killed_by_beggar"
+      ],
+      "text": "The old woman was killed"
+    },
+    {
+      "any_flag": [
+        "old_woman_state_to_clinic",
+        "old_woman_state_clinic"
+      ],
+      "text": "She was sent to the clinic and is lost"
+    }
+  ]
+}

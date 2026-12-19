@@ -1,0 +1,169 @@
+{
+  "id": "simon",
+  "name": "Simon the Harrowed",
+  "aliases": [
+    "simon",
+    "simon the harrowed",
+    "bowblade",
+    "simon's bowblade",
+    "harrowed hunter"
+  ],
+  "category": "dlc",
+  "giver": "Simon (Hunter's Nightmare)",
+  "summary": "A ragged hunter who wants the secret of the Nightmare uncovered. Meet him four times; he leaves you his Bowblade and the key to Brador's cell.",
+  "reward": [
+    "Simon's Bowblade",
+    "Underground Cell Inner Chamber Key"
+  ],
+  "source": "Quest logic: Fextralife wiki (The Old Hunters pages), checked against and corrected by the game's own scripts. Talks 340504, 340509, 350510, 360513; events m34 13400950, 13400953, m35 13500950-13500953, m36 13600950-13600956.",
+  "failure_rules": [
+    "Killing him at any meeting gives you the Bowblade at once, but ends his story (no cell key from him).",
+    "If you go into the Fishing Hamlet without meeting him earlier he may not be there."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Meet Simon",
+      "area": "Hunter's Nightmare",
+      "missable": true,
+      "text": "He stands behind the big door next to the first lamp. The door only opens from his side: go round through the streets to reach him, then open it as a shortcut. Tell him that nightmares are fascinating.",
+      "goal": {
+        "place": "Simon (near the first lamp)",
+        "map": "m34_00_00_00",
+        "packed_map": "0x22000000",
+        "pos": [
+          -482.8,
+          1490.3,
+          -473.1
+        ],
+        "source": "MSB character 3400902 (talk 340504)",
+        "warp_lamp": "[DLC] Hunter's Nightmare"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to him",
+          "flag": "dlc_simon_talk_first"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Talk to him after Ludwig",
+      "area": "Hunter's Nightmare",
+      "missable": true,
+      "optional": true,
+      "text": "After Ludwig is dead Simon is in Ludwig's arena, beside the severed head.",
+      "goal": {
+        "place": "Simon (beside Ludwig's head)",
+        "map": "m34_00_00_00",
+        "packed_map": "0x22000000",
+        "pos": [
+          -401.5,
+          1503.8,
+          -749.2
+        ],
+        "source": "MSB character 3400903 (talk 340509)",
+        "warp_lamp": "[DLC] Underground Corpse Pile"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Defeat Ludwig",
+          "flag": "boss_ludwig"
+        },
+        {
+          "id": "s2.b",
+          "text": "Talk to him",
+          "any_flag": [
+            "dlc_simon_head_talk_first",
+            "dlc_simon_head_talk_second"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Talk to him in the Research Hall",
+      "area": "Research Hall",
+      "missable": true,
+      "optional": true,
+      "text": "He waits on the ground floor of the Research Hall next to the lamp and asks you to kill Lady Maria.",
+      "goal": {
+        "place": "Simon (Research Hall)",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -321.0,
+          1553.0,
+          -822.3
+        ],
+        "source": "MSB character 3500900 (talk 350510)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Talk to him",
+          "any_flag": [
+            "dlc_simon_research_talk",
+            "dlc_simon_research_talk2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Find him dying in the Fishing Hamlet",
+      "area": "Fishing Hamlet",
+      "missable": true,
+      "text": "A bell rings in the hamlet: a killer hunts him. On the way to the Lighthouse Hut, next to the shortcut lift, he lies wounded. Talk to him until he dies and take what he leaves.",
+      "goal": {
+        "place": "Simon (Fishing Hamlet)",
+        "map": "m36_00_00_00",
+        "packed_map": "0x24000000",
+        "pos": [
+          -655.1,
+          1614.6,
+          -871.1
+        ],
+        "source": "MSB character 3600905 (talk 360513)",
+        "warp_lamp": "[DLC] Lighthouse Hut"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Talk to him until he dies",
+          "any_flag": [
+            "dlc_simon_bowblade_fishing",
+            "dlc_simon_dead_fishing"
+          ]
+        },
+        {
+          "id": "s4.b",
+          "text": "Take the Underground Cell Inner Chamber Key",
+          "flag": "dlc_cell_inner_key_pickup",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "dlc_simon_dead_meet1",
+        "dlc_simon_dead_meet2",
+        "dlc_simon_dead_meet3"
+      ],
+      "text": "Simon was killed before the Fishing Hamlet"
+    },
+    {
+      "any_flag": [
+        "dlc_simon_hostile_1",
+        "dlc_simon_hostile_2",
+        "dlc_simon_hostile_3"
+      ],
+      "text": "Simon turned hostile"
+    }
+  ]
+}

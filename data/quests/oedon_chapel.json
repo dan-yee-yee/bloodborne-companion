@@ -1,0 +1,246 @@
+{
+  "id": "oedon-chapel",
+  "name": "Oedon Chapel Refuge (the Chapel Dweller)",
+  "aliases": [
+    "chapel dweller",
+    "oedon chapel",
+    "refuge",
+    "survivors",
+    "send survivors",
+    "blind man",
+    "agatha"
+  ],
+  "category": "npc",
+  "giver": "Chapel Dweller (red-robed man in Oedon Chapel)",
+  "summary": "He keeps the chapel safe with incense and asks you to send survivors. Bring the old woman, Arianna, Adella and the narrow-minded man, but never the beggar.",
+  "reward": [
+    "Triumph gesture",
+    "Pebble"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_00 12400700-12400732, 12400629; talk 240312.",
+  "failure_rules": [
+    "Survivors can only be sent before the blood moon (Rom).",
+    "Never send the afflicted beggar here: he kills the others one by one.",
+    "Jealous Adella kills Arianna if you keep taking only Arianna's blood."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Talk to the Chapel Dweller",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "He sits beside the Cathedral Ward lamp. Agree to send survivors; from then on you can offer the chapel to people you meet.",
+      "goal": {
+        "place": "Oedon Chapel Dweller (next to the Cathedral Ward lamp)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          24.6,
+          -9.5,
+          102.1
+        ],
+        "source": "MSB character 2400700 (talk 240312)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to him",
+          "flag": "dweller_talk_first"
+        },
+        {
+          "id": "s1.b",
+          "text": "Agree to send survivors",
+          "flag": "refuge_known"
+        },
+        {
+          "id": "s1.c",
+          "text": "Talk again after survivors arrived: 'Triumph' gesture",
+          "flag": "dweller_gesture_triumph",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Send the old woman",
+      "area": "Central Yharnam",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "old_woman_state_too_late",
+          "old_woman_state_to_clinic",
+          "old_woman_state_clinic"
+        ]
+      },
+      "text": "Window above the Central Yharnam sewer. See the quest \"Lonely Old Woman\".",
+      "goal": {
+        "place": "Old woman's window (Central Yharnam sewer side)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -121.1,
+          -43.5,
+          -46.5
+        ],
+        "source": "MSB character 2410730 (talk 241316)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "The old woman is in the chapel",
+          "any_flag": [
+            "old_woman_state_to_chapel",
+            "old_woman_state_chapel",
+            "old_woman_state_chapel_night",
+            "old_woman_state_chapel_sedatives",
+            "old_woman_state_away",
+            "old_woman_state_back",
+            "old_woman_state_final",
+            "old_woman_state_killed",
+            "old_woman_state_killed_by_beggar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Send Arianna",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "arianna_state_too_late",
+          "arianna_state_to_clinic",
+          "arianna_state_clinic"
+        ]
+      },
+      "text": "Window in the lanes west of the Cathedral Ward lamp. See the quest \"Arianna\".",
+      "goal": {
+        "place": "Arianna's window (Cathedral Ward)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -125.5,
+          -9.8,
+          143.5
+        ],
+        "source": "MSB character 2400752 (talk 240218)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Arianna is in the chapel",
+          "any_flag": [
+            "arianna_state_to_chapel",
+            "arianna_state_chapel",
+            "arianna_state_chapel_moon",
+            "arianna_state_pregnant",
+            "arianna_state_birth",
+            "arianna_state_birth_mad",
+            "arianna_state_killed",
+            "arianna_state_killed_by_adella",
+            "arianna_state_killed_by_beggar",
+            "arianna_state_dead_sewer",
+            "arianna_state_dead_child"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Send the narrow-minded man",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "skeptic_state_too_late",
+          "skeptic_state_to_clinic",
+          "skeptic_state_clinic"
+        ]
+      },
+      "text": "Window near Arianna's. He goes to the place you do NOT name: tell him about the clinic.",
+      "goal": {
+        "place": "Narrow-minded man's window (Cathedral Ward)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -130.2,
+          -9.4,
+          154.7
+        ],
+        "source": "MSB character 2400766 (talk 240215)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "The narrow-minded man is in the chapel",
+          "any_flag": [
+            "skeptic_state_to_chapel",
+            "skeptic_state_chapel",
+            "skeptic_state_chapel_moon",
+            "skeptic_state_killed",
+            "skeptic_state_killed_by_beggar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Send Adella",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "adella_state_too_late",
+          "adella_state_killed_gaol",
+          "adella_state_dead_gaol",
+          "adella_state_clinic",
+          "adella_state_to_clinic"
+        ]
+      },
+      "text": "Cell in the Hypogean Gaol; wear Church attire. See the quest \"Adella the Nun\".",
+      "goal": {
+        "place": "Adella (cell in the Hypogean Gaol)",
+        "map": "m28_00_00_00",
+        "packed_map": "0x1c000000",
+        "pos": [
+          272.8,
+          -126.4,
+          -69.7
+        ],
+        "source": "MSB character 2800670 (talk 280322)",
+        "warp_lamp": "Hypogean Gaol"
+      },
+      "substeps": [
+        {
+          "id": "s5.a",
+          "text": "Adella is in the chapel",
+          "any_flag": [
+            "adella_state_to_chapel",
+            "adella_state_chapel",
+            "adella_state_jealous",
+            "adella_state_killed_arianna",
+            "adella_state_mad",
+            "adella_state_mad_killer",
+            "adella_state_killed",
+            "adella_state_killed_mad",
+            "adella_state_killed_by_beggar"
+          ]
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "dweller_state_killed",
+        "dweller_state_killed_by_beggar"
+      ],
+      "text": "The Chapel Dweller is dead"
+    }
+  ]
+}

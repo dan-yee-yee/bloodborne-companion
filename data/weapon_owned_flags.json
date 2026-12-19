@@ -1,0 +1,286 @@
+{
+ "source": "community: BBSC-Yharnam-Together emulator/src/core/bloodborne_flags.h OwnedWeaponFlags (L308-355). Flag ON once the weapon (any upgrade) has been in the inventory. Unverified in our build.",
+ "verified": "community",
+ "weapons": {
+  "7010000": {
+   "flag": 5100,
+   "name": "Uncanny Saw Cleaver"
+  },
+  "7110000": {
+   "flag": 5120,
+   "name": "Uncanny Saw Spear"
+  },
+  "22010000": {
+   "flag": 5121,
+   "name": "Uncanny Threaded Cane"
+  },
+  "5010000": {
+   "flag": 5140,
+   "name": "Uncanny Hunter Axe"
+  },
+  "8010000": {
+   "flag": 5160,
+   "name": "Uncanny Kirkhammer"
+  },
+  "7120000": {
+   "flag": 5161,
+   "name": "Lost Saw Spear"
+  },
+  "7020000": {
+   "flag": 5162,
+   "name": "Lost Saw Cleaver"
+  },
+  "10010000": {
+   "flag": 5163,
+   "name": "Uncanny Rifle Spear"
+  },
+  "11010000": {
+   "flag": 5180,
+   "name": "Uncanny Stake Driver"
+  },
+  "8110000": {
+   "flag": 5200,
+   "name": "Ludwig's Uncanny Holy Blade"
+  },
+  "2010000": {
+   "flag": 5201,
+   "name": "Uncanny Chikage"
+  },
+  "12010000": {
+   "flag": 5202,
+   "name": "Logarius' Uncanny Wheel"
+  },
+  "10110000": {
+   "flag": 5203,
+   "name": "Uncanny Reiterpallasch"
+  },
+  "9010000": {
+   "flag": 5220,
+   "name": "Uncanny Beast Claw"
+  },
+  "5020000": {
+   "flag": 5221,
+   "name": "Lost Hunter Axe"
+  },
+  "13010000": {
+   "flag": 5222,
+   "name": "Uncanny Tonitrus"
+  },
+  "10020000": {
+   "flag": 5223,
+   "name": "Lost Rifle Spear"
+  },
+  "5120000": {
+   "flag": 5240,
+   "name": "Lost Burial Blade"
+  },
+  "4020000": {
+   "flag": 5241,
+   "name": "Lost Blade of Mercy"
+  },
+  "2020000": {
+   "flag": 5242,
+   "name": "Lost Chikage"
+  },
+  "12020000": {
+   "flag": 5243,
+   "name": "Logarius' Lost Wheel"
+  },
+  "10120000": {
+   "flag": 5244,
+   "name": "Lost Reiterpallasch"
+  },
+  "9020000": {
+   "flag": 5260,
+   "name": "Lost Beast Claw"
+  },
+  "5110000": {
+   "flag": 5261,
+   "name": "Uncanny Burial Blade"
+  },
+  "4010000": {
+   "flag": 5262,
+   "name": "Uncanny Blade of Mercy"
+  },
+  "13020000": {
+   "flag": 5263,
+   "name": "Lost Tonitrus"
+  },
+  "11020000": {
+   "flag": 5264,
+   "name": "Lost Stake Driver"
+  },
+  "8120000": {
+   "flag": 5280,
+   "name": "Ludwig's Lost Holy Blade"
+  },
+  "8020000": {
+   "flag": 5281,
+   "name": "Lost Kirkhammer"
+  },
+  "22020000": {
+   "flag": 5282,
+   "name": "Lost Threaded Cane"
+  },
+  "23010000": {
+   "flag": 5500,
+   "name": "Uncanny Beasthunter Saif"
+  },
+  "23020000": {
+   "flag": 5501,
+   "name": "Lost Beasthunter Saif"
+  },
+  "24010000": {
+   "flag": 5502,
+   "name": "Uncanny Beast Cutter"
+  },
+  "24020000": {
+   "flag": 5503,
+   "name": "Lost Beast Cutter"
+  },
+  "30010000": {
+   "flag": 5504,
+   "name": "Uncanny Church Pick"
+  },
+  "30020000": {
+   "flag": 5505,
+   "name": "Lost Church Pick"
+  },
+  "32010000": {
+   "flag": 5506,
+   "name": "Uncanny Bowblade"
+  },
+  "32020000": {
+   "flag": 5507,
+   "name": "Lost Bowblade"
+  },
+  "26010000": {
+   "flag": 5508,
+   "name": "Uncanny Holy Moonlight Sword"
+  },
+  "26020000": {
+   "flag": 5509,
+   "name": "Lost Holy Moonlight Sword"
+  },
+  "27010000": {
+   "flag": 5510,
+   "name": "Uncanny Rakuyo"
+  },
+  "27020000": {
+   "flag": 5511,
+   "name": "Lost Rakuyo"
+  },
+  "31010000": {
+   "flag": 5512,
+   "name": "Uncanny Whirligig Saw"
+  },
+  "31020000": {
+   "flag": 5513,
+   "name": "Lost Whirligig Saw"
+  },
+  "28010000": {
+   "flag": 5514,
+   "name": "Uncanny Boom Hammer"
+  },
+  "28020000": {
+   "flag": 5515,
+   "name": "Lost Boom Hammer"
+  },
+  "29010000": {
+   "flag": 5516,
+   "name": "Uncanny Bloodletter"
+  },
+  "29020000": {
+   "flag": 5517,
+   "name": "Lost Bloodletter"
+  },
+  "25010000": {
+   "flag": 5518,
+   "name": "Uncanny Amygdalan Arm"
+  },
+  "25020000": {
+   "flag": 5519,
+   "name": "Lost Amygdalan Arm"
+  },
+  "38010000": {
+   "flag": 5520,
+   "name": "Uncanny Parasite"
+  },
+  "38020000": {
+   "flag": 5521,
+   "name": "Lost Parasite"
+  },
+  "9000000": {
+   "flag": 6680,
+   "name": "Beast Claw"
+  },
+  "15000000": {
+   "flag": 6681,
+   "name": "Cannon"
+  },
+  "20000000": {
+   "flag": 6682,
+   "name": "Hunter's Torch"
+  },
+  "23000000": {
+   "flag": 6683,
+   "name": "Beasthunter Saif"
+  },
+  "24000000": {
+   "flag": 6684,
+   "name": "Beast Cutter"
+  },
+  "30000000": {
+   "flag": 6685,
+   "name": "Church Pick"
+  },
+  "32000000": {
+   "flag": 6686,
+   "name": "Simon's Bowblade"
+  },
+  "26000000": {
+   "flag": 6687,
+   "name": "Holy Moonlight Sword"
+  },
+  "27000000": {
+   "flag": 6688,
+   "name": "Rakuyo"
+  },
+  "31000000": {
+   "flag": 6689,
+   "name": "Whirligig Saw"
+  },
+  "28000000": {
+   "flag": 6690,
+   "name": "Boom Hammer"
+  },
+  "29000000": {
+   "flag": 6691,
+   "name": "Bloodletter"
+  },
+  "25000000": {
+   "flag": 6692,
+   "name": "Amygdalan Arm"
+  },
+  "38000000": {
+   "flag": 6693,
+   "name": "Kos Parasite"
+  },
+  "33000000": {
+   "flag": 6694,
+   "name": "Gatling Gun"
+  },
+  "35000000": {
+   "flag": 6695,
+   "name": "Church Cannon"
+  },
+  "34000000": {
+   "flag": 6696,
+   "name": "Fist of Gratia"
+  },
+  "19100000": {
+   "flag": 6697,
+   "name": "Loch Shield"
+  }
+ }
+}

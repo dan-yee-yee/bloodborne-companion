@@ -1,0 +1,80 @@
+# Bloodborne terms to bias Whisper (one per line; # = comment).
+# ORDER = PRIORITY: Whisper's prompt holds only ~220 tokens (~45 terms), the rest is cut (see voice.py --terms).
+# Put hard-to-spell names first; common English words last (Whisper already gets those right).
+Bloodborne
+Amygdalan Arm
+Amygdala
+Yahar'gul
+Byrgenwerth
+Pthumerian
+Micolash
+Ebrietas
+Iosefka
+Gehrman
+Djura
+Arianna
+Annalise
+Logarius
+Gascoigne
+Ludwig the Accursed
+Kirkhammer
+Rakuyo
+Chikage
+Beast Cutter
+Beast Claw
+Saw Cleaver
+Threaded Cane
+Hunter Blunderbuss
+Hunter Pistol
+Blade of Mercy
+Burial Blade
+Cainhurst Castle
+Hemwick Charnel Lane
+Hypogean Gaol
+Yharnam
+Cleric Beast
+Vicar Amelia
+Rom the Vacuous Spider
+Mergo's Wet Nurse
+Orphan of Kos
+Lady Maria
+Moon Presence
+Celestial Emissary
+Hunter's Dream
+Great Bridge
+Quicksilver Bullet
+Bloodtinge
+Blood Echoes
+Hunter Chief Emblem
+# Lower priority (usually cut):
+Father Gascoigne
+Blood-Starved Beast
+Witch of Hemwick
+Shadows of Yharnam
+One Reborn
+Martyr Logarius
+Central Yharnam
+Cathedral Ward
+Old Yharnam
+Forbidden Woods
+Nightmare Frontier
+Nightmare of Mensis
+Fishing Hamlet
+Lecture Building
+Eileen the Crow
+Alfred
+Henryk
+Master Willem
+Laurence
+Ludwig's Holy Blade
+Hunter Axe
+Evelyn
+Logarius' Wheel
+Blood Vial
+Insight
+Great One
+Healing Church
+Chalice Dungeon
+Beasthood
+Vigor
+Arcane

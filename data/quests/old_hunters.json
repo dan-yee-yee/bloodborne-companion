@@ -1,0 +1,363 @@
+{
+  "id": "old-hunters",
+  "name": "The Old Hunters (DLC main path)",
+  "aliases": [
+    "old hunters",
+    "dlc",
+    "the old hunters",
+    "hunter's nightmare",
+    "ludwig",
+    "lady maria",
+    "orphan of kos",
+    "laurence",
+    "fishing hamlet",
+    "how do i start the dlc"
+  ],
+  "category": "dlc",
+  "giver": "none (progression guide)",
+  "summary": "The DLC story in order: get into the Hunter's Nightmare, then Ludwig, the Living Failures, Lady Maria and the Orphan of Kos. Laurence is optional.",
+  "reward": [
+    "Holy Moonlight Sword",
+    "Kos Parasite",
+    "DLC weapons"
+  ],
+  "source": "Quest logic: Fextralife wiki (The Old Hunters pages), checked against and corrected by the game's own scripts. Events m24_00 12405263, m34 13400320, m35 13501141, 13501803, m36 13601803.",
+  "failure_rules": [
+    "The DLC opens only after Vicar Amelia, when you touched the skull (night). Finish it before you talk to Gehrman: the ending closes it.",
+    "Enemies are much stronger than in the base game: level 65 or more is advised (wiki)."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get the Eye of a Blood-drunk Hunter",
+      "area": "Hunter's Dream",
+      "missable": false,
+      "text": "After Vicar Amelia touch the skull on the altar (night falls). Then messengers in the Hunter's Dream, right beside the Doll's usual spot at the foot of the stairs, hand you the Eye of a Blood-drunk Hunter.",
+      "goal": {
+        "place": "Messengers with the Eye (foot of the stairs, Hunter's Dream)",
+        "map": "m21_00_00_00",
+        "packed_map": "0x15000000",
+        "pos": [
+          -3.6,
+          -5.6,
+          -14.4
+        ],
+        "source": "MSB character 2100231 (talk 210721, event m21_00 12101028)",
+        "warp_lamp": "Hunter's Dream"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Defeat Vicar Amelia and touch the skull (night)",
+          "flag": "time_night"
+        },
+        {
+          "id": "s1.b",
+          "text": "Take the Eye of a Blood-drunk Hunter",
+          "flag": "dlc_eye_received"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Enter the Hunter's Nightmare",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "With the Eye in your inventory leave Oedon Chapel by the side door near the Cathedral Ward lamp and go down into the small graveyard below. An invisible giant grabs you and carries you off. Light the lamp where you wake.",
+      "goal": {
+        "place": "Graveyard below Oedon Chapel (where you are grabbed)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -20.5,
+          -17.4,
+          95.1
+        ],
+        "source": "MSB region 2402018 (event m24_00 12405260); walked there live: it works",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Get grabbed: you wake in the Nightmare",
+          "flag": "dlc_nightmare_entered"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Defeat Ludwig, the Holy Blade",
+      "area": "Hunter's Nightmare",
+      "missable": false,
+      "text": "Cross the nightmare Cathedral Ward, go down into the river of blood and through the cave to the Nightmare Church lamp. Ludwig is right behind it.",
+      "goal": {
+        "place": "Ludwig, the Holy Blade boss arena",
+        "map": "m34_00_00_00",
+        "packed_map": "0x22000000",
+        "pos": [
+          -407.93,
+          1503.95,
+          -715.45
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "[DLC] Nightmare Church"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Defeat Ludwig",
+          "flag": "boss_ludwig"
+        },
+        {
+          "id": "s3.b",
+          "text": "Holy Moonlight Sword: hit his talking head, or talk to it wearing Church attire",
+          "flag": "dlc_moonlight_sword",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Take the Eye Pendant",
+      "area": "Hunter's Nightmare",
+      "missable": false,
+      "text": "In the nightmare Grand Cathedral a burning beast lies still on the altar (this is Laurence). Beat the executioner that guards the stairs, walk up and take the Eye Pendant from its hand.",
+      "goal": {
+        "place": "Eye Pendant (altar of the nightmare Grand Cathedral)",
+        "map": "m34_00_00_00",
+        "packed_map": "0x22000000",
+        "pos": [
+          -425.7,
+          1536.9,
+          -249.8
+        ],
+        "source": "MSB object 3401500 (event m34 13400320)",
+        "warp_lamp": "[DLC] Nightmare Church"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Take the Eye Pendant",
+          "flag": "dlc_eye_pendant"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Open the Research Hall",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "Behind Ludwig's arena, after the cells, stands a surgery altar. Use it with the Eye Pendant: it rises and carries you up to the Research Hall. Light the lamp.",
+      "goal": {
+        "lamp": "[DLC] Research Hall",
+        "warp_lamp": "[DLC] Nightmare Church"
+      },
+      "substeps": [
+        {
+          "id": "s5.a",
+          "text": "Light the Research Hall lamp",
+          "flag": "lamp_dlc_research_hall"
+        },
+        {
+          "id": "s5.b",
+          "text": "Laurence's Skull: ride the altar down, send it up and stay below",
+          "flag": "dlc_laurence_skull_pickup",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": "Defeat Laurence (optional)",
+      "area": "Hunter's Nightmare",
+      "missable": false,
+      "optional": true,
+      "text": "With Laurence's Skull go back to the burning beast on the altar of the nightmare Grand Cathedral: it wakes up. A very hard fight.",
+      "goal": {
+        "place": "Laurence, the First Vicar boss arena",
+        "map": "m34_00_00_00",
+        "packed_map": "0x22000000",
+        "pos": [
+          -451.4,
+          1535.86,
+          -293.56
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "[DLC] Nightmare Church"
+      },
+      "substeps": [
+        {
+          "id": "s6.a",
+          "text": "Take Laurence's Skull",
+          "flag": "dlc_laurence_skull_pickup"
+        },
+        {
+          "id": "s6.b",
+          "text": "Defeat Laurence",
+          "flag": "boss_laurence"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "name": "Defeat the Living Failures",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "Climb the big round staircase of the Research Hall, turn it with the lever near the top, and go out to the garden of sunflowers.",
+      "goal": {
+        "place": "Living Failures boss arena",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -377.54,
+          1593.05,
+          -824.55
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s7.a",
+          "text": "Defeat the Living Failures",
+          "flag": "boss_living_failures"
+        },
+        {
+          "id": "s7.b",
+          "text": "Receive the Astral Clocktower Key",
+          "flag": "dlc_clocktower_key",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "name": "Defeat Lady Maria of the Astral Clocktower",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "Open the door behind the garden with the Astral Clocktower Key. Maria sits on a chair in front of the clock. After the fight take the Celestial Dial from the floor.",
+      "goal": {
+        "place": "Lady Maria boss arena",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -451.0,
+          1595.66,
+          -824.41
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "[DLC] Lumenwood Garden"
+      },
+      "substeps": [
+        {
+          "id": "s8.a",
+          "text": "Defeat Lady Maria",
+          "flag": "boss_lady_maria"
+        },
+        {
+          "id": "s8.b",
+          "text": "Take the Celestial Dial",
+          "flag": "dlc_celestial_dial"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "name": "Enter the Fishing Hamlet",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "text": "Stand in front of the big clock face and hold up the Celestial Dial: the clock opens. Walk through and light the lamp of the Fishing Hamlet.",
+      "goal": {
+        "lamp": "[DLC] Fishing Hamlet",
+        "warp_lamp": "[DLC] Astral Clocktower"
+      },
+      "substeps": [
+        {
+          "id": "s9.a",
+          "text": "Light the Fishing Hamlet lamp",
+          "flag": "lamp_dlc_fishing_hamlet"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "name": "Talk to the priest of the hamlet (optional)",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "optional": true,
+      "text": "The hooded priest who mumbles at the entrance. If you bring back what he laments, or kill him, you get an Accursed Brew.",
+      "goal": {
+        "place": "Fishing Hamlet priest",
+        "map": "m36_00_00_00",
+        "packed_map": "0x24000000",
+        "pos": [
+          -598.2,
+          1594.1,
+          -819.2
+        ],
+        "source": "MSB character 3600920 (talk 360507)",
+        "warp_lamp": "[DLC] Fishing Hamlet"
+      },
+      "substeps": [
+        {
+          "id": "s10.a",
+          "text": "Receive the Accursed Brew",
+          "flag": "dlc_accursed_brew"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "name": "Defeat the Orphan of Kos",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "text": "Go through the hamlet and the caves to the Lighthouse Hut lamp, then down the lift to the beach. The last and hardest boss of the DLC.",
+      "goal": {
+        "place": "Orphan of Kos boss arena",
+        "map": "m36_00_00_00",
+        "packed_map": "0x24000000",
+        "pos": [
+          -700.2,
+          1580.65,
+          -905.2
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "[DLC] Lighthouse Hut"
+      },
+      "substeps": [
+        {
+          "id": "s11.a",
+          "text": "Defeat the Orphan of Kos",
+          "flag": "boss_orphan_of_kos"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "name": "End the nightmare",
+      "area": "Fishing Hamlet",
+      "missable": false,
+      "text": "A black shadow stands over the great corpse on the beach. Hit it once: 'Nightmare slain'.",
+      "goal": {
+        "place": "Black shadow on the beach",
+        "map": "m36_00_00_00",
+        "packed_map": "0x24000000",
+        "pos": [
+          -697.6,
+          1577.4,
+          -944.8
+        ],
+        "source": "MSB character 3600802 (event m36 13601803)",
+        "warp_lamp": "[DLC] Lighthouse Hut"
+      },
+      "substeps": [
+        {
+          "id": "s12.a",
+          "text": "Strike the black shadow",
+          "flag": "dlc_nightmare_slain"
+        }
+      ]
+    }
+  ],
+  "linear": true
+}

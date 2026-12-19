@@ -1,0 +1,524 @@
+{
+ "_note": "Controls for GET /controls (tool get_controls). {name} in 'how' = a binding: filled with the PS4 button + the player's live keys (bbport.ini bind_*). bindings.default = bloodborne_mac_port/src/runtime_bindings.c (test compares them). source: OURS-VERIFIED = done in our build; port = read from the port's code; wiki = Fextralife Controls/Tutorials pages, 2026-12-11; unverified = common game knowledge, not checked.",
+ "bindings": {
+  "move_forward": {
+   "button": "left stick up",
+   "default": "W",
+   "does": "move forward"
+  },
+  "move_back": {
+   "button": "left stick down",
+   "default": "S",
+   "does": "move back"
+  },
+  "move_left": {
+   "button": "left stick left",
+   "default": "A",
+   "does": "move left"
+  },
+  "move_right": {
+   "button": "left stick right",
+   "default": "D",
+   "does": "move right"
+  },
+  "walk": {
+   "button": "left stick half way",
+   "default": "Left Alt",
+   "does": "walk slowly (hold while moving)"
+  },
+  "camera_up": {
+   "button": "right stick up",
+   "default": "Up",
+   "does": "camera up"
+  },
+  "camera_down": {
+   "button": "right stick down",
+   "default": "Down",
+   "does": "camera down"
+  },
+  "camera_left": {
+   "button": "right stick left",
+   "default": "Left",
+   "does": "camera left"
+  },
+  "camera_right": {
+   "button": "right stick right",
+   "default": "Right",
+   "does": "camera right"
+  },
+  "cross": {
+   "button": "Cross",
+   "default": "Space,Return,Keypad Enter",
+   "does": "interact / pick up / talk; confirm in menus"
+  },
+  "circle": {
+   "button": "Circle",
+   "default": "Left Shift,Escape",
+   "does": "dodge; hold while moving to sprint; back in menus"
+  },
+  "square": {
+   "button": "Square",
+   "default": "E",
+   "does": "use the selected quick item; remove an equipped item in the menu"
+  },
+  "triangle": {
+   "button": "Triangle",
+   "default": "Q",
+   "does": "use a Blood Vial (heal)"
+  },
+  "r1": {
+   "button": "R1",
+   "default": "Mouse Left,3",
+   "does": "attack with the right-hand weapon"
+  },
+  "r2": {
+   "button": "R2",
+   "default": "Mouse Back,F",
+   "does": "strong attack; hold to charge"
+  },
+  "l1": {
+   "button": "L1",
+   "default": "1,Mouse Forward",
+   "does": "transform the right-hand weapon"
+  },
+  "l2": {
+   "button": "L2",
+   "default": "Mouse Right,R",
+   "does": "fire the gun / use the left-hand item; special attack when two-handing"
+  },
+  "r3": {
+   "button": "R3",
+   "default": "Mouse Middle,C",
+   "does": "lock on / reset the camera"
+  },
+  "l3": {
+   "button": "L3",
+   "default": "Z",
+   "does": "no known action on its own"
+  },
+  "dpad_up": {
+   "button": "D-pad up",
+   "default": "I",
+   "does": "make 5 Blood Bullets for some HP; up in menus"
+  },
+  "dpad_down": {
+   "button": "D-pad down",
+   "default": "K",
+   "does": "next quick item; down in menus"
+  },
+  "dpad_left": {
+   "button": "D-pad left",
+   "default": "J",
+   "does": "switch left-hand weapon; left in menus"
+  },
+  "dpad_right": {
+   "button": "D-pad right",
+   "default": "L",
+   "does": "switch right-hand weapon; right in menus"
+  },
+  "options": {
+   "button": "Options",
+   "default": "O,F1",
+   "does": "open the menu"
+  },
+  "touch_left": {
+   "button": "touchpad left side",
+   "default": "Tab",
+   "does": "gestures menu"
+  },
+  "touch_right": {
+   "button": "touchpad right side",
+   "default": "Backspace",
+   "does": "Personal Effects menu"
+  }
+ },
+ "actions": {
+  "move": {
+   "how": "Move: left stick ({move_keys}). Walk slowly: also hold {walk}.",
+   "aliases": [
+    "move",
+    "walk",
+    "walk slowly"
+   ],
+   "source": "port"
+  },
+  "camera": {
+   "how": "Turn the camera: {camera}. Reset it behind you: {r3} with no enemy near.",
+   "aliases": [
+    "camera",
+    "look around",
+    "look",
+    "turn camera",
+    "reset camera",
+    "center camera"
+   ],
+   "source": "wiki"
+  },
+  "attack": {
+   "how": "Press {r1}.",
+   "aliases": [
+    "attack",
+    "light attack",
+    "hit",
+    "swing",
+    "melee",
+    "fight",
+    "use weapon",
+    "combo"
+   ],
+   "source": "wiki"
+  },
+  "strong_attack": {
+   "how": "Press {r2}.",
+   "aliases": [
+    "strong attack",
+    "heavy attack",
+    "r2 attack"
+   ],
+   "source": "wiki"
+  },
+  "charged_attack": {
+   "how": "Hold {r2}, then release.",
+   "aliases": [
+    "charged attack",
+    "charge attack",
+    "charge",
+    "charge up"
+   ],
+   "source": "wiki"
+  },
+  "jump_attack": {
+   "how": "Push forward and press {r2} at the same time.",
+   "aliases": [
+    "jump attack",
+    "jumping attack",
+    "leap attack"
+   ],
+   "source": "wiki"
+  },
+  "transform_weapon": {
+   "how": "Press {l1}. During a combo it becomes a transform attack.",
+   "aliases": [
+    "transform",
+    "transform weapon",
+    "trick weapon",
+    "change weapon form",
+    "extend weapon",
+    "two hand",
+    "two handed"
+   ],
+   "source": "wiki"
+  },
+  "shoot": {
+   "how": "Press {l2} (needs a gun in the left hand and bullets).",
+   "aliases": [
+    "shoot",
+    "gun",
+    "fire gun",
+    "fire",
+    "firearm",
+    "pistol",
+    "left hand attack",
+    "use torch"
+   ],
+   "source": "wiki"
+  },
+  "parry": {
+   "how": "Shoot with {l2} just before an enemy's hit lands; when it drops to its knees, stand close and press {r1} (visceral attack).",
+   "aliases": [
+    "parry",
+    "stun",
+    "stun enemy",
+    "visceral",
+    "visceral attack",
+    "riposte",
+    "stagger",
+    "counter"
+   ],
+   "source": "unverified"
+  },
+  "backstab": {
+   "how": "From behind, land a fully charged {r2} (hold), then press {r1} close to the fallen enemy.",
+   "aliases": [
+    "backstab",
+    "back stab",
+    "attack from behind"
+   ],
+   "source": "wiki"
+  },
+  "dodge": {
+   "how": "Press {circle} with a direction. With no direction: step back.",
+   "aliases": [
+    "dodge",
+    "roll",
+    "quickstep",
+    "evade",
+    "backstep",
+    "step back",
+    "avoid attack"
+   ],
+   "source": "wiki"
+  },
+  "sprint": {
+   "how": "Hold {circle} while moving.",
+   "aliases": [
+    "sprint",
+    "run",
+    "run faster",
+    "dash"
+   ],
+   "source": "wiki"
+  },
+  "jump": {
+   "how": "Sprint (hold {circle} while moving), then tap {circle} again.",
+   "aliases": [
+    "jump",
+    "leap",
+    "jump gap"
+   ],
+   "source": "wiki"
+  },
+  "lock_on": {
+   "how": "Press {r3} near an enemy; press again to release.",
+   "aliases": [
+    "lock on",
+    "lock",
+    "target",
+    "focus enemy",
+    "target enemy"
+   ],
+   "source": "wiki"
+  },
+  "heal": {
+   "how": "Press {triangle} (uses a Blood Vial).",
+   "aliases": [
+    "heal",
+    "blood vial",
+    "use vial",
+    "restore health",
+    "recover hp",
+    "drink vial"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "use_item": {
+   "how": "Press {square} to use the selected quick item. {dpad_down} = next item.",
+   "aliases": [
+    "use item",
+    "quick item",
+    "throw",
+    "throw molotov",
+    "use consumable",
+    "throw item"
+   ],
+   "source": "wiki"
+  },
+  "switch_item": {
+   "how": "Press {dpad_down} for the next quick item.",
+   "aliases": [
+    "switch item",
+    "change item",
+    "next item",
+    "cycle item",
+    "select item",
+    "switch quick item",
+    "change quick item"
+   ],
+   "source": "wiki"
+  },
+  "switch_weapon": {
+   "how": "Between equipped weapons: {dpad_right} = right hand, {dpad_left} = left hand.",
+   "aliases": [
+    "switch weapon",
+    "change weapon",
+    "swap weapon",
+    "cycle weapon",
+    "other weapon"
+   ],
+   "source": "wiki"
+  },
+  "blood_bullets": {
+   "how": "Press {dpad_up}: 5 Blood Bullets, costs HP.",
+   "aliases": [
+    "bullet",
+    "blood bullet",
+    "make bullet",
+    "more bullet",
+    "get bullet",
+    "ammo",
+    "quicksilver bullet",
+    "reload"
+   ],
+   "source": "wiki"
+  },
+  "equip_weapon": {
+   "how": "1) {options} opens the menu. 2) {menu_move}: go down to the weapon row (R1, R2, L1, L2), pick a slot. 3) {cross} opens the list, {cross} on the weapon equips it. 4) {circle} to go back.",
+   "aliases": [
+    "equip weapon",
+    "equip",
+    "new weapon",
+    "equip new weapon",
+    "equip gun",
+    "put on weapon",
+    "change equipped weapon"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "equip_armor": {
+   "how": "1) {options} opens the menu. 2) {menu_move}: go down to the Attire row (head, body, hands, legs), pick a slot. 3) {cross} opens the list, {cross} on the piece equips it. 4) {circle} to go back.",
+   "aliases": [
+    "equip armor",
+    "equip armour",
+    "armor",
+    "armour",
+    "attire",
+    "outfit",
+    "clothes",
+    "equip hat",
+    "wear",
+    "change clothes"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "equip_quick_item": {
+   "how": "1) {options} opens the menu. 2) {menu_move}: go down to the Quick Items row, pick a slot. 3) {cross} opens the list, {cross} on the item adds it. 4) {circle} to go back.",
+   "aliases": [
+    "equip item",
+    "equip quick item",
+    "set quick item",
+    "quick slot",
+    "put item quick slot",
+    "add quick item",
+    "assign item",
+    "equip molotov"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "unequip": {
+   "how": "{options} opens the menu, {menu_move} to the slot, {square} removes it.",
+   "aliases": [
+    "unequip",
+    "remove weapon",
+    "remove armor",
+    "take off",
+    "remove item",
+    "unequip weapon",
+    "unequip armor"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "interact": {
+   "how": "Press {cross} when the prompt shows.",
+   "aliases": [
+    "interact",
+    "open door",
+    "open",
+    "pick up",
+    "pick up item",
+    "talk",
+    "loot",
+    "lever",
+    "light lamp",
+    "use lamp",
+    "lamp",
+    "chest",
+    "climb ladder",
+    "action button"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "ladder": {
+   "how": "{cross} to get on, move up / down to climb, hold {circle} to climb faster.",
+   "aliases": [
+    "ladder",
+    "climb",
+    "climb faster"
+   ],
+   "source": "wiki"
+  },
+  "menu": {
+   "how": "{options} opens it, {menu_move} to move, {cross} = OK, {circle} = back.",
+   "aliases": [
+    "menu",
+    "get to item",
+    "see item",
+    "open menu",
+    "pause",
+    "inventory",
+    "open inventory",
+    "navigate menu",
+    "menu back",
+    "close menu",
+    "check stat",
+    "see stat",
+    "status"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "quit_game": {
+   "how": "{options} opens the menu, go right to System (gear) and press {cross}, go up once to the quit entry, {cross}, then YES. Goes to the title screen.",
+   "aliases": [
+    "quit",
+    "quit game",
+    "exit",
+    "exit game",
+    "save and quit",
+    "title screen",
+    "leave game"
+   ],
+   "source": "OURS-VERIFIED"
+  },
+  "gestures": {
+   "how": "{touch_left} opens the gestures menu.",
+   "aliases": [
+    "gesture",
+    "emote",
+    "wave",
+    "bow"
+   ],
+   "source": "wiki"
+  },
+  "personal_effects": {
+   "how": "{touch_right} opens Personal Effects.",
+   "aliases": [
+    "personal effect",
+    "personal effects"
+   ],
+   "source": "wiki"
+  },
+  "companion_chat": {
+   "how": "F4 or Cmd+/ opens the chat.{voice}",
+   "aliases": [
+    "companion chat",
+    "chat",
+    "voice",
+    "talk to companion"
+   ],
+   "source": "port"
+  },
+  "port_settings": {
+   "how": "Cmd+, opens the port's settings{settings_combo}.",
+   "aliases": [
+    "setting",
+    "graphic",
+    "port setting",
+    "video setting",
+    "show fps"
+   ],
+   "source": "port"
+  },
+  "change_keys": {
+   "how": "In the launcher, on the Controls page. Restart the game after.",
+   "aliases": [
+    "change key",
+    "remap",
+    "rebind",
+    "key binding",
+    "change control",
+    "keybind",
+    "custom key"
+   ],
+   "source": "port"
+  }
+ }
+}

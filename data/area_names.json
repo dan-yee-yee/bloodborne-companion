@@ -1,0 +1,21 @@
+{
+ "source": "JamesCicada/bb-tools PresenceDetails.cs (1.09). key = packed_map >> 16 (actor+0x3F8). If packed_map>>24 == 29 (0x1D) it is a chalice dungeon. Fallback name: m{area:02d}_{block:02d}.",
+ "areas": {
+  "0x1500": "Hunter's Dream",
+  "0x1501": "Abandoned Old Workshop",
+  "0x1600": "Hemwick Charnel Lane",
+  "0x1700": "Old Yharnam",
+  "0x1800": "Cathedral Ward",
+  "0x1801": "Central Yharnam",
+  "0x1802": "Upper Cathedral Ward",
+  "0x1900": "Forsaken Castle Cainhurst",
+  "0x1A00": "Nightmare of Mensis",
+  "0x1B00": "Forbidden Woods",
+  "0x1C00": "Yahar'gul, Unseen Village",
+  "0x2000": "Byrgenwerth / Lecture Building",
+  "0x2100": "Nightmare Frontier",
+  "0x2200": "Hunter's Nightmare",
+  "0x2300": "Research Hall",
+  "0x2400": "Fishing Hamlet"
+ }
+}

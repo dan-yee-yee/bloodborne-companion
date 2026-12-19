@@ -1,0 +1,3331 @@
+{
+ "_source": "msg/engus item.msgbnd (FMG 10 names, FMG 24 descriptions); param/gameparam EquipParamGoods, GemGenParam, GemeffectParam. STATIC 1.09 files; not verified in memory. Null = not confirmed.",
+ "_counts": {
+  "gems": {
+   "rune": 13,
+   "gem": 35
+  },
+  "gem_param_rows": 1337,
+  "gem_param_rune_or_blood_rows": 1332,
+  "geffect_rows_referenced": 299
+ },
+ "gems": {
+  "1073743424": {
+   "name": "Caryll Rune: \"Clockwise Metamorphosis\"",
+   "kind": "rune",
+   "goods_row": 1600,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Clockwise Metamorphosis\" rune raises HP.",
+   "reference": 3400,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210010,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743425": {
+   "name": "Caryll Rune: \"Anti-Clockwise Metamorphosis\"",
+   "kind": "rune",
+   "goods_row": 1601,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Anti-Clockwise Metamorphosis\" rune raises stamina.",
+   "reference": 3401,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210020,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743426": {
+   "name": "Caryll Rune: \"Communion\"",
+   "kind": "rune",
+   "goods_row": 1602,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Communion\" rune raises blood vial maximum.",
+   "reference": 3402,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210030,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743427": {
+   "name": "Caryll Rune: \"Oedon Liaison\"",
+   "kind": "rune",
+   "goods_row": 1603,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Oedon Liaison\" rune increases Quicksilver\nBullet maximum.",
+   "reference": 3403,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210040,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743428": {
+   "name": "Caryll Rune: \"Lake\"",
+   "kind": "rune",
+   "goods_row": 1604,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Lake\" rune increases defense.",
+   "reference": 3404,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210050,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743429": {
+   "name": "Caryll Rune: \"Deep Sea\"",
+   "kind": "rune",
+   "goods_row": 1605,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Deep Sea\" rune increases resistance.",
+   "reference": 3405,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210060,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743430": {
+   "name": "Caryll Rune: \"Destroyer\"",
+   "kind": "rune",
+   "goods_row": 1606,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Destroyer\" rune strengthens visceral attacks.",
+   "reference": 3406,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210045,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743431": {
+   "name": "Caryll Rune: \"Reveler\"",
+   "kind": "rune",
+   "goods_row": 1607,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Reveler\" rune makes visceral attacks restore HP.",
+   "reference": 3407,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210046,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743432": {
+   "name": "Caryll Rune: \"Liaison\"",
+   "kind": "rune",
+   "goods_row": 1608,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Liaison\" rune makes visceral attacks restore\nQuicksilver Bullets.",
+   "reference": 3408,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210047,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743433": {
+   "name": "Caryll Rune: \"Heir\"",
+   "kind": "rune",
+   "goods_row": 1609,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Heir\" rune makes visceral attacks grant\nmore Blood Echoes.",
+   "reference": 3409,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210048,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743434": {
+   "name": "Caryll Rune: \"Beast\"",
+   "kind": "rune",
+   "goods_row": 1610,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune \nto assume its form.\n\nThe \"Beast\" rune boosts effect of temporary transformation.",
+   "reference": 3410,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210140,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743435": {
+   "name": "Caryll Rune: \"Moon\"",
+   "kind": "rune",
+   "goods_row": 1611,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Moon\" rune grants additional Blood Echoes.",
+   "reference": 3411,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210120,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743436": {
+   "name": "Caryll Rune: \"Eye\"",
+   "kind": "rune",
+   "goods_row": 1612,
+   "shape": null,
+   "effects": null,
+   "description": "A page from the lost book of runesmith Caryll.\n\nCaryll devoted his life to transcribing the sounds\nspoken by the Great Ones. Read a Caryll Rune\nto assume its form.\n\nThe \"Eye\" rune allows one to make additional discoveries.",
+   "reference": 3412,
+   "virtual_weapon_id": 16000,
+   "sort_index": 210130,
+   "sell_value": 100,
+   "max_storage": 1
+  },
+  "1073743474": {
+   "name": "Petrified Blood Gem (1)",
+   "kind": "gem",
+   "goods_row": 1650,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3450,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130010,
+   "sell_value": 10,
+   "max_storage": 1
+  },
+  "1073743475": {
+   "name": "Petrified Blood Gem (2)",
+   "kind": "gem",
+   "goods_row": 1651,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3451,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130020,
+   "sell_value": 20,
+   "max_storage": 1
+  },
+  "1073743476": {
+   "name": "Petrified Blood Gem (3)",
+   "kind": "gem",
+   "goods_row": 1652,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3452,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130030,
+   "sell_value": 30,
+   "max_storage": 1
+  },
+  "1073743477": {
+   "name": "Petrified Blood Gem (4)",
+   "kind": "gem",
+   "goods_row": 1653,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3453,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130040,
+   "sell_value": 40,
+   "max_storage": 1
+  },
+  "1073743478": {
+   "name": "Petrified Blood Gem (5)",
+   "kind": "gem",
+   "goods_row": 1654,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3454,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130050,
+   "sell_value": 50,
+   "max_storage": 1
+  },
+  "1073743479": {
+   "name": "Petrified Blood Gem (6)",
+   "kind": "gem",
+   "goods_row": 1655,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost radial blood gems have effects that\nbear upon physical attacks.",
+   "reference": 3455,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130060,
+   "sell_value": 60,
+   "max_storage": 1
+  },
+  "1073743480": {
+   "name": "Petrified Abyssal Blood Gem",
+   "kind": "gem",
+   "goods_row": 1656,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a rare abyssal blood gem which fortifies weapons and adds various properties.\n\nMost radial abyssal blood gems have effects that bear upon physical attacks.",
+   "reference": 3456,
+   "virtual_weapon_id": 16000,
+   "sort_index": 130070,
+   "sell_value": 70,
+   "max_storage": 1
+  },
+  "1073743481": {
+   "name": "Petrified Blood Gem (1)",
+   "kind": "gem",
+   "goods_row": 1657,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3457,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140010,
+   "sell_value": 10,
+   "max_storage": 1
+  },
+  "1073743482": {
+   "name": "Petrified Blood Gem (2)",
+   "kind": "gem",
+   "goods_row": 1658,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3458,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140020,
+   "sell_value": 20,
+   "max_storage": 1
+  },
+  "1073743483": {
+   "name": "Petrified Blood Gem (3)",
+   "kind": "gem",
+   "goods_row": 1659,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3459,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140030,
+   "sell_value": 30,
+   "max_storage": 1
+  },
+  "1073743484": {
+   "name": "Petrified Blood Gem (4)",
+   "kind": "gem",
+   "goods_row": 1660,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3460,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140040,
+   "sell_value": 40,
+   "max_storage": 1
+  },
+  "1073743485": {
+   "name": "Petrified Blood Gem (5)",
+   "kind": "gem",
+   "goods_row": 1661,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3461,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140050,
+   "sell_value": 50,
+   "max_storage": 1
+  },
+  "1073743486": {
+   "name": "Petrified Blood Gem (6)",
+   "kind": "gem",
+   "goods_row": 1662,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that\nprovide attribute bonuses and extra effects.",
+   "reference": 3462,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140060,
+   "sell_value": 60,
+   "max_storage": 1
+  },
+  "1073743487": {
+   "name": "Petrified Abyssal Blood Gem",
+   "kind": "gem",
+   "goods_row": 1663,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a rare abyssal blood gem which fortifies weapons and adds various properties.\n\nMost triangular blood gems have effects that provide attribute bonuses and extra effects.",
+   "reference": 3463,
+   "virtual_weapon_id": 16000,
+   "sort_index": 140070,
+   "sell_value": 70,
+   "max_storage": 1
+  },
+  "1073743488": {
+   "name": "Petrified Blood Gem (1)",
+   "kind": "gem",
+   "goods_row": 1664,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3464,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150010,
+   "sell_value": 10,
+   "max_storage": 1
+  },
+  "1073743489": {
+   "name": "Petrified Blood Gem (2)",
+   "kind": "gem",
+   "goods_row": 1665,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3465,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150020,
+   "sell_value": 20,
+   "max_storage": 1
+  },
+  "1073743490": {
+   "name": "Petrified Blood Gem (3)",
+   "kind": "gem",
+   "goods_row": 1666,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3466,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150030,
+   "sell_value": 30,
+   "max_storage": 1
+  },
+  "1073743491": {
+   "name": "Petrified Blood Gem (4)",
+   "kind": "gem",
+   "goods_row": 1667,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3467,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150040,
+   "sell_value": 40,
+   "max_storage": 1
+  },
+  "1073743492": {
+   "name": "Petrified Blood Gem (5)",
+   "kind": "gem",
+   "goods_row": 1668,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3468,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150050,
+   "sell_value": 50,
+   "max_storage": 1
+  },
+  "1073743493": {
+   "name": "Petrified Blood Gem (6)",
+   "kind": "gem",
+   "goods_row": 1669,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects\nsuch as fire, bolt, or healing.",
+   "reference": 3469,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150060,
+   "sell_value": 60,
+   "max_storage": 1
+  },
+  "1073743494": {
+   "name": "Petrified Abyssal Blood Gem",
+   "kind": "gem",
+   "goods_row": 1670,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a rare abyssal blood gem which fortifies weapons and adds various properties.\n\nMost waning blood gems provide rare special effects such as fire, bolt, or healing.",
+   "reference": 3470,
+   "virtual_weapon_id": 16000,
+   "sort_index": 150070,
+   "sell_value": 70,
+   "max_storage": 1
+  },
+  "1073743495": {
+   "name": "Petrified Blood Gem (1)",
+   "kind": "gem",
+   "goods_row": 1671,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which\n fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to\nfortify firearms.",
+   "reference": 3471,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160010,
+   "sell_value": 10,
+   "max_storage": 1
+  },
+  "1073743496": {
+   "name": "Petrified Blood Gem (2)",
+   "kind": "gem",
+   "goods_row": 1672,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to fortify firearms.",
+   "reference": 3472,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160020,
+   "sell_value": 20,
+   "max_storage": 1
+  },
+  "1073743497": {
+   "name": "Petrified Blood Gem (3)",
+   "kind": "gem",
+   "goods_row": 1673,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to fortify firearms.",
+   "reference": 3473,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160030,
+   "sell_value": 30,
+   "max_storage": 1
+  },
+  "1073743498": {
+   "name": "Petrified Blood Gem (4)",
+   "kind": "gem",
+   "goods_row": 1674,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to fortify firearms.",
+   "reference": 3474,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160040,
+   "sell_value": 40,
+   "max_storage": 1
+  },
+  "1073743499": {
+   "name": "Petrified Blood Gem (5)",
+   "kind": "gem",
+   "goods_row": 1675,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to fortify firearms.",
+   "reference": 3475,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160050,
+   "sell_value": 50,
+   "max_storage": 1
+  },
+  "1073743500": {
+   "name": "Petrified Blood Gem (6)",
+   "kind": "gem",
+   "goods_row": 1676,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem which fortifies weapons and adds various properties.\n\nCircular blood gems are normally used to fortify firearms.",
+   "reference": 3476,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160060,
+   "sell_value": 60,
+   "max_storage": 1
+  },
+  "1073743501": {
+   "name": "Petrified Abyssal Blood Gem",
+   "kind": "gem",
+   "goods_row": 1677,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a rare abyssal blood gem which fortifies weapons and adds various properties.\n\nCircular abyssal blood gems are normally used to fortify firearms.",
+   "reference": 3477,
+   "virtual_weapon_id": 16000,
+   "sort_index": 160070,
+   "sell_value": 70,
+   "max_storage": 1
+  },
+  "1073743502": {
+   "name": "Petrified Blood Gem (1)",
+   "kind": "gem",
+   "goods_row": 1678,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3478,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170010,
+   "sell_value": 10,
+   "max_storage": 1
+  },
+  "1073743503": {
+   "name": "Petrified Blood Gem (2)",
+   "kind": "gem",
+   "goods_row": 1679,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3479,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170020,
+   "sell_value": 20,
+   "max_storage": 1
+  },
+  "1073743504": {
+   "name": "Petrified Blood Gem (3)",
+   "kind": "gem",
+   "goods_row": 1680,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3480,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170030,
+   "sell_value": 30,
+   "max_storage": 1
+  },
+  "1073743505": {
+   "name": "Petrified Blood Gem (4)",
+   "kind": "gem",
+   "goods_row": 1681,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3481,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170040,
+   "sell_value": 40,
+   "max_storage": 1
+  },
+  "1073743506": {
+   "name": "Petrified Blood Gem (5)",
+   "kind": "gem",
+   "goods_row": 1682,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3482,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170050,
+   "sell_value": 50,
+   "max_storage": 1
+  },
+  "1073743507": {
+   "name": "Petrified Blood Gem (6)",
+   "kind": "gem",
+   "goods_row": 1683,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a blood gem\nwhich fortifies weapons and adds various properties.\n\nDroplet blood gems are special gems that adapt\nto various weapons and shapes.",
+   "reference": 3483,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170060,
+   "sell_value": 60,
+   "max_storage": 1
+  },
+  "1073743508": {
+   "name": "Petrified Abyssal Blood Gem",
+   "kind": "gem",
+   "goods_row": 1684,
+   "shape": null,
+   "effects": null,
+   "description": "Petrified Blood Gem. Polish to gain a rare abyssal blood gem which fortifies weapons and adds various properties.\n\nDroplet abyssal blood gems are special gems that adapt to various weapons and shapes.",
+   "reference": 3484,
+   "virtual_weapon_id": 16000,
+   "sort_index": 170070,
+   "sell_value": 70,
+   "max_storage": 1
+  }
+ },
+ "effects": {
+  "0": {
+   "text": null,
+   "value": null,
+   "special_effect_id": -1,
+   "category_id": 0,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10001,
+   "category_id": 20,
+   "effect_rank": 2,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "2": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10002,
+   "category_id": 20,
+   "effect_rank": 3,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "20": {
+   "text": null,
+   "value": null,
+   "special_effect_id": -1,
+   "category_id": 20,
+   "effect_rank": 1,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "21": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 9996,
+   "category_id": 20,
+   "effect_rank": 1,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "100": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 11000,
+   "category_id": 10,
+   "effect_rank": 1,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "101": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 11001,
+   "category_id": 10,
+   "effect_rank": 2,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "102": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 11002,
+   "category_id": 10,
+   "effect_rank": 3,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "110": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 11100,
+   "category_id": 11,
+   "effect_rank": 1,
+   "min_rank": 1,
+   "max_rank": 100
+  },
+  "210": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10000,
+   "category_id": 110,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "211": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10000,
+   "category_id": 111,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "212": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10000,
+   "category_id": 112,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 10620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 11620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 12620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1012": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1013": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 23620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1014": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1015": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1029": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1100": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 28620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1101": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 34620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1102": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 36620,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1200": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 100002,
+   "category_id": 200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "14317": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 14317,
+   "category_id": 50300,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "15214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 15214,
+   "category_id": 60200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "16314": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 16314,
+   "category_id": 70300,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17215": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17215,
+   "category_id": 80200,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17401": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17401,
+   "category_id": 80400,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17402": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17402,
+   "category_id": 80400,
+   "effect_rank": 2,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17403,
+   "category_id": 80400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17404": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17404,
+   "category_id": 80400,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17405": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17405,
+   "category_id": 80400,
+   "effect_rank": 5,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17406,
+   "category_id": 80400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17407,
+   "category_id": 80400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17408": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17408,
+   "category_id": 80400,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17409,
+   "category_id": 80400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17410": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17410,
+   "category_id": 80400,
+   "effect_rank": 10,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17411": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17411,
+   "category_id": 80400,
+   "effect_rank": 11,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17412,
+   "category_id": 80400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17413": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17413,
+   "category_id": 80400,
+   "effect_rank": 13,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17414,
+   "category_id": 80400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17415,
+   "category_id": 80400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17416": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17416,
+   "category_id": 80400,
+   "effect_rank": 16,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17417": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17417,
+   "category_id": 80400,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17418,
+   "category_id": 80400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17419": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17419,
+   "category_id": 80400,
+   "effect_rank": 19,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "17420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17420,
+   "category_id": 80400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "20217": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 20217,
+   "category_id": 110200,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "21217": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 21217,
+   "category_id": 120200,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "22218": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22218,
+   "category_id": 130200,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "22314": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22314,
+   "category_id": 130300,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "22618": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22618,
+   "category_id": 130600,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "23117": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 23117,
+   "category_id": 140100,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "24214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24214,
+   "category_id": 150200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "25117": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25117,
+   "category_id": 160100,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26214,
+   "category_id": 170200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26215": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26215,
+   "category_id": 170200,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26216": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26216,
+   "category_id": 170200,
+   "effect_rank": 16,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26217": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26217,
+   "category_id": 170200,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26401": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26401,
+   "category_id": 170400,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26402": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26402,
+   "category_id": 170400,
+   "effect_rank": 2,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26403,
+   "category_id": 170400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26404": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26404,
+   "category_id": 170400,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26405": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26405,
+   "category_id": 170400,
+   "effect_rank": 5,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26406,
+   "category_id": 170400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26407,
+   "category_id": 170400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26408": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26408,
+   "category_id": 170400,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26409,
+   "category_id": 170400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26410": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26410,
+   "category_id": 170400,
+   "effect_rank": 10,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26411": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26411,
+   "category_id": 170400,
+   "effect_rank": 11,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26412,
+   "category_id": 170400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26413": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26413,
+   "category_id": 170400,
+   "effect_rank": 13,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26414,
+   "category_id": 170400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26415,
+   "category_id": 170400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26416": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26416,
+   "category_id": 170400,
+   "effect_rank": 16,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26417": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26417,
+   "category_id": 170400,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26418,
+   "category_id": 170400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26419": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26419,
+   "category_id": 170400,
+   "effect_rank": 19,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26420,
+   "category_id": 170400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "26619": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26619,
+   "category_id": 170600,
+   "effect_rank": 19,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "27520": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27520,
+   "category_id": 180500,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "33514": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 33514,
+   "category_id": 240500,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "34217": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 34217,
+   "category_id": 250200,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "35517": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 35517,
+   "category_id": 260500,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "36214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 36214,
+   "category_id": 270200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "37104": {
+   "text": null,
+   "value": null,
+   "special_effect_id": -1,
+   "category_id": 280100,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "38315": {
+   "text": null,
+   "value": null,
+   "special_effect_id": -1,
+   "category_id": 290300,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "39214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 39214,
+   "category_id": 300200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "39415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 39415,
+   "category_id": 300400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "40115": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 40115,
+   "category_id": 310100,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "40317": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 40317,
+   "category_id": 310300,
+   "effect_rank": 17,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "42101": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 42101,
+   "category_id": 330100,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "42520": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 42520,
+   "category_id": 330500,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "43101": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43101,
+   "category_id": 340100,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "43107": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43107,
+   "category_id": 340100,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "43415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43415,
+   "category_id": 340400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "45113": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 45113,
+   "category_id": 360100,
+   "effect_rank": 13,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "45415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 45415,
+   "category_id": 360400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "46415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 46415,
+   "category_id": 370400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "48107": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 48107,
+   "category_id": 390100,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "49109": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 49109,
+   "category_id": 400100,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "113207": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 13207,
+   "category_id": 41200,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "113214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 13214,
+   "category_id": 41200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "113220": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 13220,
+   "category_id": 41200,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "114207": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 14207,
+   "category_id": 51200,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "114214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 14214,
+   "category_id": 51200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "114220": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 14220,
+   "category_id": 51200,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "115207": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 15207,
+   "category_id": 61200,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "115214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 15214,
+   "category_id": 61200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "115220": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 15220,
+   "category_id": 61200,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "116207": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 16207,
+   "category_id": 71200,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "116214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 16214,
+   "category_id": 71200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "116220": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 16220,
+   "category_id": 71200,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "117207": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17207,
+   "category_id": 81200,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "117214": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17214,
+   "category_id": 81200,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "117220": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 17220,
+   "category_id": 81200,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "120407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 20407,
+   "category_id": 111400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "120414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 20414,
+   "category_id": 111400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "120620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 20620,
+   "category_id": 111600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "121404": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 21404,
+   "category_id": 121400,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "121407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 21407,
+   "category_id": 121400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "121414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 21414,
+   "category_id": 121400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "121620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 21620,
+   "category_id": 121600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122401": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22401,
+   "category_id": 131400,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22403,
+   "category_id": 131400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22406,
+   "category_id": 131400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22407,
+   "category_id": 131400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22409,
+   "category_id": 131400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22412,
+   "category_id": 131400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22414,
+   "category_id": 131400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22415,
+   "category_id": 131400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22418,
+   "category_id": 131400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22420,
+   "category_id": 131400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "122620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 22620,
+   "category_id": 131600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "123407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 23407,
+   "category_id": 141400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "123414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 23414,
+   "category_id": 141400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "123620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 23620,
+   "category_id": 141600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124308": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24308,
+   "category_id": 151300,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24403,
+   "category_id": 151400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24406,
+   "category_id": 151400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24407,
+   "category_id": 151400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24409,
+   "category_id": 151400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24412,
+   "category_id": 151400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24414,
+   "category_id": 151400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24415,
+   "category_id": 151400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24418,
+   "category_id": 151400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24420,
+   "category_id": 151400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "124620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 24620,
+   "category_id": 151600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "125407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25407,
+   "category_id": 161400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "125412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25412,
+   "category_id": 161400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "125414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25414,
+   "category_id": 161400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "125620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 25620,
+   "category_id": 161600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126201": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26201,
+   "category_id": 171200,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126301": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26301,
+   "category_id": 171300,
+   "effect_rank": 1,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126302": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26302,
+   "category_id": 171300,
+   "effect_rank": 2,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126304": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26304,
+   "category_id": 171300,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126307": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26307,
+   "category_id": 171300,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126309": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26309,
+   "category_id": 171300,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126314": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26314,
+   "category_id": 171300,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26403,
+   "category_id": 171400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26406,
+   "category_id": 171400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26407,
+   "category_id": 171400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26409,
+   "category_id": 171400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26412,
+   "category_id": 171400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26414,
+   "category_id": 171400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26415,
+   "category_id": 171400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26418,
+   "category_id": 171400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26420,
+   "category_id": 171400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126520": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26520,
+   "category_id": 171500,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "126620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26620,
+   "category_id": 171600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27403,
+   "category_id": 181400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27406,
+   "category_id": 181400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27407,
+   "category_id": 181400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27409,
+   "category_id": 181400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27412,
+   "category_id": 181400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127413": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27413,
+   "category_id": 181400,
+   "effect_rank": 13,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27414,
+   "category_id": 181400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27415,
+   "category_id": 181400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27418,
+   "category_id": 181400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27420,
+   "category_id": 181400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "127620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 27620,
+   "category_id": 181600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "129407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 29407,
+   "category_id": 201400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "129414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 29414,
+   "category_id": 201400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "129620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 29620,
+   "category_id": 201600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "130407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 30407,
+   "category_id": 211400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "130408": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 30408,
+   "category_id": 211400,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "130414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 30414,
+   "category_id": 211400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "130620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 30620,
+   "category_id": 211600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "131407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 31407,
+   "category_id": 221400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "131409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 31409,
+   "category_id": 221400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "131414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 31414,
+   "category_id": 221400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "131620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 31620,
+   "category_id": 221600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "132407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 32407,
+   "category_id": 231400,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "132414": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 32414,
+   "category_id": 231400,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "132620": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 32620,
+   "category_id": 231600,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "138408": {
+   "text": null,
+   "value": null,
+   "special_effect_id": -1,
+   "category_id": 291400,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "142107": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 42107,
+   "category_id": 331100,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "142114": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 42114,
+   "category_id": 331100,
+   "effect_rank": 14,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "142120": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 42120,
+   "category_id": 331100,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143403": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43403,
+   "category_id": 341400,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143406": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43406,
+   "category_id": 341400,
+   "effect_rank": 6,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143409": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43409,
+   "category_id": 341400,
+   "effect_rank": 9,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143412": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43412,
+   "category_id": 341400,
+   "effect_rank": 12,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143415": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43415,
+   "category_id": 341400,
+   "effect_rank": 15,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143418": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43418,
+   "category_id": 341400,
+   "effect_rank": 18,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "143420": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43420,
+   "category_id": 341400,
+   "effect_rank": 20,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1100000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 100000,
+   "category_id": 1000000,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1100001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 100001,
+   "category_id": 1000000,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1100002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 100002,
+   "category_id": 1000000,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1102000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 102000,
+   "category_id": 1000002,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1102001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 102001,
+   "category_id": 1000002,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1102002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 102002,
+   "category_id": 1000002,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1103000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 103000,
+   "category_id": 1000003,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1103001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 103001,
+   "category_id": 1000003,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1103002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 103002,
+   "category_id": 1000003,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1105000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 105000,
+   "category_id": 1000005,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1105001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 105001,
+   "category_id": 1000005,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1105002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 105002,
+   "category_id": 1000005,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1107000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 107000,
+   "category_id": 1000007,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1107001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 107001,
+   "category_id": 1000007,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1107002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 107002,
+   "category_id": 1000007,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1108000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 108000,
+   "category_id": 1000008,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1108001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 108001,
+   "category_id": 1000008,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1108002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 108002,
+   "category_id": 1000008,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1110000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 110000,
+   "category_id": 1000010,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1110001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 110001,
+   "category_id": 1000010,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1110002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 110002,
+   "category_id": 1000010,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1112000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 112000,
+   "category_id": 1000012,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1112001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 112001,
+   "category_id": 1000012,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1112002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 112002,
+   "category_id": 1000012,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1114002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 114002,
+   "category_id": 1000014,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1115002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 115002,
+   "category_id": 1000015,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1116002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 116002,
+   "category_id": 1000016,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1117002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 117002,
+   "category_id": 1000017,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1118000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 118000,
+   "category_id": 1000018,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1118001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 118001,
+   "category_id": 1000018,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1118002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 118002,
+   "category_id": 1000018,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1119000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 119000,
+   "category_id": 1000019,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1119001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 119001,
+   "category_id": 1000019,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1119002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 119002,
+   "category_id": 1000019,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1121000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 121000,
+   "category_id": 1000021,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1121001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 121001,
+   "category_id": 1000021,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1121002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 121002,
+   "category_id": 1000021,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1122000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 122000,
+   "category_id": 1000022,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1122001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 122001,
+   "category_id": 1000022,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1122002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 122002,
+   "category_id": 1000022,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1123000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 123000,
+   "category_id": 1000023,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1123001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 123001,
+   "category_id": 1000023,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1123002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 123002,
+   "category_id": 1000023,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1125000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 125000,
+   "category_id": 1000025,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1125001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 125001,
+   "category_id": 1000025,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1125002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 125002,
+   "category_id": 1000025,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1126000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 126000,
+   "category_id": 1000026,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1126001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 126001,
+   "category_id": 1000026,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1126002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 126002,
+   "category_id": 1000026,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1127000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 127000,
+   "category_id": 1000027,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1127001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 127001,
+   "category_id": 1000027,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1127002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 127002,
+   "category_id": 1000027,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1128000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 128000,
+   "category_id": 1000028,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1128001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 128001,
+   "category_id": 1000028,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1128002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 128002,
+   "category_id": 1000028,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1129000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 129000,
+   "category_id": 1000029,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1129001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 129001,
+   "category_id": 1000029,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1129002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 129002,
+   "category_id": 1000029,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1132002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 132002,
+   "category_id": 1000032,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1134000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 134000,
+   "category_id": 1000034,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1134001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 134001,
+   "category_id": 1000034,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1134002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 134002,
+   "category_id": 1000034,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1134003": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 134003,
+   "category_id": 1000034,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1134004": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 134004,
+   "category_id": 1000034,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1136000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 136000,
+   "category_id": 1000036,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1136001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 136001,
+   "category_id": 1000036,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1136002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 136002,
+   "category_id": 1000036,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1136003": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 136003,
+   "category_id": 1000036,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1136004": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 136004,
+   "category_id": 1000036,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1138002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 138002,
+   "category_id": 1000038,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1140000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 140000,
+   "category_id": 1000040,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1140001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 140001,
+   "category_id": 1000040,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1140002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 140002,
+   "category_id": 1000040,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1141000": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 141000,
+   "category_id": 1000041,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1141001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 141001,
+   "category_id": 1000041,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "1141002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 141002,
+   "category_id": 1000041,
+   "effect_rank": 3,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2107001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 6110,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2108001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 6100,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2110001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 6120,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2127001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 6142,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2128001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 250,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2128002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 252,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2128003": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 253,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2128004": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 6661,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2128005": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 180050,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2129001": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 255,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2129002": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 257,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "2129003": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 180060,
+   "category_id": 0,
+   "effect_rank": 0,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "3045204": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 45204,
+   "category_id": 0,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "3126204": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 26204,
+   "category_id": 0,
+   "effect_rank": 4,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "3133407": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 33407,
+   "category_id": 0,
+   "effect_rank": 7,
+   "min_rank": 0,
+   "max_rank": 100
+  },
+  "3143408": {
+   "text": null,
+   "value": null,
+   "special_effect_id": 43408,
+   "category_id": 0,
+   "effect_rank": 8,
+   "min_rank": 0,
+   "max_rank": 100
+  }
+ }
+}

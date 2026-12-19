@@ -1,0 +1,499 @@
+{
+"map": "m25_00_00_00",
+"links": [
+{
+"type": "drop",
+"from": [
+-9.09,
+67.0,
+-185.85
+],
+"to": [
+-8.83,
+66.17,
+-186.81
+],
+"two_way": false,
+"islands": [
+30,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-3.66,
+67.0,
+-195.41
+],
+"to": [
+-3.92,
+66.17,
+-194.44
+],
+"two_way": false,
+"islands": [
+25,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+1.39,
+67.0,
+-194.05
+],
+"to": [
+1.13,
+66.07,
+-193.09
+],
+"two_way": false,
+"islands": [
+25,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+77.64,
+40.0,
+-274.09
+],
+"to": [
+78.61,
+39.02,
+-274.35
+],
+"two_way": false,
+"islands": [
+10,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-51.8,
+81.13,
+-280.96
+],
+"to": [
+-52.6,
+80.03,
+-280.96
+],
+"two_way": false,
+"islands": [
+41,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+24.43,
+63.28,
+-191.66
+],
+"to": [
+24.73,
+62.0,
+-191.14
+],
+"two_way": false,
+"islands": [
+21,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+7.93,
+67.0,
+-192.3
+],
+"to": [
+7.67,
+65.86,
+-191.34
+],
+"two_way": false,
+"islands": [
+25,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-4.34,
+80.73,
+-314.55
+],
+"to": [
+-4.91,
+79.5,
+-313.74
+],
+"two_way": false,
+"islands": [
+50,
+47
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-32.71,
+65.04,
+-208.37
+],
+"to": [
+-33.58,
+63.8,
+-207.87
+],
+"two_way": false,
+"islands": [
+32,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-75.15,
+65.05,
+-219.56
+],
+"to": [
+-74.15,
+63.8,
+-219.56
+],
+"two_way": false,
+"islands": [
+31,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-40.27,
+65.06,
+-202.25
+],
+"to": [
+-39.4,
+63.8,
+-202.75
+],
+"two_way": false,
+"islands": [
+33,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+113.05,
+51.16,
+-206.21
+],
+"to": [
+112.88,
+49.81,
+-207.2
+],
+"two_way": false,
+"islands": [
+14,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+111.43,
+51.16,
+-206.08
+],
+"to": [
+111.42,
+49.81,
+-207.08
+],
+"two_way": false,
+"islands": [
+15,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+115.75,
+51.16,
+-207.24
+],
+"to": [
+115.27,
+49.79,
+-208.12
+],
+"two_way": false,
+"islands": [
+16,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+70.57,
+40.53,
+-268.79
+],
+"to": [
+68.44,
+39.12,
+-268.22
+],
+"two_way": false,
+"islands": [
+11,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-28.5,
+89.1,
+-325.57
+],
+"to": [
+-27.5,
+86.37,
+-325.57
+],
+"two_way": false,
+"islands": [
+46,
+49
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+67.54,
+116.97,
+-395.04
+],
+"to": [
+67.2,
+113.9,
+-394.55
+],
+"two_way": false,
+"islands": [
+54,
+47
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-7.61,
+69.27,
+-187.01
+],
+"to": [
+-8.37,
+66.18,
+-187.28
+],
+"two_way": false,
+"islands": [
+26,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-60.0,
+93.0,
+-304.4
+],
+"to": [
+-60.0,
+89.23,
+-305.6
+],
+"two_way": false,
+"islands": [
+43,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-26.76,
+19.22,
+-114.65
+],
+"to": [
+-26.94,
+15.0,
+-113.67
+],
+"two_way": false,
+"islands": [
+4,
+66
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-37.38,
+69.6,
+-201.65
+],
+"to": [
+-36.41,
+65.0,
+-201.39
+],
+"two_way": false,
+"islands": [
+27,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-32.88,
+69.6,
+-204.25
+],
+"to": [
+-33.14,
+65.0,
+-203.28
+],
+"two_way": false,
+"islands": [
+27,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-37.61,
+69.6,
+-193.21
+],
+"to": [
+-36.74,
+65.0,
+-193.71
+],
+"two_way": false,
+"islands": [
+27,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-28.96,
+69.6,
+-191.13
+],
+"to": [
+-29.8,
+65.0,
+-192.6
+],
+"two_way": false,
+"islands": [
+27,
+4
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-6.38,
+40.0,
+-316.48
+],
+"to": [
+-7.2,
+35.0,
+-317.06
+],
+"two_way": false,
+"islands": [
+52,
+51
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+-9.77,
+40.0,
+-311.65
+],
+"to": [
+-10.59,
+35.0,
+-312.22
+],
+"two_way": false,
+"islands": [
+52,
+51
+],
+"evidence": "geometry-clear (offline)"
+}
+]
+}

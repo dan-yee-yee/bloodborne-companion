@@ -1,0 +1,246 @@
+{
+  "id": "alfred",
+  "name": "Alfred, Hunter of Vilebloods",
+  "aliases": [
+    "alfred",
+    "vileblood hunter",
+    "executioner",
+    "wheel hunter badge",
+    "logarius wheel",
+    "unopened summons"
+  ],
+  "category": "npc",
+  "giver": "Alfred (shrine below Cathedral Ward)",
+  "summary": "A friendly hunter who seeks the lost castle Cainhurst. Bring him the Unopened Summons and he destroys the Vileblood Queen.",
+  "reward": [
+    "Fire Paper x3",
+    "Pray and Roar gestures",
+    "Wheel Hunter Badge",
+    "Church Bow gesture"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_00 12400590-12400592, m25 12500050-12500053, 12500600; talks 240333, 240343, 250324.",
+  "failure_rules": [
+    "Giving him the summons kills Queen Annalise (you can revive her with Queenly Flesh at the Altar of Despair).",
+    "If he dies or turns hostile before he has the summons, the questline ends.",
+    "Do her oath first if you want both."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Meet Alfred",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "He prays at a shrine: from the Cathedral Ward lamp take the side way down toward Old Yharnam. Agree to cooperate.",
+      "goal": {
+        "place": "Alfred (shrine below Cathedral Ward, on the way to Old Yharnam)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          62.5,
+          -26.8,
+          51.6
+        ],
+        "source": "MSB character 2400760 (talk 240333)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to him",
+          "flag": "alfred_talk_first"
+        },
+        {
+          "id": "s1.b",
+          "text": "Cooperate: Fire Paper x3",
+          "flag": "alfred_gift_fire_paper"
+        },
+        {
+          "id": "s1.c",
+          "text": "'Pray' gesture",
+          "flag": "alfred_gesture_pray",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Get into Castle Cainhurst",
+      "area": "Forsaken Castle Cainhurst",
+      "missable": false,
+      "text": "Enter Iosefka's clinic from the back (Forbidden Woods cave, long ladders, window) and take the Cainhurst Summons from the desk. Then go to the obelisk in Hemwick Charnel Lane, at the crossroads before the Witch's Abode: a carriage takes you to the castle.",
+      "goal": {
+        "place": "Cainhurst Summons (Iosefka's clinic)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -195.8,
+          -39.6,
+          221.4
+        ],
+        "source": "MSB object 2411200 (event m24_01 12410510)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Take the Cainhurst Summons",
+          "flag": "cainhurst_summons_looted"
+        },
+        {
+          "id": "s2.b",
+          "text": "Reach the castle",
+          "implied_by": "s3.a"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Find the Unopened Summons",
+      "area": "Forsaken Castle Cainhurst",
+      "missable": false,
+      "text": "Defeat Martyr Logarius on the roof, put on his Crown of Illusions at his throne: a hidden way to the Queen appears. The summons lies on a small table beside her throne.",
+      "goal": {
+        "place": "Unopened Summons (Queen's chamber)",
+        "map": "m25_00_00_00",
+        "packed_map": "0x19000000",
+        "pos": [
+          118.8,
+          130.9,
+          -468.5
+        ],
+        "source": "MSB object 2500851 (event m25 12500600)",
+        "warp_lamp": "Forsaken Castle Cainhurst"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Defeat Martyr Logarius",
+          "flag": "boss_martyr_logarius"
+        },
+        {
+          "id": "s3.b",
+          "text": "Use the Crown of Illusions at his throne",
+          "any_flag": [
+            "logarius_crown_used",
+            "lamp_vileblood_queens_chamber",
+            "unopened_summons_looted"
+          ]
+        },
+        {
+          "id": "s3.c",
+          "text": "Take the Unopened Summons",
+          "flag": "unopened_summons_looted"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Give Alfred the summons",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "text": "After Vicar Amelia he stands near the gate to the Forbidden Woods. Give him the Unopened Summons.",
+      "goal": {
+        "place": "Alfred (near the gate to the Forbidden Woods)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -112.8,
+          -2.2,
+          196.7
+        ],
+        "source": "MSB character 2400763 (talk 240343)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Give him the Unopened Summons",
+          "any_flag": [
+            "alfred_summons_given",
+            "alfred_state_summons_given",
+            "alfred_state_in_cainhurst",
+            "alfred_state_cainhurst_talked",
+            "alfred_state_dead_altar",
+            "alfred_state_hostile_cainhurst",
+            "alfred_state_killed_cainhurst"
+          ]
+        },
+        {
+          "id": "s4.b",
+          "text": "Wheel Hunter Badge",
+          "flag": "alfred_gift_wheel_badge"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "See what he did",
+      "area": "Forsaken Castle Cainhurst",
+      "missable": true,
+      "text": "Go back to the Queen's chamber (lamp: Vileblood Queen's Chamber). Alfred stands over her remains. Talk to him.",
+      "goal": {
+        "place": "Alfred (Queen's chamber)",
+        "map": "m25_00_00_00",
+        "packed_map": "0x19000000",
+        "pos": [
+          127.0,
+          130.0,
+          -463.8
+        ],
+        "source": "MSB character 2500790 (talk 250324)",
+        "warp_lamp": "Vileblood Queen's Chamber"
+      },
+      "substeps": [
+        {
+          "id": "s5.a",
+          "text": "Talk to him there",
+          "flag": "alfred_talk_cainhurst"
+        },
+        {
+          "id": "s5.b",
+          "text": "'Roar' gesture",
+          "flag": "alfred_gesture_roar",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": "Find his body",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "optional": true,
+      "text": "Reload Cathedral Ward: Alfred lies dead at the shrine where you first met him. Take the rune from his body.",
+      "goal": {
+        "place": "Alfred (shrine below Cathedral Ward, on the way to Old Yharnam)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          62.5,
+          -26.8,
+          51.6
+        ],
+        "source": "MSB character 2400760 (talk 240333)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s6.a",
+          "text": "Take the rune from Alfred",
+          "flag": "alfred_rune_looted"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "alfred_state_hostile_1",
+        "alfred_state_killed_1",
+        "alfred_state_hostile_2",
+        "alfred_state_killed_2"
+      ],
+      "text": "Alfred was killed or turned hostile before he got the summons"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "adeline",
+  "name": "Saint Adeline (Brain Fluid)",
+  "aliases": [
+    "adeline",
+    "saint adeline",
+    "brain fluid",
+    "balcony key",
+    "milkweed",
+    "milkweed rune"
+  ],
+  "category": "dlc",
+  "giver": "Adeline (Research Hall)",
+  "summary": "A patient tied to a chair asks for Brain Fluid three times. She gives the Balcony Key and finally the Milkweed rune.",
+  "reward": [
+    "Balcony Key",
+    "Milkweed rune",
+    "Blood of Adeline"
+  ],
+  "source": "Quest logic: Fextralife wiki (The Old Hunters pages), checked against and corrected by the game's own scripts. Talks 350506, 350512; events m35 13500960-13500966, 13500994, 13501920.",
+  "failure_rules": [
+    "If you kill her while she sits in the chair you only get the Balcony Key: no rune.",
+    "Leave the area and come back after each fluid; it can take more than one reload (wiki)."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Find the first Brain Fluid",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "Talk to Adeline in the side room on the ground floor (reached from behind, from above). Then look for patients that are only a big head: one lies on the middle landing of the round staircase, guarded by a church hunter. Hit it until it drops Brain Fluid.",
+      "goal": {
+        "place": "Patient on the staircase landing",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -355.1,
+          1588.7,
+          -821.8
+        ],
+        "source": "MSB character 3500661 (lot 43400)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Take Brain Fluid (staircase)",
+          "flag": "dlc_brain_fluid_a_pickup"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Find the second Brain Fluid",
+      "area": "Research Hall",
+      "missable": false,
+      "text": "The other head lies on the wooden beams under the roof.",
+      "goal": {
+        "place": "Patient on the roof beams",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -339.1,
+          1639.8,
+          -808.2
+        ],
+        "source": "MSB character 3500662 (lot 43500)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Take Brain Fluid (roof beams)",
+          "flag": "dlc_brain_fluid_b_pickup"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Give Adeline both fluids",
+      "area": "Research Hall",
+      "missable": true,
+      "text": "Give her the first, reload the area, give her the second. She hands you the Balcony Key.",
+      "goal": {
+        "place": "Adeline (side room)",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -331.5,
+          1557.4,
+          -786.4
+        ],
+        "source": "MSB character 3500910 (talk 350506)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Receive the Balcony Key",
+          "any_flag": [
+            "dlc_adeline_balcony_given",
+            "dlc_balcony_key_pickup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Give her the last fluid",
+      "area": "Research Hall",
+      "missable": true,
+      "text": "Open the balcony door with the key, then reload. Adeline is now only a head beside the door of her room. Hit her once: she drops the third Brain Fluid and lives again. Give it to her.",
+      "goal": {
+        "place": "Adeline (head beside her door)",
+        "map": "m35_00_00_00",
+        "packed_map": "0x23000000",
+        "pos": [
+          -337.5,
+          1557.4,
+          -799.9
+        ],
+        "source": "MSB character 3500911 (talk 350512)",
+        "warp_lamp": "[DLC] Research Hall"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Take the third Brain Fluid",
+          "flag": "dlc_brain_fluid_head_pickup"
+        },
+        {
+          "id": "s4.b",
+          "text": "Receive the Milkweed rune",
+          "flag": "dlc_milkweed_rune"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "dlc_adeline_killed_early"
+      ],
+      "text": "Adeline was killed in her chair"
+    }
+  ]
+}

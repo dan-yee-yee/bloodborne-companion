@@ -1,0 +1,753 @@
+{
+ "source": "MSB parts, model o009900 nearest to the lamp spawn point",
+ "lamps": [
+  {
+   "name": "Abandoned Old Workshop",
+   "map": "m21_01_00_00",
+   "packed_map": "0x15010000",
+   "spawn": [
+    129.8,
+    -19.96,
+    140.89
+   ],
+   "lamp": [
+    131.77,
+    -19.96,
+    140.54
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.0
+  },
+  {
+   "name": "Hemwick Charnel Lane",
+   "map": "m22_00_00_00",
+   "packed_map": "0x16000000",
+   "spawn": [
+    -172.0,
+    -22.05,
+    485.5
+   ],
+   "lamp": [
+    -173.3,
+    -22.2,
+    487.2
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.15
+  },
+  {
+   "name": "Witch's Abode",
+   "map": "m22_00_00_00",
+   "packed_map": "0x16000000",
+   "spawn": [
+    -336.3,
+    2.5,
+    733.0
+   ],
+   "lamp": [
+    -336.3,
+    2.35,
+    736.25
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 3.25
+  },
+  {
+   "name": "Old Yharnam",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "spawn": [
+    126.4,
+    -65.25,
+    36.0
+   ],
+   "lamp": [
+    124.3,
+    -65.25,
+    36.54
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.17
+  },
+  {
+   "name": "Church of the Good Chalice",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "spawn": [
+    -139.98,
+    -126.75,
+    57.36
+   ],
+   "lamp": [
+    -141.42,
+    -126.35,
+    58.65
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 1.97
+  },
+  {
+   "name": "Graveyard of the Darkbeast",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "spawn": [
+    115.25,
+    -120.8,
+    -66.5
+   ],
+   "lamp": [
+    112.9,
+    -120.7,
+    -64.7
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.96
+  },
+  {
+   "name": "Cathedral Ward",
+   "map": "m24_00_00_00",
+   "packed_map": "0x18000000",
+   "spawn": [
+    17.58,
+    -9.5,
+    102.65
+   ],
+   "lamp": [
+    16.33,
+    -9.39,
+    103.53
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 1.53
+  },
+  {
+   "name": "Grand Cathedral",
+   "map": "m24_00_00_00",
+   "packed_map": "0x18000000",
+   "spawn": [
+    67.85,
+    35.71,
+    339.75
+   ],
+   "lamp": [
+    68.84,
+    35.71,
+    341.47
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 1.98
+  },
+  {
+   "name": "1st Floor Sickroom",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "spawn": [
+    -199.74,
+    -50.76,
+    179.42
+   ],
+   "lamp": [
+    -200.97,
+    -50.65,
+    177.88
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 1.97
+  },
+  {
+   "name": "Central Yharnam",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "spawn": [
+    -193.4,
+    -28.65,
+    68.5
+   ],
+   "lamp": [
+    -196.75,
+    -28.65,
+    65.39
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 4.57
+  },
+  {
+   "name": "Great Bridge",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "spawn": [
+    -124.8,
+    -26.88,
+    64.3
+   ],
+   "lamp": [
+    -123.3,
+    -27.02,
+    65.6
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 1.99
+  },
+  {
+   "name": "Tomb of Oedon",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "spawn": [
+    -36.85,
+    -40.75,
+    84.3
+   ],
+   "lamp": [
+    -33.45,
+    -40.78,
+    88.05
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 5.06
+  },
+  {
+   "name": "Upper Cathedral Ward",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "spawn": [
+    -24.64,
+    40.79,
+    250.26
+   ],
+   "lamp": [
+    -25.35,
+    40.62,
+    251.19
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 1.18
+  },
+  {
+   "name": "Altar of Despair",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "spawn": [
+    114.86,
+    4.43,
+    425.02
+   ],
+   "lamp": [
+    114.89,
+    4.48,
+    426.91
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 1.89
+  },
+  {
+   "name": "Lumenflower Gardens",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "spawn": [
+    45.28,
+    51.39,
+    300.37
+   ],
+   "lamp": [
+    44.66,
+    51.39,
+    299.41
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 1.14
+  },
+  {
+   "name": "Forsaken Castle Cainhurst",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "spawn": [
+    -4.55,
+    33.87,
+    -187.96
+   ],
+   "lamp": [
+    -3.61,
+    33.91,
+    -188.06
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 0.95
+  },
+  {
+   "name": "Vileblood Queen's Chamber",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "spawn": [
+    122.45,
+    129.2,
+    -454.97
+   ],
+   "lamp": [
+    124.53,
+    129.19,
+    -454.54
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.12
+  },
+  {
+   "name": "Logarius' Seat",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "spawn": [
+    47.83,
+    111.87,
+    -350.42
+   ],
+   "lamp": [
+    48.67,
+    111.55,
+    -351.51
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 1.41
+  },
+  {
+   "name": "Nightmare of Mensis",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "spawn": [
+    -56.79,
+    974.05,
+    18.92
+   ],
+   "lamp": [
+    -54.79,
+    974.55,
+    18.32
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.15
+  },
+  {
+   "name": "Wet Nurse's Lunarium",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "spawn": [
+    140.72,
+    1124.31,
+    -37.98
+   ],
+   "lamp": [
+    141.95,
+    1124.39,
+    -37.88
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 1.24
+  },
+  {
+   "name": "Mergo's Loft: Middle",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "spawn": [
+    136.69,
+    1061.26,
+    -14.86
+   ],
+   "lamp": [
+    138.69,
+    1061.2,
+    -14.86
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.0
+  },
+  {
+   "name": "Mergo's Loft: Base",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "spawn": [
+    84.58,
+    986.69,
+    -0.37
+   ],
+   "lamp": [
+    86.12,
+    986.65,
+    -1.41
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 1.86
+  },
+  {
+   "name": "Forbidden Woods",
+   "map": "m27_00_00_00",
+   "packed_map": "0x1b000000",
+   "spawn": [
+    -190.12,
+    -76.29,
+    252.22
+   ],
+   "lamp": [
+    -193.2,
+    -76.69,
+    252.57
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 3.13
+  },
+  {
+   "name": "Forbidden Grave",
+   "map": "m27_00_00_00",
+   "packed_map": "0x1b000000",
+   "spawn": [
+    -334.92,
+    -186.54,
+    479.0
+   ],
+   "lamp": [
+    -337.79,
+    -186.26,
+    478.48
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.93
+  },
+  {
+   "name": "Yahar'gul, Unseen Village",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "spawn": [
+    257.4,
+    -51.41,
+    69.9
+   ],
+   "lamp": [
+    257.4,
+    -51.41,
+    67.9
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.0
+  },
+  {
+   "name": "Advent Plaza",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "spawn": [
+    418.8,
+    -123.66,
+    -253.4
+   ],
+   "lamp": [
+    420.2,
+    -123.66,
+    -254.8
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 1.98
+  },
+  {
+   "name": "Hypogean Gaol",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "spawn": [
+    219.64,
+    -97.7,
+    -78.88
+   ],
+   "lamp": [
+    217.89,
+    -97.63,
+    -79.88
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.02
+  },
+  {
+   "name": "Yahar'gul Chapel",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "spawn": [
+    260.44,
+    -88.04,
+    -55.59
+   ],
+   "lamp": [
+    258.7,
+    -88.05,
+    -56.6
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 2.01
+  },
+  {
+   "name": "Byrgenwerth",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "spawn": [
+    -400.47,
+    -180.84,
+    414.6
+   ],
+   "lamp": [
+    -402.37,
+    -180.75,
+    413.9
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.03
+  },
+  {
+   "name": "Lecture Building",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "spawn": [
+    -472.37,
+    -185.25,
+    594.9
+   ],
+   "lamp": [
+    -473.07,
+    -185.25,
+    596.81
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.03
+  },
+  {
+   "name": "Moonside Lake",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "spawn": [
+    -508.98,
+    -271.24,
+    371.03
+   ],
+   "lamp": [
+    -510.86,
+    -271.24,
+    370.35
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.0
+  },
+  {
+   "name": "Lecture Building 2nd Floor",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "spawn": [
+    -444.22,
+    -177.25,
+    514.19
+   ],
+   "lamp": [
+    -444.85,
+    -177.25,
+    515.91
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 1.83
+  },
+  {
+   "name": "Nightmare Frontier",
+   "map": "m33_00_00_00",
+   "packed_map": "0x21000000",
+   "spawn": [
+    0.35,
+    1500.0,
+    0.0
+   ],
+   "lamp": [
+    1.75,
+    1500.0,
+    -3.45
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 3.72
+  },
+  {
+   "name": "Amygdala's Chamber",
+   "map": "m33_00_00_00",
+   "packed_map": "0x21000000",
+   "spawn": [
+    -104.65,
+    1462.3,
+    -42.65
+   ],
+   "lamp": [
+    -107.48,
+    1462.19,
+    -41.4
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 3.1
+  },
+  {
+   "name": "[DLC] Hunter's Nightmare",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "spawn": [
+    -481.68,
+    1490.49,
+    -497.73
+   ],
+   "lamp": [
+    -483.73,
+    1490.49,
+    -496.44
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.42
+  },
+  {
+   "name": "[DLC] Nightmare Church",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "spawn": [
+    -434.08,
+    1503.18,
+    -594.52
+   ],
+   "lamp": [
+    -434.54,
+    1503.13,
+    -597.26
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.78
+  },
+  {
+   "name": "[DLC] Underground Corpse Pile",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "spawn": [
+    -406.81,
+    1503.79,
+    -743.0
+   ],
+   "lamp": [
+    -407.93,
+    1503.79,
+    -744.64
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 1.99
+  },
+  {
+   "name": "[DLC] Nightmare Grand Cathedral",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "spawn": [
+    -433.09,
+    1535.71,
+    -261.57
+   ],
+   "lamp": [
+    -431.17,
+    1535.9,
+    -258.54
+   ],
+   "object": "o009900_0003",
+   "spawn_to_lamp_m": 3.59
+  },
+  {
+   "name": "[DLC] Research Hall",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "spawn": [
+    -318.67,
+    1553.02,
+    -824.22
+   ],
+   "lamp": [
+    -320.88,
+    1553.02,
+    -825.94
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 2.8
+  },
+  {
+   "name": "[DLC] Lumenwood Garden",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "spawn": [
+    -432.15,
+    1592.89,
+    -824.37
+   ],
+   "lamp": [
+    -434.15,
+    1593.01,
+    -826.37
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.83
+  },
+  {
+   "name": "[DLC] Astral Clocktower",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "spawn": [
+    -454.88,
+    1595.57,
+    -824.44
+   ],
+   "lamp": [
+    -456.88,
+    1595.38,
+    -822.44
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.83
+  },
+  {
+   "name": "[DLC] Fishing Hamlet",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "spawn": [
+    -619.2,
+    1594.66,
+    -817.2
+   ],
+   "lamp": [
+    -623.2,
+    1594.67,
+    -817.2
+   ],
+   "object": "o009900_0000",
+   "spawn_to_lamp_m": 4.0
+  },
+  {
+   "name": "[DLC] Lighthouse Hut",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "spawn": [
+    -645.2,
+    1614.6,
+    -867.2
+   ],
+   "lamp": [
+    -647.2,
+    1614.85,
+    -869.26
+   ],
+   "object": "o009900_0001",
+   "spawn_to_lamp_m": 2.88
+  },
+  {
+   "name": "[DLC] Coast",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "spawn": [
+    -695.2,
+    1577.28,
+    -943.2
+   ],
+   "lamp": [
+    -695.2,
+    1577.24,
+    -945.2
+   ],
+   "object": "o009900_0002",
+   "spawn_to_lamp_m": 2.0
+  }
+ ]
+}

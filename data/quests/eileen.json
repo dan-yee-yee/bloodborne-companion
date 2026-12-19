@@ -1,0 +1,334 @@
+{
+  "id": "eileen",
+  "name": "Eileen the Crow",
+  "aliases": [
+    "eileen",
+    "crow hunter",
+    "hunter of hunters",
+    "crow hunter badge"
+  ],
+  "giver": "Eileen the Crow",
+  "summary": "Help the old hunter Eileen: meet her, heed her warning, beat Henryk with her, then avenge her in the Grand Cathedral. Reward: Crow Hunter Badge and the Hunter covenant rune.",
+  "reward": [
+    "Crow Hunter Badge",
+    "Hunter covenant rune",
+    "Bold Hunter's Mark x4",
+    "Heir Caryll Rune"
+  ],
+  "source": "Steps: Fextralife (pasted by user 2026-11-25), corrected where the game's own scripts differ. Flags, deadline and failure states: our decode of the game files (tools/emevd_dump.py events 12400650-12400665, 12410800-12410811, 9722, 9723, 12701000-12701002; tools/talk_dump.py 241325 240325 240341 240342). Positions: MSB.",
+  "failure_rules": [
+    "Deadline for steps 1-3: the second half of the Forbidden Woods. Enter it before you helped her against Henryk and she is lost (the wiki says 'before night'; the game script checks the woods).",
+    "Met her but did not finish step 3 in time: she goes mad and attacks you in the Grand Cathedral after Rom. Killing her still drops the Crow Hunter Badge.",
+    "Never spoke to her in time: she disappears.",
+    "If she dies, or you hit her until she turns hostile, the questline ends."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Meet Eileen in Central Yharnam",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before the second half of the Forbidden Woods",
+      "text": "Side room above the Central Yharnam sewer entrance, reached from the rafters. Hidden behind boxes and barrels near a staircase, close to the old lady you send to safety. If you reach the Cathedral Ward plaza first, she is outside the Cathedral Ward lamp instead and gives the same gifts there.",
+      "goal": {
+        "place": "Eileen (room above the sewer entrance)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -143.6,
+          -48.5,
+          -63.9
+        ],
+        "source": "MSB character 2410900 (talk 241325)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Reach the rafters above the Central Yharnam sewer entrance and enter her side room",
+          "implied_by": "s1.b"
+        },
+        {
+          "id": "s1.b",
+          "text": "Talk to her",
+          "any_flag": [
+            "eileen_talk_first",
+            "eileen_talk_met",
+            "eileen_cw_talk_first",
+            "eileen_cw_talk_second"
+          ]
+        },
+        {
+          "id": "s1.c",
+          "text": "Receive 4 Bold Hunter's Mark (first talk)",
+          "flag": "eileen_gift_bold_marks"
+        },
+        {
+          "id": "s1.d",
+          "text": "Talk again for the 'Shake Off Cape' gesture",
+          "flag": "eileen_gesture_shake_off_cape",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Hear Eileen's warning in Cathedral Ward",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "deadline": "before the second half of the Forbidden Woods",
+      "text": "She appears only after you have been to the plaza below the Grand Cathedral (through the shortcut gate, or up from the other side). Then leave the doorway directly in front of the Cathedral Ward lamp and look left.",
+      "goal": {
+        "place": "Eileen (outside the Cathedral Ward lamp)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -13.3,
+          -11.1,
+          112.2
+        ],
+        "source": "MSB character 2400900 (talk 240325)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Reach the plaza below the Grand Cathedral (this makes her appear)",
+          "any_flag": [
+            "eileen_state_warned_wait",
+            "eileen_state_first_seen_cw",
+            "eileen_state_henryk_fight",
+            "eileen_state_henryk_solo",
+            "eileen_state_henryk_together",
+            "eileen_state_wounded",
+            "eileen_state_avenged",
+            "eileen_state_away",
+            "eileen_talk_warning"
+          ]
+        },
+        {
+          "id": "s2.b",
+          "text": "Talk to her: she warns you about Henryk at the Tomb of Oedon",
+          "flag": "eileen_talk_warning"
+        },
+        {
+          "id": "s2.c",
+          "text": "Learn the 'Shhh!' gesture (same talk)",
+          "flag": "eileen_gesture_shh",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Help Eileen vs Henryk at the Tomb of Oedon",
+      "area": "Tomb of Oedon",
+      "missable": true,
+      "deadline": "before the second half of the Forbidden Woods",
+      "text": "Go to the graveyard where you fought Father Gascoigne. Henryk attacks and Eileen joins. She must survive. Poison Knives kill Henryk without risking hitting her.",
+      "goal": {
+        "place": "Henryk (graveyard, Tomb of Oedon)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -36.0,
+          -40.7,
+          99.0
+        ],
+        "source": "MSB character 2410901",
+        "warp_lamp": "Tomb of Oedon"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Enter the Tomb of Oedon graveyard: the fight starts",
+          "any_flag": [
+            "eileen_state_henryk_fight",
+            "eileen_state_henryk_solo",
+            "eileen_state_henryk_together",
+            "henryk_dead"
+          ]
+        },
+        {
+          "id": "s3.b",
+          "text": "Defeat Henryk (Eileen must not die or turn hostile)",
+          "flag": "henryk_dead"
+        },
+        {
+          "id": "s3.c",
+          "text": "Talk to Eileen after the fight ('Approval' gesture)",
+          "flag": "eileen_talk_after_henryk"
+        },
+        {
+          "id": "s3.d",
+          "text": "Loot the Heir Caryll Rune from Henryk's corpse",
+          "flag": "henryk_rune_looted",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Avenge Eileen in the Grand Cathedral",
+      "area": "Grand Cathedral",
+      "missable": false,
+      "text": "After Rom dies she sits wounded at the top of the steps to the Grand Cathedral. The hunter inside (Bloody Crow of Cainhurst) is very hard. Afterwards talk to her again, then leave and come back: her body holds the badge.",
+      "goal": {
+        "place": "Eileen (steps to the Grand Cathedral)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          23.0,
+          25.7,
+          257.4
+        ],
+        "source": "MSB character 2400903, named 'avenger (dying)' in the game file (talk 240342)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Defeat Rom, the Vacuous Spider",
+          "flag": "boss_rom",
+          "reset_game": false
+        },
+        {
+          "id": "s4.b",
+          "text": "Talk to the wounded Eileen at the top of the steps",
+          "any_flag": [
+            "eileen_talk_wounded",
+            "crow_of_cainhurst_dead"
+          ]
+        },
+        {
+          "id": "s4.c",
+          "text": "Kill the hunter inside the Grand Cathedral (solo)",
+          "flag": "crow_of_cainhurst_dead"
+        },
+        {
+          "id": "s4.d",
+          "text": "Talk to Eileen again: she passes on the Hunter rune",
+          "any_flag": [
+            "eileen_gift_hunter_rune",
+            "eileen_talk_final"
+          ]
+        },
+        {
+          "id": "s4.e",
+          "text": "Take the Crow Hunter Badge from her body",
+          "any_flag": [
+            "eileen_badge_looted",
+            "crow_hunter_badge_held"
+          ]
+        }
+      ]
+    }
+  ],
+  "spawns": [
+    {
+      "step": "s1",
+      "map": "Central Yharnam",
+      "msb": "m24_01_00_00",
+      "entity_id": 2410900,
+      "talk_id": 241325,
+      "pos": [
+        -143.6,
+        -48.5,
+        -63.9
+      ],
+      "on_navmesh": true,
+      "note": "Central Yharnam sewer-entrance side room (first meeting). Navmesh face height -48.37."
+    },
+    {
+      "step": "s2",
+      "map": "Cathedral Ward",
+      "msb": "m24_00_00_00",
+      "entity_id": 2400900,
+      "talk_id": 240325,
+      "pos": [
+        -13.3,
+        -11.1,
+        112.2
+      ],
+      "note": "31 m from the Cathedral Ward lamp (17.6,-9.5,102.7). Not teleport-tested."
+    },
+    {
+      "step": "s4",
+      "map": "Cathedral Ward (Grand Cathedral steps)",
+      "msb": "m24_00_00_00",
+      "entity_id": 2400903,
+      "talk_id": 240342,
+      "pos": [
+        23.0,
+        25.7,
+        257.4
+      ],
+      "note": "Wounded Eileen (entity named 'avenger (dying)'): Grand Cathedral steps, after Rom."
+    },
+    {
+      "step": "s4 (mad route)",
+      "map": "Cathedral Ward (Grand Cathedral)",
+      "msb": "m24_00_00_00",
+      "entity_id": 2400902,
+      "talk_id": 240341,
+      "pos": [
+        67.6,
+        35.7,
+        339.7
+      ],
+      "note": "Hostile Eileen if steps 1-3 were not finished in time."
+    },
+    {
+      "step": "s3",
+      "map": "Central Yharnam (Tomb of Oedon)",
+      "msb": "m24_01_00_00",
+      "entity_id": 2410901,
+      "pos": [
+        -36.0,
+        -40.7,
+        99.0
+      ],
+      "note": "Henryk."
+    }
+  ],
+  "spawns_source": "Talk ids t240325/t240342/t241325 = Eileen (BBSC-Yharnam-Together HANDOFF.md, bloodborne_flags.h); positions = MSB character parts with that talk_id (our parse of the game files with tools/bbmsb.py). A spawn is where the MSB puts her; events may move her.",
+  "_note_reset": "/quest/reset clears only talk, gift and gesture flags (quests.RESET_KINDS) plus reset_flags; never bosses, pickups or kills.",
+  "reset_flags": [
+    "eileen_talk_first",
+    "eileen_gesture_shake_off_cape",
+    "eileen_gesture_approval"
+  ],
+  "reset_flags_note": "Extra game flags /quest/reset clears besides the substep flags: 72410540 = first talk done (talk-state), 6744 = Shake Off Cape given.",
+  "_note_flags": "Substep 'flag'/'any_flag' = keys in data/flags.json. eileen_state_* = the game's one-of-many state for her (1360-1379): only one is on at a time, so steps list every later state or use flags that stay on. s1.a has no signal of its own (the room has no script region): it stays implied_by her talk.",
+  "reset_set": {
+    "eileen_stage_first_meeting": true,
+    "eileen_stage_met": false
+  },
+  "reset_set_note": "Stage flags /quest/reset forces to a value (not just off): first-meeting stage ON, already-met stage OFF, so her talk returns to the first-meeting dialogue.",
+  "category": "npc",
+  "failed": [
+    {
+      "any_flag": [
+        "eileen_lost_stage1",
+        "eileen_lost_stage2",
+        "eileen_lost_henryk_fight",
+        "eileen_lost_after_henryk"
+      ],
+      "text": "Eileen died or turned hostile"
+    },
+    {
+      "any_flag": [
+        "eileen_state_dark_away",
+        "eileen_state_mad",
+        "eileen_lost_mad"
+      ],
+      "text": "You went deep into the Forbidden Woods before helping her: she goes mad and hunts you in the Grand Cathedral after Rom (killing her still drops the badge)"
+    },
+    {
+      "any_flag": [
+        "eileen_state_gone"
+      ],
+      "text": "You went deep into the Forbidden Woods before talking to her: she has left"
+    }
+  ]
+}

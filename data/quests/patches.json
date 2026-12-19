@@ -1,0 +1,156 @@
+{
+  "id": "patches",
+  "name": "Patches the Spider",
+  "aliases": [
+    "patches",
+    "patches the spider",
+    "tonsil stone",
+    "spider patches"
+  ],
+  "category": "npc",
+  "giver": "A strange voice at the windows of Yharnam",
+  "summary": "A voice gives you the Tonsil Stone and sends you to a \"god\". It leads to the Lecture Building and the Nightmare Frontier, where Patches pushes you off a cliff.",
+  "reward": [
+    "Tonsil Stone",
+    "Caryll rune",
+    "Beg for Life gesture"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events common 9780-9782, m32 13200105-13200110; talk 320329; window talks.",
+  "failure_rules": [
+    "The voice appears after your first visit to the Forbidden Woods, at the lit windows of Yharnam, until you have the stone and return to the Hunter's Dream.",
+    "If you hit him in the Lecture Building he turns hostile."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get the Tonsil Stone",
+      "area": "Central Yharnam",
+      "missable": false,
+      "text": "Go to the Forbidden Woods once, then talk at any lit window, for example the one beside the Central Yharnam lamp. A new voice gives you the Tonsil Stone.",
+      "goal": {
+        "place": "Gilbert's window (Central Yharnam lamp)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -199.2,
+          -28.6,
+          63.3
+        ],
+        "source": "MSB character 2410780 (talk 241319)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk at a window: Tonsil Stone",
+          "any_flag": [
+            "tonsil_window_sickroom",
+            "tonsil_window_old_woman",
+            "tonsil_window_girl",
+            "tonsil_window_arianna",
+            "tonsil_window_central_1",
+            "tonsil_window_cathedral_1",
+            "tonsil_window_central_2",
+            "tonsil_window_central_3",
+            "tonsil_window_cathedral_2",
+            "tonsil_window_cathedral_3",
+            "tonsil_window_cathedral_4",
+            "tonsil_window_central_4",
+            "tonsil_window_central_5",
+            "tonsil_window_cathedral_5",
+            "tonsil_window_cathedral_6",
+            "tonsil_window_hemwick",
+            "tonsil_window_woods",
+            "tonsil_window_skeptic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Let the giant hand take you",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "With the Tonsil Stone, go from the Cathedral Ward lamp through the left door and down to the closed church by the lane to the Forbidden Woods side. Something invisible picks you up and you wake in the Lecture Building. Light its lamp.",
+      "goal": {
+        "lamp": "Lecture Building"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Light the Lecture Building lamp",
+          "flag": "lamp_lecture_building"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Fall for his trick in the Nightmare Frontier",
+      "area": "Nightmare Frontier",
+      "missable": false,
+      "optional": true,
+      "text": "Leave the Lecture Building through the big door into the Nightmare Frontier. Follow Patches' messages to the cliff edge with the item: he pushes you down.",
+      "goal": {
+        "lamp": "Nightmare Frontier"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Light the Nightmare Frontier lamp",
+          "flag": "lamp_nightmare_frontier"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Meet Patches in the Lecture Building",
+      "area": "Byrgenwerth / Lecture Building",
+      "missable": true,
+      "text": "Back in the Lecture Building, the locked room on the ground floor: Patches talks to you. Forgive him; he gives you a rune.",
+      "goal": {
+        "place": "Patches (Lecture Building, ground floor)",
+        "map": "m32_00_00_00",
+        "packed_map": "0x20000000",
+        "pos": [
+          -450.9,
+          -184.3,
+          602.5
+        ],
+        "source": "MSB character 3200101 (talk 320329)",
+        "warp_lamp": "Lecture Building"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Talk to him",
+          "flag": "patches_talk_face"
+        },
+        {
+          "id": "s4.b",
+          "text": "Receive a Caryll rune",
+          "flag": "patches_gift_rune"
+        },
+        {
+          "id": "s4.c",
+          "text": "'Beg for Life' gesture",
+          "flag": "patches_gesture_beg",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "patches_state_hostile"
+      ],
+      "text": "Patches is hostile"
+    },
+    {
+      "any_flag": [
+        "patches_state_dead"
+      ],
+      "text": "Patches is dead"
+    }
+  ]
+}

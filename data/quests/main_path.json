@@ -1,0 +1,596 @@
+{
+  "id": "main-path",
+  "name": "Main Path: from the clinic to the ending",
+  "linear": true,
+  "aliases": [
+    "main path",
+    "walkthrough",
+    "progression",
+    "what do i do next",
+    "what next",
+    "where do i go next",
+    "what is the next area",
+    "beginner guide",
+    "getting started",
+    "first weapon",
+    "gate left of the central yharnam lamp",
+    "central yharnam gate",
+    "cathedral ward route",
+    "upper cathedral ward route",
+    "orphanage route",
+    "ending",
+    "all endings",
+    "endings",
+    "yharnam sunrise",
+    "honoring wishes",
+    "rom",
+    "blood moon",
+    "yahar'gul",
+    "unseen village",
+    "micolash",
+    "mergo's wet nurse",
+    "nightmare of mensis",
+    "one reborn",
+    "main quest",
+    "main story",
+    "story",
+    "how to finish the game",
+    "next boss",
+    "after rom",
+    "after amelia"
+  ],
+  "giver": "none (progression guide)",
+  "summary": "The whole main story in order: first weapons, Father Gascoigne, Vicar Amelia, Forbidden Woods, Shadow of Yharnam, Rom, Yahar'gul, The One Reborn, Micolash, Mergo's Wet Nurse, then the ending you choose. A step counts as passed once a later one is done.",
+  "reward": [],
+  "source": "Fextralife wiki pages (quest logic): Iosefka's Clinic, Hunter's Dream, Central Yharnam, Plain Doll, Cleric Beast, Father Gascoigne, Insight, Cathedral Ward, Vicar Amelia, Forbidden Woods, Upper Cathedral Ward, Celestial Emissary, Ebrietas, Game Progress Route, Byrgenwerth, Yahar'gul Unseen Village, Lecture Building, Nightmare of Mensis, Endings (fetched 2026-11-26, 2026-12-10, 2026-12-11). Flags: data/flags.json; endings from the game's event scripts m21_00 12100000, 12100002, 12100180 and common 9905-9909. Guide targets: data/lamps.json, data/boss_standpoints.json. Step tips are partly general game knowledge: unverified.",
+  "controls": "PS4 button (keyboard key in this port): interact Cross (Space), attack R1 (left click), strong attack R2 (F), gun L2 (right click), dodge Circle (Shift), heal Triangle (Q), lock on R3 (C), menu Options (O).",
+  "failure_rules": [
+    "The ending is final: after it the game starts over in New Game Plus. Finish everything you still want to do BEFORE you talk to Gehrman (quests, DLC, chalice dungeons).",
+    "For the third ending use three One Third of Umbilical Cord before Gehrman is dead (quest 'One Third of Umbilical Cord').",
+    "Killing Rom brings the blood moon: survivors you did not send to safety are lost, and the Hypogean Gaol lamp stops working. Do NPC quests first.",
+    "Iosefka's Blood Vial: talk to the voice behind the clinic's upstairs door before you open the big door to Oedon Chapel.",
+    "Dying drops all your Blood Echoes on the spot. Touch the bloodstain (or kill the enemy with glowing eyes) to get them back; die again first and they are gone."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get your first weapons",
+      "area": "Hunter's Dream",
+      "missable": false,
+      "text": "You start in Iosefka's Clinic with no weapon. Go downstairs: a big beast (Wolf Beast) will probably kill you. That is normal: you wake up in the Hunter's Dream, a safe garden. Walk up the hill toward the house. Small pale creatures (messengers) on the path offer weapons: stand next to them and press Cross. Take ONE weapon for your right hand (Saw Cleaver is the easiest to start with), then further up take ONE gun for your left hand (Hunter Pistol is a good start). They are free.",
+      "tips": [
+        "Interact = Cross (Space).",
+        "Nothing in the Dream can hurt you."
+      ],
+      "goal": {
+        "lamp": "Hunter's Dream"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Take a right-hand weapon (Saw Cleaver, Hunter Axe or Threaded Cane)",
+          "any_flag": [
+            "starter_pick_saw_cleaver",
+            "starter_pick_hunter_axe",
+            "starter_pick_threaded_cane"
+          ]
+        },
+        {
+          "id": "s1.b",
+          "text": "Take a gun (Hunter Pistol or Hunter Blunderbuss)",
+          "any_flag": [
+            "starter_pick_hunter_pistol",
+            "starter_pick_hunter_blunderbuss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Go back to the clinic and light its lamp",
+      "area": "Central Yharnam",
+      "missable": false,
+      "text": "In the Hunter's Dream, go to the farthest gravestone (messengers sit at its base), press Cross and choose '1st Floor Sickroom'. You wake in the clinic. Light the lamp in that room: walk up to it and press Cross. Lamps are checkpoints: you come back here when you die, and they take you to the Dream and back.",
+      "tips": [
+        "Lighting a lamp is safe: enemies do not respawn while you stand there, but they do come back after you rest at a lamp."
+      ],
+      "goal": {
+        "lamp": "1st Floor Sickroom"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Light the 1st Floor Sickroom lamp",
+          "flag": "lamp_1st_floor_sickroom"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Leave the clinic and reach the Central Yharnam lamp",
+      "area": "Central Yharnam",
+      "missable": false,
+      "text": "Kill the Wolf Beast in the clinic (dodge behind it and hit it; it is slow after a missed attack) and pick up the Blood Vials (healing). Upstairs, a woman behind a door (Iosefka) gives you a special Blood Vial if you talk at her door. Leave the building, go through the gate, go right and follow the road left. A man hides behind a carriage. Pull the lever on the wall: it drops a ladder. Two hunters sleep further up the road; kill them and break the crates for Molotovs (fire bombs). Climb the ladder and light the Central Yharnam lamp.",
+      "tips": [
+        "Heal = Triangle (Q). Dodge = Circle (Shift). Lock on = R3 (C).",
+        "Fight one enemy at a time: throw a Pebble or walk close to pull just one.",
+        "Shoot an enemy (L2, right click) just as it starts an attack, then press R1 for a big critical hit."
+      ],
+      "goal": {
+        "lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Light the Central Yharnam lamp",
+          "flag": "lamp_central_yharnam"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Defeat the Cleric Beast (optional, recommended)",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "text": "From the Central Yharnam lamp head to the Great Bridge. Kill the man with the cleaver, go down the stairs into the dark house and pull the lever upstairs: it opens a gate back to the lamp (a shortcut). Back on the bridge, clear the area around the stagecoach (crows, a big brute), go through the archway. The boss is at the far end; walk through the white mist to start the fight. Seeing it gives you 1 Insight, beating it gives 3 more. After it, a new lamp (Great Bridge) lights up.",
+      "tips": [
+        "It is weak to fire: throw Molotovs.",
+        "Stay behind it and hit its legs; dodge its left arm swipe.",
+        "Insight wakes up the Doll in the Hunter's Dream: she turns Blood Echoes into levels. Level up before the next boss."
+      ],
+      "goal": {
+        "place": "Cleric Beast boss mist (Great Bridge)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -155.17,
+          -26.87,
+          34.38
+        ],
+        "source": "data/boss_standpoints.json (bb-tools); 1 m from MSB boss-fog object o240306_0000",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Defeat the Cleric Beast",
+          "flag": "boss_cleric_beast"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Defeat Father Gascoigne",
+      "area": "Central Yharnam",
+      "missable": false,
+      "text": "Required: he blocks the way to Cathedral Ward. First visit the Hunter's Dream from any lamp and level up with the Doll (talk to her, needs 1 Insight). Optional but very useful: a woman at a window near the fountain shortcut asks you to find her daughter's mother; say yes to get the Tiny Music Box. Route: from the Central Yharnam lamp take the lift down to the sewer bridge, go through the sewers (or run past), climb the ladder near the big boar, then go forward and left up the last stairs to the graveyard. The fight starts at the white mist.",
+      "tips": [
+        "Use the Tiny Music Box (quick item, Square / E) to stun him.",
+        "Hide behind gravestones from his gun. Fire (Molotovs) works well.",
+        "He turns into a beast at half health: keep your distance and dodge."
+      ],
+      "goal": {
+        "place": "Father Gascoigne boss mist (graveyard)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -50.9,
+          -40.67,
+          70.1
+        ],
+        "source": "data/boss_standpoints.json (bb-tools); 1 m from MSB boss-fog object o240308_0000",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s5.a",
+          "text": "Defeat Father Gascoigne",
+          "flag": "boss_father_gascoigne"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": "Go through Oedon Chapel to Cathedral Ward",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "BEFORE you open the big gates: go back to the 1st Floor Sickroom and talk at Iosefka's door for her Blood Vial (last chance). Then open the large gates behind Gascoigne's graveyard and follow the path to Oedon Chapel (a cutscene plays). Light the Cathedral Ward lamp inside the chapel. Back at the Central Yharnam lamp, the man at the window (Gilbert) gives you a Flamesprayer.",
+      "tips": [
+        "The man in the chapel (a safe spot) can take in survivors you meet later."
+      ],
+      "goal": {
+        "lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s6.a",
+          "text": "Light the Cathedral Ward lamp",
+          "flag": "lamp_cathedral_ward"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "name": "Defeat Vicar Amelia",
+      "area": "Cathedral Ward",
+      "missable": false,
+      "text": "Required. She is inside the Grand Cathedral: past the big circular graveyard, up the stairs. Shortcut gate to the Grand Cathedral, three ways: (1) buy the Hunter Chief Emblem at the Hunter's Dream fountain (10,000 Blood Echoes), take the left exit in Cathedral Ward, past two enemies with walking sticks, up the large staircase past a Giant and use it on the gate (fastest); (2) from the Cathedral Ward lamp take the large staircase on the right, go left and pull the lever near another staircase; (3) same stairs, then around the Central Plaza and up the ladders to the gate and lever.",
+      "tips": [
+        "She is a big beast: stay close to her side or back, attack her head when it is low.",
+        "She heals herself while praying: hit her hard then."
+      ],
+      "goal": {
+        "place": "Vicar Amelia boss mist (Grand Cathedral)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          51.01,
+          35.86,
+          310.7
+        ],
+        "source": "data/boss_standpoints.json (bb-tools). Not cross-checked against an MSB fog object.",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s7.a",
+          "text": "Defeat Vicar Amelia",
+          "flag": "boss_vicar_amelia"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "name": "Find the password and reach the Forbidden Woods",
+      "area": "Forbidden Woods",
+      "missable": false,
+      "text": "After Amelia, examine the skull at the altar where she fought (Cross): a cutscene teaches you a password. Leave the church, go down the stairs to the big graveyard with two sleeping giants. Go through the side entrance behind the giant, head left and down the stairs past a hunter (Alfred). A locked door there now opens with the password. Go down the spiral stairs into the woods. At the fork go right first (an Executioner), then back and left: the Forbidden Woods lamp is on the left path.",
+      "tips": [
+        "The man with the oil urns sets you on fire: kill him first."
+      ],
+      "goal": {
+        "lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s8.a",
+          "text": "Touch the skull on the altar behind Vicar Amelia (night falls)",
+          "flag": "time_night"
+        },
+        {
+          "id": "s8.b",
+          "text": "Light the Forbidden Woods lamp",
+          "flag": "lamp_forbidden_woods"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "name": "Defeat the Shadow of Yharnam",
+      "area": "Forbidden Woods",
+      "missable": false,
+      "tips": [
+        "Fire hurts them. Keep gravestones between you and the fireball thrower, and kill one man at a time."
+      ],
+      "text": "Required. Three hooded men at the far end of the Forbidden Woods. From the lamp go down through the village with the windmill, past the snake swamps and up to the graveyard on the hill. Walk into the mist.",
+      "goal": {
+        "place": "Shadow of Yharnam boss mist (Forbidden Woods)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -322.22,
+          -185.72,
+          495.1
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "text": "Defeat the Shadow of Yharnam",
+          "flag": "boss_shadow_of_yharnam",
+          "id": "s9.a"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "name": "Reach Byrgenwerth",
+      "area": "Byrgenwerth / Lecture Building",
+      "missable": false,
+      "tips": [
+        "The many-eyed women cause Frenzy: kill them fast, use Sedatives."
+      ],
+      "text": "Go through the arch behind the boss arena and the short wooded path. The Byrgenwerth lamp stands right ahead.",
+      "goal": {
+        "lamp": "Byrgenwerth",
+        "warp_lamp": "Forbidden Grave"
+      },
+      "substeps": [
+        {
+          "text": "Light the Byrgenwerth lamp",
+          "flag": "lamp_byrgenwerth",
+          "id": "s10.a"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "name": "Defeat Rom, the Vacuous Spider",
+      "area": "Byrgenwerth / Lecture Building",
+      "missable": false,
+      "tips": [
+        "Kill the small spiders first, hit Rom from the side, and run sideways when the ground or sky glows."
+      ],
+      "text": "Required, and a turning point: finish NPC quests first (see the warnings). In the college take the Lunarium Key from the desk on the upper floor, open the door to the balcony with the old man in the rocking chair, and jump from its end into the lake. Rom waits there.",
+      "goal": {
+        "place": "Rom (jump from the Byrgenwerth balcony)",
+        "map": "m32_00_00_00",
+        "packed_map": "0x20000000",
+        "pos": [
+          -451.93,
+          -174.88,
+          392.99
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Byrgenwerth"
+      },
+      "substeps": [
+        {
+          "text": "Take the Lunarium Key",
+          "flag": "lunarium_key_looted",
+          "optional": true,
+          "id": "s11.a"
+        },
+        {
+          "text": "Defeat Rom",
+          "flag": "boss_rom",
+          "id": "s11.b"
+        },
+        {
+          "text": "The blood moon rises",
+          "flag": "time_blood_moon",
+          "optional": true,
+          "id": "s11.c"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "name": "Enter Yahar'gul, Unseen Village",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": false,
+      "tips": [
+        "Women with bells call dead enemies back: kill the bell ringers first."
+      ],
+      "text": "After the cutscene in Rom's lake you wake at the edge of Yahar'gul under the red moon. Go down the stairs to its lamp. (From elsewhere: the door in the church to the right of the Grand Cathedral is open now.)",
+      "goal": {
+        "lamp": "Yahar'gul, Unseen Village",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "text": "Light the Yahar'gul, Unseen Village lamp",
+          "flag": "lamp_yahargul_unseen_village",
+          "id": "s12.a"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "name": "Defeat The One Reborn",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": false,
+      "tips": [
+        "First run up the stairs and kill the bell ringers on the balconies, then hit the legs."
+      ],
+      "text": "Required. Go down through the village to the big square. On the way, in the building with the light-shooting creature, sits the corpse with the Upper Cathedral Key. Enter the mist at the end.",
+      "goal": {
+        "place": "The One Reborn boss mist (Yahar'gul)",
+        "map": "m28_00_00_00",
+        "packed_map": "0x1c000000",
+        "pos": [
+          380.46,
+          -122.34,
+          -214.88
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Yahar'gul, Unseen Village"
+      },
+      "substeps": [
+        {
+          "text": "Take the Upper Cathedral Key (for the next optional step)",
+          "flag": "upper_cathedral_key_looted",
+          "optional": true,
+          "id": "s13.a"
+        },
+        {
+          "text": "Defeat The One Reborn",
+          "flag": "boss_one_reborn",
+          "id": "s13.b"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "name": "Upper Cathedral Ward (optional bosses)",
+      "area": "Upper Cathedral Ward",
+      "missable": false,
+      "optional": true,
+      "text": "Optional. With the Upper Cathedral Key open the locked door at the top of the Healing Church Workshop (lift behind the right door of the Cathedral Ward lamp). A Brainsucker there drops the Orphanage Key for the big doors at the bottom of the hall: the Celestial Emissary is behind them in the garden. Break the window in his arena and take the lift down to Ebrietas.",
+      "goal": {
+        "lamp": "Upper Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s14.a",
+          "text": "(optional) Defeat the Celestial Emissary",
+          "flag": "boss_celestial_emissary",
+          "optional": true
+        },
+        {
+          "id": "s14.b",
+          "text": "(optional) Defeat Ebrietas, Daughter of the Cosmos",
+          "flag": "boss_ebrietas",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "name": "Go to the Lecture Building, 2nd floor",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": false,
+      "text": "Light the Advent Plaza lamp where The One Reborn died. Go on through the door behind it to a room of sitting corpses and touch the one on the chair in the middle: you wake on the 2nd floor of the Lecture Building. Light the lamp.",
+      "goal": {
+        "lamp": "Lecture Building 2nd Floor",
+        "warp_lamp": "Advent Plaza"
+      },
+      "substeps": [
+        {
+          "text": "Light the Advent Plaza lamp",
+          "flag": "lamp_advent_plaza",
+          "optional": true,
+          "id": "s15.a"
+        },
+        {
+          "text": "Light the Lecture Building 2nd Floor lamp",
+          "flag": "lamp_lecture_building_2nd_floor",
+          "id": "s15.b"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "name": "Enter the Nightmare of Mensis",
+      "area": "Nightmare of Mensis",
+      "missable": false,
+      "tips": [
+        "The light from the castle window causes Frenzy: run from wall to wall."
+      ],
+      "text": "Walk down the corridor of the 2nd floor and leave through the big door at its end: it opens into the Nightmare of Mensis. The lamp is behind a broken wall a little up the hill.",
+      "goal": {
+        "lamp": "Nightmare of Mensis",
+        "warp_lamp": "Lecture Building 2nd Floor"
+      },
+      "substeps": [
+        {
+          "text": "Light the Nightmare of Mensis lamp",
+          "flag": "lamp_nightmare_of_mensis",
+          "id": "s16.a"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "name": "Defeat Micolash, Host of the Nightmare",
+      "area": "Nightmare of Mensis",
+      "missable": false,
+      "tips": [
+        "Second round: attack at once, his Augur of Ebrietas can kill you in one hit."
+      ],
+      "text": "Required. Cross the bridge on the left into the castle, go through the spider room and up. The lift in the corridor with the green light opens a shortcut to the lamp Mergo's Loft: Base. Micolash runs away through the rooms: chase him into a dead end, twice.",
+      "goal": {
+        "place": "Micolash boss mist",
+        "map": "m26_00_00_00",
+        "packed_map": "0x1a000000",
+        "pos": [
+          144.88,
+          1033.1,
+          -14.74
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Mergo's Loft: Base"
+      },
+      "substeps": [
+        {
+          "text": "Defeat Micolash",
+          "flag": "boss_micolash",
+          "id": "s17.a"
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "name": "Defeat Mergo's Wet Nurse",
+      "area": "Nightmare of Mensis",
+      "missable": false,
+      "tips": [
+        "Stay close behind her. When it gets dark, keep running until her copies are gone."
+      ],
+      "text": "Required: the last boss of the main path. Light the lamp Mergo's Loft: Middle and climb to the top of the loft with the lifts. Beating her gives you an umbilical cord.",
+      "goal": {
+        "place": "Mergo's Wet Nurse boss mist",
+        "map": "m26_00_00_00",
+        "packed_map": "0x1a000000",
+        "pos": [
+          121.14,
+          1125.33,
+          -37.84
+        ],
+        "source": "data/boss_standpoints.json (bb-tools)",
+        "warp_lamp": "Mergo's Loft: Middle"
+      },
+      "substeps": [
+        {
+          "text": "Defeat Mergo's Wet Nurse",
+          "flag": "boss_mergos_wet_nurse",
+          "id": "s18.a"
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "name": "Choose your ending",
+      "area": "Hunter's Dream",
+      "missable": false,
+      "tips": [
+        "Gehrman: parry him with your gun (L2) just before a hit lands, then R1."
+      ],
+      "text": "POINT OF NO RETURN. The workshop in the Hunter's Dream burns. Go through the gate behind the tombstones to Gehrman under the tree. Submit your life: he kills you and you wake at sunrise (Yharnam Sunrise). Refuse: you fight him (Honoring Wishes). Refuse after you used three umbilical cords: after him comes the Moon Presence (Childhood's Beginning).",
+      "goal": {
+        "place": "Gehrman (field behind the gate, Hunter's Dream)",
+        "map": "m21_00_00_00",
+        "packed_map": "0x15000000",
+        "pos": [
+          22.0,
+          -5.7,
+          12.0
+        ],
+        "source": "MSB character 2100800 (talk 210306, named 'boss' in the game file)",
+        "warp_lamp": "Hunter's Dream"
+      },
+      "substeps": [
+        {
+          "id": "s19.a",
+          "text": "Defeat Mergo's Wet Nurse (the Dream burns, the gate to Gehrman opens)",
+          "flag": "boss_mergos_wet_nurse"
+        },
+        {
+          "text": "Reach any ending",
+          "any_flag": [
+            "ending_yharnam_sunrise",
+            "ending_honoring_wishes",
+            "ending_childhood_beginning"
+          ],
+          "id": "s19.b"
+        },
+        {
+          "text": "Refuse: defeat Gehrman",
+          "flag": "boss_gehrman",
+          "optional": true,
+          "id": "s19.c"
+        },
+        {
+          "text": "With three cords used: defeat the Moon Presence",
+          "flag": "boss_moon_presence",
+          "optional": true,
+          "id": "s19.d"
+        }
+      ]
+    }
+  ],
+  "category": "main",
+  "_note_flags": "Seen live 2026-12-11: the moment an ending is reached the game starts New Game Plus and clears every boss, lamp, pickup, talk and NPC flag, so this path starts again at step 1 and is never shown as done. Only gestures and ending_seen_* (6600-6602) stay on."
+}

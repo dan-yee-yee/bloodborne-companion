@@ -1,0 +1,59 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local agent instructions, skills and settings
+.claude/
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+
+# Game binaries / models / media (large)
+analysis/
+# models/: code tracked; weights, results, logs ignored
+models/*/weights
+models/**/debug.json
+models/**/speed_log.jsonl
+models/Qwen3-14B-4bit/
+videos/
+media/
+tools/demo/wincap
+logs/
+
+# Memory dumps and diffs (scratch)
+*.bin
+diff*.txt
+dump*.txt
+*_diff.txt
+
+# Contains sudo config
+bb-read.sudoers
+
+# Local per-player quest progress
+data/progress/
+TODO.md
+
+# Markdown is local notes, except the README
+*.md
+!README.md
+
+# All docs (any file type)
+docs/
+
+# Build output (rebuild from source)
+tools/bin/
+tools/nvadump/bin/
+tools/nvadump/obj/
+tools/nvmdump/bin/
+tools/nvmdump/obj/
+node_modules/
+tools/demo/editor/public/
+
+# Third-party repos (own git; nvmdump/nvadump build deps)
+vendor/

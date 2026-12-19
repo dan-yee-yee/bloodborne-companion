@@ -1,0 +1,4 @@
+[submodule "bloodborne_mac_port"]
+	path = bloodborne_mac_port
+	url = https://github.com/dan-yee-yee/bloodborne_mac_port_companion.git
+	branch = companion

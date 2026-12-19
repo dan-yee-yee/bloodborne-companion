@@ -1,0 +1,10125 @@
+{
+ "_source": "game files param/gameparam: EquipParamWeapon.UpgradeMaterialID -> EquipMtrlSetParam row (target level = next weapon's UpgradeMaterialID); exported with soulstruct. Material counts checked against community wiki (3/5/8 per tier). echoes: not in params (null).",
+ "weapons": {
+  "2000000": {
+   "next_id": 2000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2000100": {
+   "next_id": 2000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2000200": {
+   "next_id": 2000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2000300": {
+   "next_id": 2000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2000400": {
+   "next_id": 2000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2000500": {
+   "next_id": 2000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2000600": {
+   "next_id": 2000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2000700": {
+   "next_id": 2000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2000800": {
+   "next_id": 2000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2000900": {
+   "next_id": 2001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "2010000": {
+   "next_id": 2010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2010100": {
+   "next_id": 2010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2010200": {
+   "next_id": 2010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2010300": {
+   "next_id": 2010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2010400": {
+   "next_id": 2010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2010500": {
+   "next_id": 2010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2010600": {
+   "next_id": 2010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2010700": {
+   "next_id": 2010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2010800": {
+   "next_id": 2010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2010900": {
+   "next_id": 2011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "2020000": {
+   "next_id": 2020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2020100": {
+   "next_id": 2020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2020200": {
+   "next_id": 2020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2020300": {
+   "next_id": 2020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2020400": {
+   "next_id": 2020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2020500": {
+   "next_id": 2020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2020600": {
+   "next_id": 2020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "2020700": {
+   "next_id": 2020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "2020800": {
+   "next_id": 2020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "2020900": {
+   "next_id": 2021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "4000000": {
+   "next_id": 4000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4000100": {
+   "next_id": 4000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4000200": {
+   "next_id": 4000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4000300": {
+   "next_id": 4000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4000400": {
+   "next_id": 4000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4000500": {
+   "next_id": 4000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4000600": {
+   "next_id": 4000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4000700": {
+   "next_id": 4000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4000800": {
+   "next_id": 4000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4000900": {
+   "next_id": 4001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "4010000": {
+   "next_id": 4010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4010100": {
+   "next_id": 4010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4010200": {
+   "next_id": 4010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4010300": {
+   "next_id": 4010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4010400": {
+   "next_id": 4010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4010500": {
+   "next_id": 4010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4010600": {
+   "next_id": 4010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4010700": {
+   "next_id": 4010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4010800": {
+   "next_id": 4010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4010900": {
+   "next_id": 4011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "4020000": {
+   "next_id": 4020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4020100": {
+   "next_id": 4020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4020200": {
+   "next_id": 4020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4020300": {
+   "next_id": 4020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4020400": {
+   "next_id": 4020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4020500": {
+   "next_id": 4020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4020600": {
+   "next_id": 4020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "4020700": {
+   "next_id": 4020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "4020800": {
+   "next_id": 4020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "4020900": {
+   "next_id": 4021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5000000": {
+   "next_id": 5000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5000100": {
+   "next_id": 5000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5000200": {
+   "next_id": 5000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5000300": {
+   "next_id": 5000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5000400": {
+   "next_id": 5000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5000500": {
+   "next_id": 5000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5000600": {
+   "next_id": 5000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5000700": {
+   "next_id": 5000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5000800": {
+   "next_id": 5000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5000900": {
+   "next_id": 5001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5010000": {
+   "next_id": 5010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5010100": {
+   "next_id": 5010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5010200": {
+   "next_id": 5010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5010300": {
+   "next_id": 5010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5010400": {
+   "next_id": 5010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5010500": {
+   "next_id": 5010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5010600": {
+   "next_id": 5010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5010700": {
+   "next_id": 5010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5010800": {
+   "next_id": 5010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5010900": {
+   "next_id": 5011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5020000": {
+   "next_id": 5020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5020100": {
+   "next_id": 5020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5020200": {
+   "next_id": 5020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5020300": {
+   "next_id": 5020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5020400": {
+   "next_id": 5020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5020500": {
+   "next_id": 5020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5020600": {
+   "next_id": 5020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5020700": {
+   "next_id": 5020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5020800": {
+   "next_id": 5020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5020900": {
+   "next_id": 5021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5100000": {
+   "next_id": 5100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5100100": {
+   "next_id": 5100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5100200": {
+   "next_id": 5100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5100300": {
+   "next_id": 5100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5100400": {
+   "next_id": 5100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5100500": {
+   "next_id": 5100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5100600": {
+   "next_id": 5100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5100700": {
+   "next_id": 5100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5100800": {
+   "next_id": 5100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5100900": {
+   "next_id": 5101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5110000": {
+   "next_id": 5110100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5110100": {
+   "next_id": 5110200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5110200": {
+   "next_id": 5110300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5110300": {
+   "next_id": 5110400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5110400": {
+   "next_id": 5110500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5110500": {
+   "next_id": 5110600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5110600": {
+   "next_id": 5110700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5110700": {
+   "next_id": 5110800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5110800": {
+   "next_id": 5110900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5110900": {
+   "next_id": 5111000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "5120000": {
+   "next_id": 5120100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5120100": {
+   "next_id": 5120200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5120200": {
+   "next_id": 5120300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5120300": {
+   "next_id": 5120400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5120400": {
+   "next_id": 5120500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5120500": {
+   "next_id": 5120600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5120600": {
+   "next_id": 5120700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "5120700": {
+   "next_id": 5120800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "5120800": {
+   "next_id": 5120900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "5120900": {
+   "next_id": 5121000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "6000000": {
+   "next_id": 6000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6000100": {
+   "next_id": 6000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6000200": {
+   "next_id": 6000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6000300": {
+   "next_id": 6000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6000400": {
+   "next_id": 6000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6000500": {
+   "next_id": 6000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6000600": {
+   "next_id": 6000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6000700": {
+   "next_id": 6000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6000800": {
+   "next_id": 6000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6000900": {
+   "next_id": 6001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "6100000": {
+   "next_id": 6100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6100100": {
+   "next_id": 6100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6100200": {
+   "next_id": 6100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6100300": {
+   "next_id": 6100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6100400": {
+   "next_id": 6100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6100500": {
+   "next_id": 6100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6100600": {
+   "next_id": 6100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6100700": {
+   "next_id": 6100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6100800": {
+   "next_id": 6100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6100900": {
+   "next_id": 6101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "6180000": {
+   "next_id": 6180100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6180100": {
+   "next_id": 6180200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6180200": {
+   "next_id": 6180300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6180300": {
+   "next_id": 6180400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6180400": {
+   "next_id": 6180500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6180500": {
+   "next_id": 6180600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6180600": {
+   "next_id": 6180700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "6180700": {
+   "next_id": 6180800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "6180800": {
+   "next_id": 6180900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "6180900": {
+   "next_id": 6181000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7000000": {
+   "next_id": 7000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7000100": {
+   "next_id": 7000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7000200": {
+   "next_id": 7000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7000300": {
+   "next_id": 7000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7000400": {
+   "next_id": 7000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7000500": {
+   "next_id": 7000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7000600": {
+   "next_id": 7000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7000700": {
+   "next_id": 7000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7000800": {
+   "next_id": 7000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7000900": {
+   "next_id": 7001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7010000": {
+   "next_id": 7010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7010100": {
+   "next_id": 7010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7010200": {
+   "next_id": 7010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7010300": {
+   "next_id": 7010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7010400": {
+   "next_id": 7010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7010500": {
+   "next_id": 7010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7010600": {
+   "next_id": 7010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7010700": {
+   "next_id": 7010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7010800": {
+   "next_id": 7010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7010900": {
+   "next_id": 7011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7020000": {
+   "next_id": 7020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7020100": {
+   "next_id": 7020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7020200": {
+   "next_id": 7020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7020300": {
+   "next_id": 7020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7020400": {
+   "next_id": 7020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7020500": {
+   "next_id": 7020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7020600": {
+   "next_id": 7020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7020700": {
+   "next_id": 7020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7020800": {
+   "next_id": 7020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7020900": {
+   "next_id": 7021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7100000": {
+   "next_id": 7100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7100100": {
+   "next_id": 7100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7100200": {
+   "next_id": 7100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7100300": {
+   "next_id": 7100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7100400": {
+   "next_id": 7100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7100500": {
+   "next_id": 7100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7100600": {
+   "next_id": 7100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7100700": {
+   "next_id": 7100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7100800": {
+   "next_id": 7100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7100900": {
+   "next_id": 7101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7110000": {
+   "next_id": 7110100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7110100": {
+   "next_id": 7110200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7110200": {
+   "next_id": 7110300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7110300": {
+   "next_id": 7110400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7110400": {
+   "next_id": 7110500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7110500": {
+   "next_id": 7110600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7110600": {
+   "next_id": 7110700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7110700": {
+   "next_id": 7110800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7110800": {
+   "next_id": 7110900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7110900": {
+   "next_id": 7111000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "7120000": {
+   "next_id": 7120100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7120100": {
+   "next_id": 7120200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7120200": {
+   "next_id": 7120300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7120300": {
+   "next_id": 7120400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7120400": {
+   "next_id": 7120500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7120500": {
+   "next_id": 7120600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7120600": {
+   "next_id": 7120700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "7120700": {
+   "next_id": 7120800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "7120800": {
+   "next_id": 7120900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "7120900": {
+   "next_id": 7121000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8000000": {
+   "next_id": 8000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8000100": {
+   "next_id": 8000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8000200": {
+   "next_id": 8000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8000300": {
+   "next_id": 8000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8000400": {
+   "next_id": 8000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8000500": {
+   "next_id": 8000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8000600": {
+   "next_id": 8000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8000700": {
+   "next_id": 8000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8000800": {
+   "next_id": 8000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8000900": {
+   "next_id": 8001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8010000": {
+   "next_id": 8010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8010100": {
+   "next_id": 8010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8010200": {
+   "next_id": 8010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8010300": {
+   "next_id": 8010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8010400": {
+   "next_id": 8010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8010500": {
+   "next_id": 8010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8010600": {
+   "next_id": 8010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8010700": {
+   "next_id": 8010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8010800": {
+   "next_id": 8010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8010900": {
+   "next_id": 8011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8020000": {
+   "next_id": 8020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8020100": {
+   "next_id": 8020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8020200": {
+   "next_id": 8020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8020300": {
+   "next_id": 8020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8020400": {
+   "next_id": 8020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8020500": {
+   "next_id": 8020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8020600": {
+   "next_id": 8020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8020700": {
+   "next_id": 8020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8020800": {
+   "next_id": 8020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8020900": {
+   "next_id": 8021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8100000": {
+   "next_id": 8100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8100100": {
+   "next_id": 8100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8100200": {
+   "next_id": 8100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8100300": {
+   "next_id": 8100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8100400": {
+   "next_id": 8100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8100500": {
+   "next_id": 8100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8100600": {
+   "next_id": 8100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8100700": {
+   "next_id": 8100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8100800": {
+   "next_id": 8100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8100900": {
+   "next_id": 8101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8110000": {
+   "next_id": 8110100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8110100": {
+   "next_id": 8110200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8110200": {
+   "next_id": 8110300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8110300": {
+   "next_id": 8110400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8110400": {
+   "next_id": 8110500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8110500": {
+   "next_id": 8110600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8110600": {
+   "next_id": 8110700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8110700": {
+   "next_id": 8110800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8110800": {
+   "next_id": 8110900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8110900": {
+   "next_id": 8111000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "8120000": {
+   "next_id": 8120100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8120100": {
+   "next_id": 8120200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8120200": {
+   "next_id": 8120300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8120300": {
+   "next_id": 8120400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8120400": {
+   "next_id": 8120500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8120500": {
+   "next_id": 8120600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8120600": {
+   "next_id": 8120700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "8120700": {
+   "next_id": 8120800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "8120800": {
+   "next_id": 8120900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "8120900": {
+   "next_id": 8121000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "9000000": {
+   "next_id": 9000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9000100": {
+   "next_id": 9000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9000200": {
+   "next_id": 9000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9000300": {
+   "next_id": 9000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9000400": {
+   "next_id": 9000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9000500": {
+   "next_id": 9000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9000600": {
+   "next_id": 9000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9000700": {
+   "next_id": 9000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9000800": {
+   "next_id": 9000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9000900": {
+   "next_id": 9001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "9010000": {
+   "next_id": 9010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9010100": {
+   "next_id": 9010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9010200": {
+   "next_id": 9010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9010300": {
+   "next_id": 9010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9010400": {
+   "next_id": 9010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9010500": {
+   "next_id": 9010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9010600": {
+   "next_id": 9010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9010700": {
+   "next_id": 9010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9010800": {
+   "next_id": 9010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9010900": {
+   "next_id": 9011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "9020000": {
+   "next_id": 9020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9020100": {
+   "next_id": 9020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9020200": {
+   "next_id": 9020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9020300": {
+   "next_id": 9020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9020400": {
+   "next_id": 9020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9020500": {
+   "next_id": 9020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9020600": {
+   "next_id": 9020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "9020700": {
+   "next_id": 9020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "9020800": {
+   "next_id": 9020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "9020900": {
+   "next_id": 9021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10000000": {
+   "next_id": 10000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10000100": {
+   "next_id": 10000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10000200": {
+   "next_id": 10000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10000300": {
+   "next_id": 10000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10000400": {
+   "next_id": 10000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10000500": {
+   "next_id": 10000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10000600": {
+   "next_id": 10000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10000700": {
+   "next_id": 10000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10000800": {
+   "next_id": 10000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10000900": {
+   "next_id": 10001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10010000": {
+   "next_id": 10010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10010100": {
+   "next_id": 10010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10010200": {
+   "next_id": 10010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10010300": {
+   "next_id": 10010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10010400": {
+   "next_id": 10010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10010500": {
+   "next_id": 10010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10010600": {
+   "next_id": 10010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10010700": {
+   "next_id": 10010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10010800": {
+   "next_id": 10010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10010900": {
+   "next_id": 10011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10020000": {
+   "next_id": 10020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10020100": {
+   "next_id": 10020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10020200": {
+   "next_id": 10020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10020300": {
+   "next_id": 10020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10020400": {
+   "next_id": 10020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10020500": {
+   "next_id": 10020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10020600": {
+   "next_id": 10020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10020700": {
+   "next_id": 10020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10020800": {
+   "next_id": 10020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10020900": {
+   "next_id": 10021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10100000": {
+   "next_id": 10100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10100100": {
+   "next_id": 10100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10100200": {
+   "next_id": 10100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10100300": {
+   "next_id": 10100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10100400": {
+   "next_id": 10100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10100500": {
+   "next_id": 10100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10100600": {
+   "next_id": 10100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10100700": {
+   "next_id": 10100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10100800": {
+   "next_id": 10100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10100900": {
+   "next_id": 10101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10110000": {
+   "next_id": 10110100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10110100": {
+   "next_id": 10110200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10110200": {
+   "next_id": 10110300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10110300": {
+   "next_id": 10110400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10110400": {
+   "next_id": 10110500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10110500": {
+   "next_id": 10110600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10110600": {
+   "next_id": 10110700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10110700": {
+   "next_id": 10110800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10110800": {
+   "next_id": 10110900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10110900": {
+   "next_id": 10111000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "10120000": {
+   "next_id": 10120100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10120100": {
+   "next_id": 10120200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10120200": {
+   "next_id": 10120300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10120300": {
+   "next_id": 10120400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10120400": {
+   "next_id": 10120500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10120500": {
+   "next_id": 10120600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10120600": {
+   "next_id": 10120700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "10120700": {
+   "next_id": 10120800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "10120800": {
+   "next_id": 10120900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "10120900": {
+   "next_id": 10121000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "11000000": {
+   "next_id": 11000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11000100": {
+   "next_id": 11000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11000200": {
+   "next_id": 11000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11000300": {
+   "next_id": 11000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11000400": {
+   "next_id": 11000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11000500": {
+   "next_id": 11000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11000600": {
+   "next_id": 11000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11000700": {
+   "next_id": 11000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11000800": {
+   "next_id": 11000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11000900": {
+   "next_id": 11001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "11010000": {
+   "next_id": 11010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11010100": {
+   "next_id": 11010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11010200": {
+   "next_id": 11010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11010300": {
+   "next_id": 11010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11010400": {
+   "next_id": 11010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11010500": {
+   "next_id": 11010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11010600": {
+   "next_id": 11010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11010700": {
+   "next_id": 11010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11010800": {
+   "next_id": 11010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11010900": {
+   "next_id": 11011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "11020000": {
+   "next_id": 11020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11020100": {
+   "next_id": 11020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11020200": {
+   "next_id": 11020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11020300": {
+   "next_id": 11020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11020400": {
+   "next_id": 11020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11020500": {
+   "next_id": 11020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11020600": {
+   "next_id": 11020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "11020700": {
+   "next_id": 11020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "11020800": {
+   "next_id": 11020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "11020900": {
+   "next_id": 11021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "12000000": {
+   "next_id": 12000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12000100": {
+   "next_id": 12000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12000200": {
+   "next_id": 12000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12000300": {
+   "next_id": 12000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12000400": {
+   "next_id": 12000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12000500": {
+   "next_id": 12000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12000600": {
+   "next_id": 12000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12000700": {
+   "next_id": 12000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12000800": {
+   "next_id": 12000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12000900": {
+   "next_id": 12001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "12010000": {
+   "next_id": 12010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12010100": {
+   "next_id": 12010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12010200": {
+   "next_id": 12010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12010300": {
+   "next_id": 12010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12010400": {
+   "next_id": 12010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12010500": {
+   "next_id": 12010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12010600": {
+   "next_id": 12010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12010700": {
+   "next_id": 12010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12010800": {
+   "next_id": 12010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12010900": {
+   "next_id": 12011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "12020000": {
+   "next_id": 12020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12020100": {
+   "next_id": 12020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12020200": {
+   "next_id": 12020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12020300": {
+   "next_id": 12020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12020400": {
+   "next_id": 12020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12020500": {
+   "next_id": 12020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12020600": {
+   "next_id": 12020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "12020700": {
+   "next_id": 12020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "12020800": {
+   "next_id": 12020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "12020900": {
+   "next_id": 12021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "13000000": {
+   "next_id": 13000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13000100": {
+   "next_id": 13000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13000200": {
+   "next_id": 13000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13000300": {
+   "next_id": 13000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13000400": {
+   "next_id": 13000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13000500": {
+   "next_id": 13000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13000600": {
+   "next_id": 13000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13000700": {
+   "next_id": 13000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13000800": {
+   "next_id": 13000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13000900": {
+   "next_id": 13001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "13010000": {
+   "next_id": 13010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13010100": {
+   "next_id": 13010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13010200": {
+   "next_id": 13010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13010300": {
+   "next_id": 13010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13010400": {
+   "next_id": 13010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13010500": {
+   "next_id": 13010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13010600": {
+   "next_id": 13010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13010700": {
+   "next_id": 13010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13010800": {
+   "next_id": 13010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13010900": {
+   "next_id": 13011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "13020000": {
+   "next_id": 13020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13020100": {
+   "next_id": 13020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13020200": {
+   "next_id": 13020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13020300": {
+   "next_id": 13020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13020400": {
+   "next_id": 13020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13020500": {
+   "next_id": 13020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13020600": {
+   "next_id": 13020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "13020700": {
+   "next_id": 13020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "13020800": {
+   "next_id": 13020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "13020900": {
+   "next_id": 13021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "14000000": {
+   "next_id": 14000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14000100": {
+   "next_id": 14000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14000200": {
+   "next_id": 14000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14000300": {
+   "next_id": 14000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14000400": {
+   "next_id": 14000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14000500": {
+   "next_id": 14000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14000600": {
+   "next_id": 14000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14000700": {
+   "next_id": 14000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14000800": {
+   "next_id": 14000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14000900": {
+   "next_id": 14001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "14100000": {
+   "next_id": 14100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14100100": {
+   "next_id": 14100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14100200": {
+   "next_id": 14100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14100300": {
+   "next_id": 14100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14100400": {
+   "next_id": 14100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14100500": {
+   "next_id": 14100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14100600": {
+   "next_id": 14100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14100700": {
+   "next_id": 14100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14100800": {
+   "next_id": 14100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14100900": {
+   "next_id": 14101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "14200000": {
+   "next_id": 14200100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14200100": {
+   "next_id": 14200200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14200200": {
+   "next_id": 14200300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14200300": {
+   "next_id": 14200400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14200400": {
+   "next_id": 14200500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14200500": {
+   "next_id": 14200600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14200600": {
+   "next_id": 14200700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "14200700": {
+   "next_id": 14200800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "14200800": {
+   "next_id": 14200900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "14200900": {
+   "next_id": 14201000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "15000000": {
+   "next_id": 15000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "15000100": {
+   "next_id": 15000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "15000200": {
+   "next_id": 15000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "15000300": {
+   "next_id": 15000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "15000400": {
+   "next_id": 15000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "15000500": {
+   "next_id": 15000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "15000600": {
+   "next_id": 15000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "15000700": {
+   "next_id": 15000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "15000800": {
+   "next_id": 15000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "15000900": {
+   "next_id": 15001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "18000000": {
+   "next_id": 18000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18000100": {
+   "next_id": 18000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18000200": {
+   "next_id": 18000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18000300": {
+   "next_id": 18000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18000400": {
+   "next_id": 18000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18000500": {
+   "next_id": 18000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18000600": {
+   "next_id": 18000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18000700": {
+   "next_id": 18000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18000800": {
+   "next_id": 18000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18000900": {
+   "next_id": 18001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "18100000": {
+   "next_id": 18100100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18100100": {
+   "next_id": 18100200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18100200": {
+   "next_id": 18100300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18100300": {
+   "next_id": 18100400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18100400": {
+   "next_id": 18100500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18100500": {
+   "next_id": 18100600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18100600": {
+   "next_id": 18100700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "18100700": {
+   "next_id": 18100800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "18100800": {
+   "next_id": 18100900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "18100900": {
+   "next_id": 18101000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "20000000": {
+   "next_id": 20000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "20000100": {
+   "next_id": 20000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "20000200": {
+   "next_id": 20000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "20000300": {
+   "next_id": 20000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "20000400": {
+   "next_id": 20000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "20000500": {
+   "next_id": 20000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "20000600": {
+   "next_id": 20000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "20000700": {
+   "next_id": 20000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "20000800": {
+   "next_id": 20000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "20000900": {
+   "next_id": 20001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "22000000": {
+   "next_id": 22000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22000100": {
+   "next_id": 22000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22000200": {
+   "next_id": 22000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22000300": {
+   "next_id": 22000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22000400": {
+   "next_id": 22000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22000500": {
+   "next_id": 22000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22000600": {
+   "next_id": 22000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22000700": {
+   "next_id": 22000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22000800": {
+   "next_id": 22000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22000900": {
+   "next_id": 22001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "22010000": {
+   "next_id": 22010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22010100": {
+   "next_id": 22010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22010200": {
+   "next_id": 22010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22010300": {
+   "next_id": 22010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22010400": {
+   "next_id": 22010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22010500": {
+   "next_id": 22010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22010600": {
+   "next_id": 22010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22010700": {
+   "next_id": 22010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22010800": {
+   "next_id": 22010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22010900": {
+   "next_id": 22011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "22020000": {
+   "next_id": 22020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22020100": {
+   "next_id": 22020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22020200": {
+   "next_id": 22020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22020300": {
+   "next_id": 22020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22020400": {
+   "next_id": 22020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22020500": {
+   "next_id": 22020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22020600": {
+   "next_id": 22020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "22020700": {
+   "next_id": 22020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "22020800": {
+   "next_id": 22020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "22020900": {
+   "next_id": 22021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "23000000": {
+   "next_id": 23000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23000100": {
+   "next_id": 23000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23000200": {
+   "next_id": 23000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23000300": {
+   "next_id": 23000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23000400": {
+   "next_id": 23000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23000500": {
+   "next_id": 23000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23000600": {
+   "next_id": 23000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23000700": {
+   "next_id": 23000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23000800": {
+   "next_id": 23000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23000900": {
+   "next_id": 23001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "23010000": {
+   "next_id": 23010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23010100": {
+   "next_id": 23010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23010200": {
+   "next_id": 23010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23010300": {
+   "next_id": 23010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23010400": {
+   "next_id": 23010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23010500": {
+   "next_id": 23010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23010600": {
+   "next_id": 23010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23010700": {
+   "next_id": 23010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23010800": {
+   "next_id": 23010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23010900": {
+   "next_id": 23011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "23020000": {
+   "next_id": 23020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23020100": {
+   "next_id": 23020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23020200": {
+   "next_id": 23020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23020300": {
+   "next_id": 23020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23020400": {
+   "next_id": 23020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23020500": {
+   "next_id": 23020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23020600": {
+   "next_id": 23020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "23020700": {
+   "next_id": 23020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "23020800": {
+   "next_id": 23020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "23020900": {
+   "next_id": 23021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "24000000": {
+   "next_id": 24000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24000100": {
+   "next_id": 24000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24000200": {
+   "next_id": 24000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24000300": {
+   "next_id": 24000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24000400": {
+   "next_id": 24000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24000500": {
+   "next_id": 24000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24000600": {
+   "next_id": 24000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24000700": {
+   "next_id": 24000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24000800": {
+   "next_id": 24000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24000900": {
+   "next_id": 24001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "24010000": {
+   "next_id": 24010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24010100": {
+   "next_id": 24010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24010200": {
+   "next_id": 24010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24010300": {
+   "next_id": 24010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24010400": {
+   "next_id": 24010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24010500": {
+   "next_id": 24010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24010600": {
+   "next_id": 24010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24010700": {
+   "next_id": 24010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24010800": {
+   "next_id": 24010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24010900": {
+   "next_id": 24011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "24020000": {
+   "next_id": 24020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24020100": {
+   "next_id": 24020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24020200": {
+   "next_id": 24020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24020300": {
+   "next_id": 24020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24020400": {
+   "next_id": 24020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24020500": {
+   "next_id": 24020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24020600": {
+   "next_id": 24020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "24020700": {
+   "next_id": 24020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "24020800": {
+   "next_id": 24020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "24020900": {
+   "next_id": 24021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "25000000": {
+   "next_id": 25000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25000100": {
+   "next_id": 25000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25000200": {
+   "next_id": 25000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25000300": {
+   "next_id": 25000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25000400": {
+   "next_id": 25000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25000500": {
+   "next_id": 25000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25000600": {
+   "next_id": 25000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25000700": {
+   "next_id": 25000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25000800": {
+   "next_id": 25000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25000900": {
+   "next_id": 25001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "25010000": {
+   "next_id": 25010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25010100": {
+   "next_id": 25010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25010200": {
+   "next_id": 25010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25010300": {
+   "next_id": 25010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25010400": {
+   "next_id": 25010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25010500": {
+   "next_id": 25010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25010600": {
+   "next_id": 25010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25010700": {
+   "next_id": 25010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25010800": {
+   "next_id": 25010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25010900": {
+   "next_id": 25011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "25020000": {
+   "next_id": 25020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25020100": {
+   "next_id": 25020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25020200": {
+   "next_id": 25020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25020300": {
+   "next_id": 25020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25020400": {
+   "next_id": 25020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25020500": {
+   "next_id": 25020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25020600": {
+   "next_id": 25020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "25020700": {
+   "next_id": 25020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "25020800": {
+   "next_id": 25020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "25020900": {
+   "next_id": 25021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "26000000": {
+   "next_id": 26000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26000100": {
+   "next_id": 26000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26000200": {
+   "next_id": 26000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26000300": {
+   "next_id": 26000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26000400": {
+   "next_id": 26000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26000500": {
+   "next_id": 26000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26000600": {
+   "next_id": 26000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26000700": {
+   "next_id": 26000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26000800": {
+   "next_id": 26000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26000900": {
+   "next_id": 26001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "26010000": {
+   "next_id": 26010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26010100": {
+   "next_id": 26010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26010200": {
+   "next_id": 26010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26010300": {
+   "next_id": 26010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26010400": {
+   "next_id": 26010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26010500": {
+   "next_id": 26010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26010600": {
+   "next_id": 26010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26010700": {
+   "next_id": 26010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26010800": {
+   "next_id": 26010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26010900": {
+   "next_id": 26011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "26020000": {
+   "next_id": 26020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26020100": {
+   "next_id": 26020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26020200": {
+   "next_id": 26020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26020300": {
+   "next_id": 26020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26020400": {
+   "next_id": 26020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26020500": {
+   "next_id": 26020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26020600": {
+   "next_id": 26020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "26020700": {
+   "next_id": 26020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "26020800": {
+   "next_id": 26020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "26020900": {
+   "next_id": 26021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "27000000": {
+   "next_id": 27000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27000100": {
+   "next_id": 27000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27000200": {
+   "next_id": 27000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27000300": {
+   "next_id": 27000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27000400": {
+   "next_id": 27000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27000500": {
+   "next_id": 27000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27000600": {
+   "next_id": 27000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27000700": {
+   "next_id": 27000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27000800": {
+   "next_id": 27000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27000900": {
+   "next_id": 27001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "27010000": {
+   "next_id": 27010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27010100": {
+   "next_id": 27010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27010200": {
+   "next_id": 27010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27010300": {
+   "next_id": 27010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27010400": {
+   "next_id": 27010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27010500": {
+   "next_id": 27010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27010600": {
+   "next_id": 27010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27010700": {
+   "next_id": 27010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27010800": {
+   "next_id": 27010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27010900": {
+   "next_id": 27011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "27020000": {
+   "next_id": 27020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27020100": {
+   "next_id": 27020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27020200": {
+   "next_id": 27020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27020300": {
+   "next_id": 27020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27020400": {
+   "next_id": 27020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27020500": {
+   "next_id": 27020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27020600": {
+   "next_id": 27020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "27020700": {
+   "next_id": 27020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "27020800": {
+   "next_id": 27020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "27020900": {
+   "next_id": 27021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "28000000": {
+   "next_id": 28000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28000100": {
+   "next_id": 28000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28000200": {
+   "next_id": 28000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28000300": {
+   "next_id": 28000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28000400": {
+   "next_id": 28000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28000500": {
+   "next_id": 28000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28000600": {
+   "next_id": 28000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28000700": {
+   "next_id": 28000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28000800": {
+   "next_id": 28000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28000900": {
+   "next_id": 28001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "28010000": {
+   "next_id": 28010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28010100": {
+   "next_id": 28010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28010200": {
+   "next_id": 28010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28010300": {
+   "next_id": 28010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28010400": {
+   "next_id": 28010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28010500": {
+   "next_id": 28010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28010600": {
+   "next_id": 28010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28010700": {
+   "next_id": 28010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28010800": {
+   "next_id": 28010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28010900": {
+   "next_id": 28011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "28020000": {
+   "next_id": 28020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28020100": {
+   "next_id": 28020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28020200": {
+   "next_id": 28020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28020300": {
+   "next_id": 28020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28020400": {
+   "next_id": 28020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28020500": {
+   "next_id": 28020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28020600": {
+   "next_id": 28020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "28020700": {
+   "next_id": 28020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "28020800": {
+   "next_id": 28020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "28020900": {
+   "next_id": 28021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "29000000": {
+   "next_id": 29000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29000100": {
+   "next_id": 29000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29000200": {
+   "next_id": 29000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29000300": {
+   "next_id": 29000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29000400": {
+   "next_id": 29000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29000500": {
+   "next_id": 29000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29000600": {
+   "next_id": 29000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29000700": {
+   "next_id": 29000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29000800": {
+   "next_id": 29000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29000900": {
+   "next_id": 29001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "29010000": {
+   "next_id": 29010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29010100": {
+   "next_id": 29010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29010200": {
+   "next_id": 29010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29010300": {
+   "next_id": 29010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29010400": {
+   "next_id": 29010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29010500": {
+   "next_id": 29010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29010600": {
+   "next_id": 29010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29010700": {
+   "next_id": 29010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29010800": {
+   "next_id": 29010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29010900": {
+   "next_id": 29011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "29020000": {
+   "next_id": 29020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29020100": {
+   "next_id": 29020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29020200": {
+   "next_id": 29020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29020300": {
+   "next_id": 29020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29020400": {
+   "next_id": 29020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29020500": {
+   "next_id": 29020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29020600": {
+   "next_id": 29020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "29020700": {
+   "next_id": 29020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "29020800": {
+   "next_id": 29020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "29020900": {
+   "next_id": 29021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "30000000": {
+   "next_id": 30000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30000100": {
+   "next_id": 30000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30000200": {
+   "next_id": 30000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30000300": {
+   "next_id": 30000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30000400": {
+   "next_id": 30000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30000500": {
+   "next_id": 30000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30000600": {
+   "next_id": 30000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30000700": {
+   "next_id": 30000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30000800": {
+   "next_id": 30000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30000900": {
+   "next_id": 30001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "30010000": {
+   "next_id": 30010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30010100": {
+   "next_id": 30010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30010200": {
+   "next_id": 30010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30010300": {
+   "next_id": 30010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30010400": {
+   "next_id": 30010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30010500": {
+   "next_id": 30010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30010600": {
+   "next_id": 30010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30010700": {
+   "next_id": 30010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30010800": {
+   "next_id": 30010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30010900": {
+   "next_id": 30011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "30020000": {
+   "next_id": 30020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30020100": {
+   "next_id": 30020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30020200": {
+   "next_id": 30020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30020300": {
+   "next_id": 30020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30020400": {
+   "next_id": 30020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30020500": {
+   "next_id": 30020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30020600": {
+   "next_id": 30020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "30020700": {
+   "next_id": 30020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "30020800": {
+   "next_id": 30020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "30020900": {
+   "next_id": 30021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "31000000": {
+   "next_id": 31000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31000100": {
+   "next_id": 31000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31000200": {
+   "next_id": 31000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31000300": {
+   "next_id": 31000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31000400": {
+   "next_id": 31000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31000500": {
+   "next_id": 31000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31000600": {
+   "next_id": 31000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31000700": {
+   "next_id": 31000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31000800": {
+   "next_id": 31000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31000900": {
+   "next_id": 31001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "31010000": {
+   "next_id": 31010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31010100": {
+   "next_id": 31010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31010200": {
+   "next_id": 31010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31010300": {
+   "next_id": 31010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31010400": {
+   "next_id": 31010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31010500": {
+   "next_id": 31010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31010600": {
+   "next_id": 31010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31010700": {
+   "next_id": 31010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31010800": {
+   "next_id": 31010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31010900": {
+   "next_id": 31011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "31020000": {
+   "next_id": 31020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31020100": {
+   "next_id": 31020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31020200": {
+   "next_id": 31020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31020300": {
+   "next_id": 31020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31020400": {
+   "next_id": 31020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31020500": {
+   "next_id": 31020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31020600": {
+   "next_id": 31020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "31020700": {
+   "next_id": 31020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "31020800": {
+   "next_id": 31020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "31020900": {
+   "next_id": 31021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "32000000": {
+   "next_id": 32000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32000100": {
+   "next_id": 32000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32000200": {
+   "next_id": 32000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32000300": {
+   "next_id": 32000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32000400": {
+   "next_id": 32000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32000500": {
+   "next_id": 32000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32000600": {
+   "next_id": 32000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32000700": {
+   "next_id": 32000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32000800": {
+   "next_id": 32000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32000900": {
+   "next_id": 32001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "32010000": {
+   "next_id": 32010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32010100": {
+   "next_id": 32010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32010200": {
+   "next_id": 32010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32010300": {
+   "next_id": 32010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32010400": {
+   "next_id": 32010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32010500": {
+   "next_id": 32010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32010600": {
+   "next_id": 32010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32010700": {
+   "next_id": 32010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32010800": {
+   "next_id": 32010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32010900": {
+   "next_id": 32011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "32020000": {
+   "next_id": 32020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32020100": {
+   "next_id": 32020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32020200": {
+   "next_id": 32020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32020300": {
+   "next_id": 32020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32020400": {
+   "next_id": 32020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32020500": {
+   "next_id": 32020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32020600": {
+   "next_id": 32020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "32020700": {
+   "next_id": 32020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "32020800": {
+   "next_id": 32020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "32020900": {
+   "next_id": 32021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "33000000": {
+   "next_id": 33000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "33000100": {
+   "next_id": 33000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "33000200": {
+   "next_id": 33000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "33000300": {
+   "next_id": 33000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "33000400": {
+   "next_id": 33000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "33000500": {
+   "next_id": 33000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "33000600": {
+   "next_id": 33000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "33000700": {
+   "next_id": 33000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "33000800": {
+   "next_id": 33000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "33000900": {
+   "next_id": 33001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "34000000": {
+   "next_id": 34000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "34000100": {
+   "next_id": 34000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "34000200": {
+   "next_id": 34000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "34000300": {
+   "next_id": 34000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "34000400": {
+   "next_id": 34000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "34000500": {
+   "next_id": 34000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "34000600": {
+   "next_id": 34000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "34000700": {
+   "next_id": 34000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "34000800": {
+   "next_id": 34000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "34000900": {
+   "next_id": 34001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "35000000": {
+   "next_id": 35000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "35000100": {
+   "next_id": 35000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "35000200": {
+   "next_id": 35000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "35000300": {
+   "next_id": 35000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "35000400": {
+   "next_id": 35000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "35000500": {
+   "next_id": 35000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "35000600": {
+   "next_id": 35000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "35000700": {
+   "next_id": 35000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "35000800": {
+   "next_id": 35000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "35000900": {
+   "next_id": 35001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "36000000": {
+   "next_id": 36000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "36000100": {
+   "next_id": 36000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "36000200": {
+   "next_id": 36000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "36000300": {
+   "next_id": 36000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "36000400": {
+   "next_id": 36000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "36000500": {
+   "next_id": 36000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "36000600": {
+   "next_id": 36000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "36000700": {
+   "next_id": 36000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "36000800": {
+   "next_id": 36000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "36000900": {
+   "next_id": 36001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "38000000": {
+   "next_id": 38000100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38000100": {
+   "next_id": 38000200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38000200": {
+   "next_id": 38000300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38000300": {
+   "next_id": 38000400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38000400": {
+   "next_id": 38000500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38000500": {
+   "next_id": 38000600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38000600": {
+   "next_id": 38000700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38000700": {
+   "next_id": 38000800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38000800": {
+   "next_id": 38000900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38000900": {
+   "next_id": 38001000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "38010000": {
+   "next_id": 38010100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38010100": {
+   "next_id": 38010200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38010200": {
+   "next_id": 38010300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38010300": {
+   "next_id": 38010400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38010400": {
+   "next_id": 38010500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38010500": {
+   "next_id": 38010600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38010600": {
+   "next_id": 38010700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38010700": {
+   "next_id": 38010800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38010800": {
+   "next_id": 38010900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38010900": {
+   "next_id": 38011000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  },
+  "38020000": {
+   "next_id": 38020100,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38020100": {
+   "next_id": 38020200,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38020200": {
+   "next_id": 38020300,
+   "materials": [
+    {
+     "id": 1073744824,
+     "name": "Blood Stone Shard",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38020300": {
+   "next_id": 38020400,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38020400": {
+   "next_id": 38020500,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38020500": {
+   "next_id": 38020600,
+   "materials": [
+    {
+     "id": 1073744834,
+     "name": "Twin Blood Stone Shards",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38020600": {
+   "next_id": 38020700,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 3
+    }
+   ],
+   "echoes": null
+  },
+  "38020700": {
+   "next_id": 38020800,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 5
+    }
+   ],
+   "echoes": null
+  },
+  "38020800": {
+   "next_id": 38020900,
+   "materials": [
+    {
+     "id": 1073744844,
+     "name": "Blood Stone Chunk",
+     "count": 8
+    }
+   ],
+   "echoes": null
+  },
+  "38020900": {
+   "next_id": 38021000,
+   "materials": [
+    {
+     "id": 1073744854,
+     "name": "Blood Rock",
+     "count": 1
+    }
+   ],
+   "echoes": null
+  }
+ }
+}

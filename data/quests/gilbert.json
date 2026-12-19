@@ -1,0 +1,133 @@
+{
+  "id": "gilbert",
+  "name": "Gilbert, the Sick Man",
+  "aliases": [
+    "gilbert",
+    "sick man",
+    "man at the window",
+    "flamesprayer"
+  ],
+  "category": "npc",
+  "giver": "Gilbert (window beside the Central Yharnam lamp)",
+  "summary": "A sick outsider who answers your questions from his window. Talk to him often: he gives a Flamesprayer and dies as the night goes on.",
+  "reward": [
+    "Flamesprayer",
+    "Caryll rune from his beast form"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_01 12410760-12410763, talk 241319.",
+  "failure_rules": [
+    "The Flamesprayer is only given in the evening: after Oedon Chapel is open and before you touch the skull after Vicar Amelia (the shop can sell one later).",
+    "Hitting his window makes him stop talking for a while.",
+    "At the blood moon (after Rom) he turns into a beast outside his window."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Talk to Gilbert",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "gilbert_state_gone",
+          "gilbert_state_beast",
+          "gilbert_state_dead"
+        ]
+      },
+      "text": "The lit window with the coughing man, right beside the Central Yharnam lamp. Talk several times: he tells you about Paleblood, the Healing Church and Cathedral Ward.",
+      "goal": {
+        "place": "Gilbert's window (Central Yharnam lamp)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -199.2,
+          -28.6,
+          63.3
+        ],
+        "source": "MSB character 2410780 (talk 241319)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to him",
+          "flag": "gilbert_talk_first"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Get the Flamesprayer",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before you touch the skull after Vicar Amelia (night)",
+      "missed": {
+        "any_flag": [
+          "time_night",
+          "time_blood_moon",
+          "gilbert_state_gone",
+          "gilbert_state_beast",
+          "gilbert_state_dead"
+        ]
+      },
+      "text": "Come back in the evening: after you opened the door to Oedon Chapel, but BEFORE you touch the skull on the altar after Vicar Amelia. Talk to him until he gives you the Flamesprayer. At night he no longer gives it.",
+      "goal": {
+        "place": "Gilbert's window (Central Yharnam lamp)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -199.2,
+          -28.6,
+          63.3
+        ],
+        "source": "MSB character 2410780 (talk 241319)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Receive the Flamesprayer",
+          "flag": "gilbert_gift_flamesprayer"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Kill the beast Gilbert became",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "text": "After Rom a beast crawls around his window. Kill it and take the rune from its body.",
+      "goal": {
+        "place": "Beast outside Gilbert's window",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -196.0,
+          -28.6,
+          63.5
+        ],
+        "source": "MSB character 2410781",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Wait for the blood moon",
+          "flag": "time_blood_moon"
+        },
+        {
+          "id": "s3.b",
+          "text": "Kill the beast",
+          "flag": "gilbert_state_dead"
+        },
+        {
+          "id": "s3.c",
+          "text": "Take the rune (lot 29010)",
+          "flag": "gilbert_rune_looted",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

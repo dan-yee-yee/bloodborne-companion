@@ -1,0 +1,216 @@
+{
+  "id": "little-girl",
+  "name": "Gascoigne's Daughter (the little girl)",
+  "aliases": [
+    "little girl",
+    "young yharnam girl",
+    "gascoigne's daughter",
+    "viola",
+    "music box",
+    "red jeweled brooch",
+    "red messenger ribbon"
+  ],
+  "category": "npc",
+  "giver": "Little girl (window in Central Yharnam)",
+  "summary": "She asks you to find her mother and gives you the Tiny Music Box that stuns Father Gascoigne. Whatever you tell her, it ends badly unless you choose carefully.",
+  "reward": [
+    "Tiny Music Box",
+    "Lead Elixir x2 (clinic)",
+    "Red Messenger Ribbon",
+    "White Messenger Ribbon"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_01 12410701-12410721; talks 241320, 241332.",
+  "failure_rules": [
+    "Talk to her before you touch the skull after Vicar Amelia (night), or the window stays silent.",
+    "Sent to Oedon Chapel, or given the brooch, she dies on the way: a giant pig in the sewer drops her ribbon. Sent to the clinic she is lost too, but you get Lead Elixir. Telling her nothing keeps her at home until the blood moon."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get the Tiny Music Box",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before you touch the skull after Vicar Amelia (night)",
+      "missed": {
+        "any_flag": [
+          "girl_state_silent",
+          "girl_state_lost"
+        ]
+      },
+      "text": "Her window is on the ledges above the sewer, near the ladder with the shortcut. Agree to look for her mother.",
+      "goal": {
+        "place": "Little girl's window (Central Yharnam)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -182.3,
+          -36.8,
+          -56.4
+        ],
+        "source": "MSB character 2410760 (talk 241320)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Promise to find her mother: Tiny Music Box",
+          "flag": "girl_gift_music_box"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Find her mother's brooch",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "text": "Her mother lies dead on the roof in the arena of Father Gascoigne (Tomb of Oedon). Pick up the Red Jeweled Brooch.",
+      "goal": {
+        "item": "Red Jeweled Brooch",
+        "map": "m24_01_00_00",
+        "warp_lamp": "Tomb of Oedon"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Pick up the Red Jeweled Brooch",
+          "flag": "girl_brooch_looted"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Decide what to tell her",
+      "area": "Central Yharnam",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "girl_state_silent",
+          "girl_state_lost"
+        ]
+      },
+      "text": "Back at her window: give her the brooch, send her to Oedon Chapel or send her to the clinic. The clinic gives you Lead Elixir at Iosefka's door; the other two lead to the ribbon. You can only offer a refuge you know: talk to the Oedon Chapel Dweller first (chapel), or to the voice at Iosefka's clinic door after Father Gascoigne (clinic).",
+      "goal": {
+        "place": "Little girl's window (Central Yharnam)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -182.3,
+          -36.8,
+          -56.4
+        ],
+        "source": "MSB character 2410760 (talk 241320)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Give the brooch or send her away",
+          "any_flag": [
+            "girl_state_told_mother_dead",
+            "girl_state_to_chapel",
+            "girl_state_to_clinic",
+            "girl_state_gone",
+            "girl_state_clinic",
+            "girl_state_sister",
+            "girl_state_sister_ribbon",
+            "girl_state_sister_dead"
+          ]
+        },
+        {
+          "id": "s3.b",
+          "text": "Clinic only: Lead Elixir x2 from the clinic door",
+          "flag": "clinic_reward_girl",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Find the Red Messenger Ribbon",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "missed": {
+        "any_flag": [
+          "girl_state_to_clinic",
+          "girl_state_clinic",
+          "girl_state_silent",
+          "girl_state_lost"
+        ]
+      },
+      "text": "If she left for the chapel or got the brooch: kill the giant pig in the sewer tunnel near the Tomb of Oedon side. It drops her ribbon.",
+      "goal": {
+        "place": "Giant pig (Central Yharnam sewer)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -88.8,
+          -78.3,
+          1.7
+        ],
+        "source": "MSB enemy c1270_0001 (the only one whose NpcParam 127500 drops lot 12702411)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Take the Red Messenger Ribbon",
+          "flag": "red_ribbon_found"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "Her older sister",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "missed": {
+        "any_flag": [
+          "girl_state_to_clinic",
+          "girl_state_clinic",
+          "girl_state_silent",
+          "girl_state_lost"
+        ]
+      },
+      "text": "After the blood moon her older sister answers at the same window. Give her the red ribbon, then reload the area: she lies dead below the window and you can take the White Messenger Ribbon.",
+      "goal": {
+        "place": "Little girl's window (Central Yharnam)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -182.3,
+          -36.8,
+          -56.4
+        ],
+        "source": "MSB character 2410760 (talk 241320)",
+        "warp_lamp": "Central Yharnam"
+      },
+      "substeps": [
+        {
+          "id": "s5.a",
+          "text": "Give the ribbon to the sister",
+          "any_flag": [
+            "girl_state_sister_ribbon",
+            "girl_state_sister_dead"
+          ]
+        },
+        {
+          "id": "s5.b",
+          "text": "Take the White Messenger Ribbon",
+          "flag": "white_ribbon_looted"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "girl_state_silent",
+        "girl_state_lost"
+      ],
+      "text": "The little girl is gone: you did not talk to her in time, or told her nothing before the blood moon"
+    }
+  ]
+}

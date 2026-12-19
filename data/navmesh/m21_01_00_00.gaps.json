@@ -1,0 +1,100 @@
+{
+"map": "m21_01_00_00",
+"links": [
+{
+"type": "walk",
+"from": [
+105.08,
+-28.06,
+133.66
+],
+"to": [
+105.57,
+-28.17,
+133.99
+],
+"two_way": true,
+"islands": [
+9,
+0
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+101.94,
+-27.45,
+135.74
+],
+"to": [
+102.14,
+-28.29,
+134.75
+],
+"two_way": false,
+"islands": [
+0,
+9
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+136.82,
+-18.29,
+140.37
+],
+"to": [
+137.81,
+-19.16,
+140.19
+],
+"two_way": false,
+"islands": [
+10,
+0
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+103.12,
+-27.91,
+133.49
+],
+"to": [
+102.26,
+-30.05,
+132.51
+],
+"two_way": false,
+"islands": [
+9,
+0
+],
+"evidence": "geometry-clear (offline)"
+},
+{
+"type": "drop",
+"from": [
+133.52,
+-15.23,
+142.81
+],
+"to": [
+133.38,
+-19.96,
+142.02
+],
+"two_way": false,
+"islands": [
+5,
+0
+],
+"evidence": "geometry-clear (offline)"
+}
+]
+}

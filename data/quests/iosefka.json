@@ -1,0 +1,184 @@
+{
+  "id": "iosefka",
+  "name": "Iosefka and the Impostor",
+  "aliases": [
+    "iosefka",
+    "iosefka's clinic",
+    "impostor doctor",
+    "fake iosefka",
+    "clinic"
+  ],
+  "category": "npc",
+  "giver": "Iosefka (voice behind the clinic door)",
+  "summary": "The doctor behind the clinic door gives you a special Blood Vial. Later an impostor takes her place and asks for survivors; after the blood moon she carries an umbilical cord.",
+  "reward": [
+    "Iosefka's Blood Vial",
+    "Numbing Mist, Beast Blood Pellet, Lead Elixir or Blue Elixir (per survivor sent)",
+    "One Third of Umbilical Cord"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_01 12410650-12410658, 12410677, 12410730-12410733; talks 241313, 241314, 241334.",
+  "failure_rules": [
+    "The real Iosefka is gone as soon as you open the big door behind Father Gascoigne's graveyard into Oedon Chapel (evening). Get her Blood Vial before that.",
+    "Hitting her door again and again makes her refuse to help.",
+    "Every survivor you send to the clinic is experimented on and lost. The rewards are small.",
+    "Kill the impostor only AFTER the blood moon: killed earlier, she has no umbilical cord."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Get Iosefka's Blood Vial",
+      "area": "Central Yharnam",
+      "missable": true,
+      "deadline": "before you open the big door to Oedon Chapel (evening)",
+      "missed": {
+        "any_flag": [
+          "time_evening",
+          "time_night",
+          "time_blood_moon"
+        ]
+      },
+      "text": "At the start, go up from the 1st Floor Sickroom lamp to the closed double door and talk. She gives you one of her Blood Vials; you get a new one after you used it.",
+      "goal": {
+        "place": "Iosefka's clinic door",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -200.0,
+          -40.5,
+          209.8
+        ],
+        "source": "MSB characters 2410700/2410710 (talks 241313/241314)",
+        "warp_lamp": "1st Floor Sickroom"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to Iosefka through the door",
+          "flag": "iosefka_talk_first"
+        },
+        {
+          "id": "s1.b",
+          "text": "Receive Iosefka's Blood Vial (only if you carry none)",
+          "any_flag": [
+            "iosefka_gave_vial",
+            "iosefka_talk_after_vial"
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Talk to the impostor at the clinic door",
+      "area": "Central Yharnam",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "impostor_state_killed_early",
+          "impostor_state_dead",
+          "impostor_state_mad"
+        ]
+      },
+      "text": "Once you have been to Oedon Chapel, the voice at the same door is someone else. She asks you to send survivors to the clinic.",
+      "goal": {
+        "place": "Iosefka's clinic door",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -200.0,
+          -40.5,
+          209.8
+        ],
+        "source": "MSB characters 2410700/2410710 (talks 241313/241314)",
+        "warp_lamp": "1st Floor Sickroom"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Talk at the clinic door in the evening or at night",
+          "flag": "impostor_talk_first"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Send survivors to the clinic (your choice)",
+      "area": "Central Yharnam",
+      "missable": false,
+      "optional": true,
+      "text": "Survivors you talk to can be sent here instead of Oedon Chapel. After each one, come back to this door for a reward. You do not have to do this: they do not survive it.",
+      "goal": {
+        "place": "Iosefka's clinic door",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -200.0,
+          -40.5,
+          209.8
+        ],
+        "source": "MSB characters 2410700/2410710 (talks 241313/241314)",
+        "warp_lamp": "1st Floor Sickroom"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Get a reward for at least one survivor",
+          "any_flag": [
+            "clinic_reward_skeptical_man",
+            "clinic_reward_beggar",
+            "clinic_reward_girl",
+            "clinic_reward_old_woman",
+            "clinic_reward_arianna",
+            "clinic_reward_adella"
+          ]
+        },
+        {
+          "id": "s3.b",
+          "text": "Send all six: Blue Elixir x3",
+          "flag": "clinic_reward_all_six",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Kill the impostor after the blood moon",
+      "area": "Central Yharnam",
+      "missable": true,
+      "text": "After Rom, enter the clinic from the back: in the Forbidden Woods, from the lamp go through the cave with the poison swamp and the giants, climb the long ladders to the clinic graveyard, go in through the broken window and upstairs. She lies on the table. Kill her and take the umbilical cord.",
+      "goal": {
+        "place": "Iosefka's clinic, upstairs room (back entrance from the Forbidden Woods)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          -272.7,
+          -29.4,
+          173.3
+        ],
+        "source": "MSB character 2410711 (talk 241334)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Wait for the blood moon (kill Rom)",
+          "flag": "time_blood_moon"
+        },
+        {
+          "id": "s4.b",
+          "text": "Kill her and take One Third of Umbilical Cord",
+          "flag": "impostor_cord_looted"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "impostor_state_killed_early"
+      ],
+      "text": "You killed the impostor before the blood moon: no umbilical cord from her"
+    }
+  ],
+  "_note_flags": "72410301 (vial given) is cleared at nightfall, 72410302 (talked again) stays on: both count. Seen live 2026-12-11."
+}

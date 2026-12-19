@@ -1,0 +1,75 @@
+{
+  "id": "doll",
+  "name": "The Plain Doll's Hair Ornament",
+  "aliases": [
+    "doll",
+    "plain doll",
+    "hair ornament",
+    "small hair ornament",
+    "tear stone"
+  ],
+  "category": "npc",
+  "giver": "The Doll in the Hunter's Dream",
+  "summary": "Find the hair ornament in the Abandoned Old Workshop and give it to the Doll.",
+  "reward": [
+    "Tear Stone"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m21_01 12110300, m21_00 12100121-12100123; talk 210304.",
+  "failure_rules": [
+    "The Doll only moves and speaks once you have 1 Insight (seeing your first boss is enough)."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Take the Small Hair Ornament",
+      "area": "Abandoned Old Workshop",
+      "missable": false,
+      "text": "In the Healing Church Workshop tower (above the Cathedral Ward), go down inside the tower: drop from beam to beam and leave through the door halfway down. It leads to an old copy of the Dream's workshop. Search the small box inside the house.",
+      "goal": {
+        "place": "Small Hair Ornament (Abandoned Old Workshop)",
+        "map": "m21_01_00_00",
+        "packed_map": "0x15010000",
+        "pos": [
+          127.6,
+          -18.7,
+          138.2
+        ],
+        "source": "MSB object 2111100 (event m21_01 12110300)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Take the Small Hair Ornament",
+          "flag": "hair_ornament_looted"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Give it to the Doll",
+      "area": "Hunter's Dream",
+      "missable": false,
+      "text": "Talk to the Doll in the Hunter's Dream and give her the ornament. Talk to her again for the Tear Stone.",
+      "goal": {
+        "place": "The Doll (Hunter's Dream)",
+        "map": "m21_00_00_00",
+        "packed_map": "0x15000000",
+        "pos": [
+          -5.8,
+          -5.6,
+          -13.6
+        ],
+        "source": "MSB character 2100700 (talk 210304)",
+        "warp_lamp": "Hunter's Dream"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Give her the ornament: Tear Stone",
+          "flag": "doll_tear_stone"
+        }
+      ]
+    }
+  ]
+}

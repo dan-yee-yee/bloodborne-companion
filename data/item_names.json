@@ -1,0 +1,8967 @@
+{
+"1000": {
+"name": "*",
+"cat": "weapon",
+"id": 1000
+},
+"1000000": {
+"name": "Bare Fists",
+"cat": "weapon",
+"id": 1000000
+},
+"1090000": {
+"name": "*",
+"cat": "weapon",
+"id": 1090000
+},
+"2000000": {
+"name": "Chikage",
+"cat": "weapon",
+"id": 2000000
+},
+"2000100": {
+"name": "Chikage +1",
+"cat": "weapon",
+"id": 2000100
+},
+"2000200": {
+"name": "Chikage +2",
+"cat": "weapon",
+"id": 2000200
+},
+"2000300": {
+"name": "Chikage +3",
+"cat": "weapon",
+"id": 2000300
+},
+"2000400": {
+"name": "Chikage +4",
+"cat": "weapon",
+"id": 2000400
+},
+"2000500": {
+"name": "Chikage +5",
+"cat": "weapon",
+"id": 2000500
+},
+"2000600": {
+"name": "Chikage +6",
+"cat": "weapon",
+"id": 2000600
+},
+"2000700": {
+"name": "Chikage +7",
+"cat": "weapon",
+"id": 2000700
+},
+"2000800": {
+"name": "Chikage +8",
+"cat": "weapon",
+"id": 2000800
+},
+"2000900": {
+"name": "Chikage +9",
+"cat": "weapon",
+"id": 2000900
+},
+"2001000": {
+"name": "Chikage +10",
+"cat": "weapon",
+"id": 2001000
+},
+"2010000": {
+"name": "Uncanny Chikage",
+"cat": "weapon",
+"id": 2010000
+},
+"2010100": {
+"name": "Uncanny Chikage +1",
+"cat": "weapon",
+"id": 2010100
+},
+"2010200": {
+"name": "Uncanny Chikage +2",
+"cat": "weapon",
+"id": 2010200
+},
+"2010300": {
+"name": "Uncanny Chikage +3",
+"cat": "weapon",
+"id": 2010300
+},
+"2010400": {
+"name": "Uncanny Chikage +4",
+"cat": "weapon",
+"id": 2010400
+},
+"2010500": {
+"name": "Uncanny Chikage +5",
+"cat": "weapon",
+"id": 2010500
+},
+"2010600": {
+"name": "Uncanny Chikage +6",
+"cat": "weapon",
+"id": 2010600
+},
+"2010700": {
+"name": "Uncanny Chikage +7",
+"cat": "weapon",
+"id": 2010700
+},
+"2010800": {
+"name": "Uncanny Chikage +8",
+"cat": "weapon",
+"id": 2010800
+},
+"2010900": {
+"name": "Uncanny Chikage +9",
+"cat": "weapon",
+"id": 2010900
+},
+"2011000": {
+"name": "Uncanny Chikage +10",
+"cat": "weapon",
+"id": 2011000
+},
+"2020000": {
+"name": "Lost Chikage",
+"cat": "weapon",
+"id": 2020000
+},
+"2020100": {
+"name": "Lost Chikage +1",
+"cat": "weapon",
+"id": 2020100
+},
+"2020200": {
+"name": "Lost Chikage +2",
+"cat": "weapon",
+"id": 2020200
+},
+"2020300": {
+"name": "Lost Chikage +3",
+"cat": "weapon",
+"id": 2020300
+},
+"2020400": {
+"name": "Lost Chikage +4",
+"cat": "weapon",
+"id": 2020400
+},
+"2020500": {
+"name": "Lost Chikage +5",
+"cat": "weapon",
+"id": 2020500
+},
+"2020600": {
+"name": "Lost Chikage +6",
+"cat": "weapon",
+"id": 2020600
+},
+"2020700": {
+"name": "Lost Chikage +7",
+"cat": "weapon",
+"id": 2020700
+},
+"2020800": {
+"name": "Lost Chikage +8",
+"cat": "weapon",
+"id": 2020800
+},
+"2020900": {
+"name": "Lost Chikage +9",
+"cat": "weapon",
+"id": 2020900
+},
+"2021000": {
+"name": "Lost Chikage +10",
+"cat": "weapon",
+"id": 2021000
+},
+"2030000": {
+"name": "*",
+"cat": "weapon",
+"id": 2030000
+},
+"2030100": {
+"name": "*",
+"cat": "weapon",
+"id": 2030100
+},
+"2030200": {
+"name": "*",
+"cat": "weapon",
+"id": 2030200
+},
+"2030300": {
+"name": "*",
+"cat": "weapon",
+"id": 2030300
+},
+"2030400": {
+"name": "*",
+"cat": "weapon",
+"id": 2030400
+},
+"2030500": {
+"name": "*",
+"cat": "weapon",
+"id": 2030500
+},
+"2030600": {
+"name": "*",
+"cat": "weapon",
+"id": 2030600
+},
+"2030700": {
+"name": "*",
+"cat": "weapon",
+"id": 2030700
+},
+"2030800": {
+"name": "*",
+"cat": "weapon",
+"id": 2030800
+},
+"2030900": {
+"name": "*",
+"cat": "weapon",
+"id": 2030900
+},
+"2031000": {
+"name": "*",
+"cat": "weapon",
+"id": 2031000
+},
+"2090000": {
+"name": "*",
+"cat": "weapon",
+"id": 2090000
+},
+"4000000": {
+"name": "Blade of Mercy",
+"cat": "weapon",
+"id": 4000000
+},
+"4000100": {
+"name": "Blade of Mercy +1",
+"cat": "weapon",
+"id": 4000100
+},
+"4000200": {
+"name": "Blade of Mercy +2",
+"cat": "weapon",
+"id": 4000200
+},
+"4000300": {
+"name": "Blade of Mercy +3",
+"cat": "weapon",
+"id": 4000300
+},
+"4000400": {
+"name": "Blade of Mercy +4",
+"cat": "weapon",
+"id": 4000400
+},
+"4000500": {
+"name": "Blade of Mercy +5",
+"cat": "weapon",
+"id": 4000500
+},
+"4000600": {
+"name": "Blade of Mercy +6",
+"cat": "weapon",
+"id": 4000600
+},
+"4000700": {
+"name": "Blade of Mercy +7",
+"cat": "weapon",
+"id": 4000700
+},
+"4000800": {
+"name": "Blade of Mercy +8",
+"cat": "weapon",
+"id": 4000800
+},
+"4000900": {
+"name": "Blade of Mercy +9",
+"cat": "weapon",
+"id": 4000900
+},
+"4001000": {
+"name": "Blade of Mercy +10",
+"cat": "weapon",
+"id": 4001000
+},
+"4010000": {
+"name": "Uncanny Blade of Mercy",
+"cat": "weapon",
+"id": 4010000
+},
+"4010100": {
+"name": "Uncanny Blade of Mercy +1",
+"cat": "weapon",
+"id": 4010100
+},
+"4010200": {
+"name": "Uncanny Blade of Mercy +2",
+"cat": "weapon",
+"id": 4010200
+},
+"4010300": {
+"name": "Uncanny Blade of Mercy +3",
+"cat": "weapon",
+"id": 4010300
+},
+"4010400": {
+"name": "Uncanny Blade of Mercy +4",
+"cat": "weapon",
+"id": 4010400
+},
+"4010500": {
+"name": "Uncanny Blade of Mercy +5",
+"cat": "weapon",
+"id": 4010500
+},
+"4010600": {
+"name": "Uncanny Blade of Mercy +6",
+"cat": "weapon",
+"id": 4010600
+},
+"4010700": {
+"name": "Uncanny Blade of Mercy +7",
+"cat": "weapon",
+"id": 4010700
+},
+"4010800": {
+"name": "Uncanny Blade of Mercy +8",
+"cat": "weapon",
+"id": 4010800
+},
+"4010900": {
+"name": "Uncanny Blade of Mercy +9",
+"cat": "weapon",
+"id": 4010900
+},
+"4011000": {
+"name": "Uncanny Blade of Mercy +10",
+"cat": "weapon",
+"id": 4011000
+},
+"4020000": {
+"name": "Lost Blade of Mercy",
+"cat": "weapon",
+"id": 4020000
+},
+"4020100": {
+"name": "Lost Blade of Mercy +1",
+"cat": "weapon",
+"id": 4020100
+},
+"4020200": {
+"name": "Lost Blade of Mercy +2",
+"cat": "weapon",
+"id": 4020200
+},
+"4020300": {
+"name": "Lost Blade of Mercy +3",
+"cat": "weapon",
+"id": 4020300
+},
+"4020400": {
+"name": "Lost Blade of Mercy +4",
+"cat": "weapon",
+"id": 4020400
+},
+"4020500": {
+"name": "Lost Blade of Mercy +5",
+"cat": "weapon",
+"id": 4020500
+},
+"4020600": {
+"name": "Lost Blade of Mercy +6",
+"cat": "weapon",
+"id": 4020600
+},
+"4020700": {
+"name": "Lost Blade of Mercy +7",
+"cat": "weapon",
+"id": 4020700
+},
+"4020800": {
+"name": "Lost Blade of Mercy +8",
+"cat": "weapon",
+"id": 4020800
+},
+"4020900": {
+"name": "Lost Blade of Mercy +9",
+"cat": "weapon",
+"id": 4020900
+},
+"4021000": {
+"name": "Lost Blade of Mercy +10",
+"cat": "weapon",
+"id": 4021000
+},
+"4030000": {
+"name": "*",
+"cat": "weapon",
+"id": 4030000
+},
+"4030100": {
+"name": "*",
+"cat": "weapon",
+"id": 4030100
+},
+"4030200": {
+"name": "*",
+"cat": "weapon",
+"id": 4030200
+},
+"4030300": {
+"name": "*",
+"cat": "weapon",
+"id": 4030300
+},
+"4030400": {
+"name": "*",
+"cat": "weapon",
+"id": 4030400
+},
+"4030500": {
+"name": "*",
+"cat": "weapon",
+"id": 4030500
+},
+"4030600": {
+"name": "*",
+"cat": "weapon",
+"id": 4030600
+},
+"4030700": {
+"name": "*",
+"cat": "weapon",
+"id": 4030700
+},
+"4030800": {
+"name": "*",
+"cat": "weapon",
+"id": 4030800
+},
+"4030900": {
+"name": "*",
+"cat": "weapon",
+"id": 4030900
+},
+"4031000": {
+"name": "*",
+"cat": "weapon",
+"id": 4031000
+},
+"4090000": {
+"name": "*",
+"cat": "weapon",
+"id": 4090000
+},
+"4090100": {
+"name": "*",
+"cat": "weapon",
+"id": 4090100
+},
+"5000000": {
+"name": "Hunter Axe",
+"cat": "weapon",
+"id": 5000000
+},
+"5000100": {
+"name": "Hunter Axe +1",
+"cat": "weapon",
+"id": 5000100
+},
+"5000200": {
+"name": "Hunter Axe +2",
+"cat": "weapon",
+"id": 5000200
+},
+"5000300": {
+"name": "Hunter Axe +3",
+"cat": "weapon",
+"id": 5000300
+},
+"5000400": {
+"name": "Hunter Axe +4",
+"cat": "weapon",
+"id": 5000400
+},
+"5000500": {
+"name": "Hunter Axe +5",
+"cat": "weapon",
+"id": 5000500
+},
+"5000600": {
+"name": "Hunter Axe +6",
+"cat": "weapon",
+"id": 5000600
+},
+"5000700": {
+"name": "Hunter Axe +7",
+"cat": "weapon",
+"id": 5000700
+},
+"5000800": {
+"name": "Hunter Axe +8",
+"cat": "weapon",
+"id": 5000800
+},
+"5000900": {
+"name": "Hunter Axe +9",
+"cat": "weapon",
+"id": 5000900
+},
+"5001000": {
+"name": "Hunter Axe +10",
+"cat": "weapon",
+"id": 5001000
+},
+"5010000": {
+"name": "Uncanny Hunter Axe",
+"cat": "weapon",
+"id": 5010000
+},
+"5010100": {
+"name": "Uncanny Hunter Axe +1",
+"cat": "weapon",
+"id": 5010100
+},
+"5010200": {
+"name": "Uncanny Hunter Axe +2",
+"cat": "weapon",
+"id": 5010200
+},
+"5010300": {
+"name": "Uncanny Hunter Axe +3",
+"cat": "weapon",
+"id": 5010300
+},
+"5010400": {
+"name": "Uncanny Hunter Axe +4",
+"cat": "weapon",
+"id": 5010400
+},
+"5010500": {
+"name": "Uncanny Hunter Axe +5",
+"cat": "weapon",
+"id": 5010500
+},
+"5010600": {
+"name": "Uncanny Hunter Axe +6",
+"cat": "weapon",
+"id": 5010600
+},
+"5010700": {
+"name": "Uncanny Hunter Axe +7",
+"cat": "weapon",
+"id": 5010700
+},
+"5010800": {
+"name": "Uncanny Hunter Axe +8",
+"cat": "weapon",
+"id": 5010800
+},
+"5010900": {
+"name": "Uncanny Hunter Axe +9",
+"cat": "weapon",
+"id": 5010900
+},
+"5011000": {
+"name": "Uncanny Hunter Axe +10",
+"cat": "weapon",
+"id": 5011000
+},
+"5020000": {
+"name": "Lost Hunter Axe",
+"cat": "weapon",
+"id": 5020000
+},
+"5020100": {
+"name": "Lost Hunter Axe +1",
+"cat": "weapon",
+"id": 5020100
+},
+"5020200": {
+"name": "Lost Hunter Axe +2",
+"cat": "weapon",
+"id": 5020200
+},
+"5020300": {
+"name": "Lost Hunter Axe +3",
+"cat": "weapon",
+"id": 5020300
+},
+"5020400": {
+"name": "Lost Hunter Axe +4",
+"cat": "weapon",
+"id": 5020400
+},
+"5020500": {
+"name": "Lost Hunter Axe +5",
+"cat": "weapon",
+"id": 5020500
+},
+"5020600": {
+"name": "Lost Hunter Axe +6",
+"cat": "weapon",
+"id": 5020600
+},
+"5020700": {
+"name": "Lost Hunter Axe +7",
+"cat": "weapon",
+"id": 5020700
+},
+"5020800": {
+"name": "Lost Hunter Axe +8",
+"cat": "weapon",
+"id": 5020800
+},
+"5020900": {
+"name": "Lost Hunter Axe +9",
+"cat": "weapon",
+"id": 5020900
+},
+"5021000": {
+"name": "Lost Hunter Axe +10",
+"cat": "weapon",
+"id": 5021000
+},
+"5030000": {
+"name": "*",
+"cat": "weapon",
+"id": 5030000
+},
+"5030100": {
+"name": "*",
+"cat": "weapon",
+"id": 5030100
+},
+"5030200": {
+"name": "*",
+"cat": "weapon",
+"id": 5030200
+},
+"5030300": {
+"name": "*",
+"cat": "weapon",
+"id": 5030300
+},
+"5030400": {
+"name": "*",
+"cat": "weapon",
+"id": 5030400
+},
+"5030500": {
+"name": "*",
+"cat": "weapon",
+"id": 5030500
+},
+"5030600": {
+"name": "*",
+"cat": "weapon",
+"id": 5030600
+},
+"5030700": {
+"name": "*",
+"cat": "weapon",
+"id": 5030700
+},
+"5030800": {
+"name": "*",
+"cat": "weapon",
+"id": 5030800
+},
+"5030900": {
+"name": "*",
+"cat": "weapon",
+"id": 5030900
+},
+"5031000": {
+"name": "*",
+"cat": "weapon",
+"id": 5031000
+},
+"5090000": {
+"name": "*",
+"cat": "weapon",
+"id": 5090000
+},
+"5090100": {
+"name": "*",
+"cat": "weapon",
+"id": 5090100
+},
+"5100000": {
+"name": "Burial Blade",
+"cat": "weapon",
+"id": 5100000
+},
+"5100100": {
+"name": "Burial Blade +1",
+"cat": "weapon",
+"id": 5100100
+},
+"5100200": {
+"name": "Burial Blade +2",
+"cat": "weapon",
+"id": 5100200
+},
+"5100300": {
+"name": "Burial Blade +3",
+"cat": "weapon",
+"id": 5100300
+},
+"5100400": {
+"name": "Burial Blade +4",
+"cat": "weapon",
+"id": 5100400
+},
+"5100500": {
+"name": "Burial Blade +5",
+"cat": "weapon",
+"id": 5100500
+},
+"5100600": {
+"name": "Burial Blade +6",
+"cat": "weapon",
+"id": 5100600
+},
+"5100700": {
+"name": "Burial Blade +7",
+"cat": "weapon",
+"id": 5100700
+},
+"5100800": {
+"name": "Burial Blade +8",
+"cat": "weapon",
+"id": 5100800
+},
+"5100900": {
+"name": "Burial Blade +9",
+"cat": "weapon",
+"id": 5100900
+},
+"5101000": {
+"name": "Burial Blade +10",
+"cat": "weapon",
+"id": 5101000
+},
+"5110000": {
+"name": "Uncanny Burial Blade",
+"cat": "weapon",
+"id": 5110000
+},
+"5110100": {
+"name": "Uncanny Burial Blade +1",
+"cat": "weapon",
+"id": 5110100
+},
+"5110200": {
+"name": "Uncanny Burial Blade +2",
+"cat": "weapon",
+"id": 5110200
+},
+"5110300": {
+"name": "Uncanny Burial Blade +3",
+"cat": "weapon",
+"id": 5110300
+},
+"5110400": {
+"name": "Uncanny Burial Blade +4",
+"cat": "weapon",
+"id": 5110400
+},
+"5110500": {
+"name": "Uncanny Burial Blade +5",
+"cat": "weapon",
+"id": 5110500
+},
+"5110600": {
+"name": "Uncanny Burial Blade +6",
+"cat": "weapon",
+"id": 5110600
+},
+"5110700": {
+"name": "Uncanny Burial Blade +7",
+"cat": "weapon",
+"id": 5110700
+},
+"5110800": {
+"name": "Uncanny Burial Blade +8",
+"cat": "weapon",
+"id": 5110800
+},
+"5110900": {
+"name": "Uncanny Burial Blade +9",
+"cat": "weapon",
+"id": 5110900
+},
+"5111000": {
+"name": "Uncanny Burial Blade +10",
+"cat": "weapon",
+"id": 5111000
+},
+"5120000": {
+"name": "Lost Burial Blade",
+"cat": "weapon",
+"id": 5120000
+},
+"5120100": {
+"name": "Lost Burial Blade +1",
+"cat": "weapon",
+"id": 5120100
+},
+"5120200": {
+"name": "Lost Burial Blade +2",
+"cat": "weapon",
+"id": 5120200
+},
+"5120300": {
+"name": "Lost Burial Blade +3",
+"cat": "weapon",
+"id": 5120300
+},
+"5120400": {
+"name": "Lost Burial Blade +4",
+"cat": "weapon",
+"id": 5120400
+},
+"5120500": {
+"name": "Lost Burial Blade +5",
+"cat": "weapon",
+"id": 5120500
+},
+"5120600": {
+"name": "Lost Burial Blade +6",
+"cat": "weapon",
+"id": 5120600
+},
+"5120700": {
+"name": "Lost Burial Blade +7",
+"cat": "weapon",
+"id": 5120700
+},
+"5120800": {
+"name": "Lost Burial Blade +8",
+"cat": "weapon",
+"id": 5120800
+},
+"5120900": {
+"name": "Lost Burial Blade +9",
+"cat": "weapon",
+"id": 5120900
+},
+"5121000": {
+"name": "Lost Burial Blade +10",
+"cat": "weapon",
+"id": 5121000
+},
+"5130000": {
+"name": "*",
+"cat": "weapon",
+"id": 5130000
+},
+"5130100": {
+"name": "*",
+"cat": "weapon",
+"id": 5130100
+},
+"5130200": {
+"name": "*",
+"cat": "weapon",
+"id": 5130200
+},
+"5130300": {
+"name": "*",
+"cat": "weapon",
+"id": 5130300
+},
+"5130400": {
+"name": "*",
+"cat": "weapon",
+"id": 5130400
+},
+"5130500": {
+"name": "*",
+"cat": "weapon",
+"id": 5130500
+},
+"5130600": {
+"name": "*",
+"cat": "weapon",
+"id": 5130600
+},
+"5130700": {
+"name": "*",
+"cat": "weapon",
+"id": 5130700
+},
+"5130800": {
+"name": "*",
+"cat": "weapon",
+"id": 5130800
+},
+"5130900": {
+"name": "*",
+"cat": "weapon",
+"id": 5130900
+},
+"5131000": {
+"name": "*",
+"cat": "weapon",
+"id": 5131000
+},
+"5190000": {
+"name": "*",
+"cat": "weapon",
+"id": 5190000
+},
+"6000000": {
+"name": "Hunter Blunderbuss",
+"cat": "weapon",
+"id": 6000000
+},
+"6000100": {
+"name": "Hunter Blunderbuss +1",
+"cat": "weapon",
+"id": 6000100
+},
+"6000200": {
+"name": "Hunter Blunderbuss +2",
+"cat": "weapon",
+"id": 6000200
+},
+"6000300": {
+"name": "Hunter Blunderbuss +3",
+"cat": "weapon",
+"id": 6000300
+},
+"6000400": {
+"name": "Hunter Blunderbuss +4",
+"cat": "weapon",
+"id": 6000400
+},
+"6000500": {
+"name": "Hunter Blunderbuss +5",
+"cat": "weapon",
+"id": 6000500
+},
+"6000600": {
+"name": "Hunter Blunderbuss +6",
+"cat": "weapon",
+"id": 6000600
+},
+"6000700": {
+"name": "Hunter Blunderbuss +7",
+"cat": "weapon",
+"id": 6000700
+},
+"6000800": {
+"name": "Hunter Blunderbuss +8",
+"cat": "weapon",
+"id": 6000800
+},
+"6000900": {
+"name": "Hunter Blunderbuss +9",
+"cat": "weapon",
+"id": 6000900
+},
+"6001000": {
+"name": "Hunter Blunderbuss +10",
+"cat": "weapon",
+"id": 6001000
+},
+"6090000": {
+"name": "*",
+"cat": "weapon",
+"id": 6090000
+},
+"6090100": {
+"name": "*",
+"cat": "weapon",
+"id": 6090100
+},
+"6100000": {
+"name": "Ludwig's Rifle",
+"cat": "weapon",
+"id": 6100000
+},
+"6100100": {
+"name": "Ludwig's Rifle +1",
+"cat": "weapon",
+"id": 6100100
+},
+"6100200": {
+"name": "Ludwig's Rifle +2",
+"cat": "weapon",
+"id": 6100200
+},
+"6100300": {
+"name": "Ludwig's Rifle +3",
+"cat": "weapon",
+"id": 6100300
+},
+"6100400": {
+"name": "Ludwig's Rifle +4",
+"cat": "weapon",
+"id": 6100400
+},
+"6100500": {
+"name": "Ludwig's Rifle +5",
+"cat": "weapon",
+"id": 6100500
+},
+"6100600": {
+"name": "Ludwig's Rifle +6",
+"cat": "weapon",
+"id": 6100600
+},
+"6100700": {
+"name": "Ludwig's Rifle +7",
+"cat": "weapon",
+"id": 6100700
+},
+"6100800": {
+"name": "Ludwig's Rifle +8",
+"cat": "weapon",
+"id": 6100800
+},
+"6100900": {
+"name": "Ludwig's Rifle +9",
+"cat": "weapon",
+"id": 6100900
+},
+"6101000": {
+"name": "Ludwig's Rifle +10",
+"cat": "weapon",
+"id": 6101000
+},
+"6190000": {
+"name": "*",
+"cat": "weapon",
+"id": 6190000
+},
+"7000000": {
+"name": "Saw Cleaver",
+"cat": "weapon",
+"id": 7000000
+},
+"7000100": {
+"name": "Saw Cleaver +1",
+"cat": "weapon",
+"id": 7000100
+},
+"7000200": {
+"name": "Saw Cleaver +2",
+"cat": "weapon",
+"id": 7000200
+},
+"7000300": {
+"name": "Saw Cleaver +3",
+"cat": "weapon",
+"id": 7000300
+},
+"7000400": {
+"name": "Saw Cleaver +4",
+"cat": "weapon",
+"id": 7000400
+},
+"7000500": {
+"name": "Saw Cleaver +5",
+"cat": "weapon",
+"id": 7000500
+},
+"7000600": {
+"name": "Saw Cleaver +6",
+"cat": "weapon",
+"id": 7000600
+},
+"7000700": {
+"name": "Saw Cleaver +7",
+"cat": "weapon",
+"id": 7000700
+},
+"7000800": {
+"name": "Saw Cleaver +8",
+"cat": "weapon",
+"id": 7000800
+},
+"7000900": {
+"name": "Saw Cleaver +9",
+"cat": "weapon",
+"id": 7000900
+},
+"7001000": {
+"name": "Saw Cleaver +10",
+"cat": "weapon",
+"id": 7001000
+},
+"7010000": {
+"name": "Uncanny Saw Cleaver",
+"cat": "weapon",
+"id": 7010000
+},
+"7010100": {
+"name": "Uncanny Saw Cleaver +1",
+"cat": "weapon",
+"id": 7010100
+},
+"7010200": {
+"name": "Uncanny Saw Cleaver +2",
+"cat": "weapon",
+"id": 7010200
+},
+"7010300": {
+"name": "Uncanny Saw Cleaver +3",
+"cat": "weapon",
+"id": 7010300
+},
+"7010400": {
+"name": "Uncanny Saw Cleaver +4",
+"cat": "weapon",
+"id": 7010400
+},
+"7010500": {
+"name": "Uncanny Saw Cleaver +5",
+"cat": "weapon",
+"id": 7010500
+},
+"7010600": {
+"name": "Uncanny Saw Cleaver +6",
+"cat": "weapon",
+"id": 7010600
+},
+"7010700": {
+"name": "Uncanny Saw Cleaver +7",
+"cat": "weapon",
+"id": 7010700
+},
+"7010800": {
+"name": "Uncanny Saw Cleaver +8",
+"cat": "weapon",
+"id": 7010800
+},
+"7010900": {
+"name": "Uncanny Saw Cleaver +9",
+"cat": "weapon",
+"id": 7010900
+},
+"7011000": {
+"name": "Uncanny Saw Cleaver +10",
+"cat": "weapon",
+"id": 7011000
+},
+"7020000": {
+"name": "Lost Saw Cleaver",
+"cat": "weapon",
+"id": 7020000
+},
+"7020100": {
+"name": "Lost Saw Cleaver +1",
+"cat": "weapon",
+"id": 7020100
+},
+"7020200": {
+"name": "Lost Saw Cleaver +2",
+"cat": "weapon",
+"id": 7020200
+},
+"7020300": {
+"name": "Lost Saw Cleaver +3",
+"cat": "weapon",
+"id": 7020300
+},
+"7020400": {
+"name": "Lost Saw Cleaver +4",
+"cat": "weapon",
+"id": 7020400
+},
+"7020500": {
+"name": "Lost Saw Cleaver +5",
+"cat": "weapon",
+"id": 7020500
+},
+"7020600": {
+"name": "Lost Saw Cleaver +6",
+"cat": "weapon",
+"id": 7020600
+},
+"7020700": {
+"name": "Lost Saw Cleaver +7",
+"cat": "weapon",
+"id": 7020700
+},
+"7020800": {
+"name": "Lost Saw Cleaver +8",
+"cat": "weapon",
+"id": 7020800
+},
+"7020900": {
+"name": "Lost Saw Cleaver +9",
+"cat": "weapon",
+"id": 7020900
+},
+"7021000": {
+"name": "Lost Saw Cleaver +10",
+"cat": "weapon",
+"id": 7021000
+},
+"7030000": {
+"name": "*",
+"cat": "weapon",
+"id": 7030000
+},
+"7030100": {
+"name": "*",
+"cat": "weapon",
+"id": 7030100
+},
+"7030200": {
+"name": "*",
+"cat": "weapon",
+"id": 7030200
+},
+"7030300": {
+"name": "*",
+"cat": "weapon",
+"id": 7030300
+},
+"7030400": {
+"name": "*",
+"cat": "weapon",
+"id": 7030400
+},
+"7030500": {
+"name": "*",
+"cat": "weapon",
+"id": 7030500
+},
+"7030600": {
+"name": "*",
+"cat": "weapon",
+"id": 7030600
+},
+"7030700": {
+"name": "*",
+"cat": "weapon",
+"id": 7030700
+},
+"7030800": {
+"name": "*",
+"cat": "weapon",
+"id": 7030800
+},
+"7030900": {
+"name": "*",
+"cat": "weapon",
+"id": 7030900
+},
+"7031000": {
+"name": "*",
+"cat": "weapon",
+"id": 7031000
+},
+"7090000": {
+"name": "*",
+"cat": "weapon",
+"id": 7090000
+},
+"7090100": {
+"name": "*",
+"cat": "weapon",
+"id": 7090100
+},
+"7100000": {
+"name": "Saw Spear",
+"cat": "weapon",
+"id": 7100000
+},
+"7100100": {
+"name": "Saw Spear +1",
+"cat": "weapon",
+"id": 7100100
+},
+"7100200": {
+"name": "Saw Spear +2",
+"cat": "weapon",
+"id": 7100200
+},
+"7100300": {
+"name": "Saw Spear +3",
+"cat": "weapon",
+"id": 7100300
+},
+"7100400": {
+"name": "Saw Spear +4",
+"cat": "weapon",
+"id": 7100400
+},
+"7100500": {
+"name": "Saw Spear +5",
+"cat": "weapon",
+"id": 7100500
+},
+"7100600": {
+"name": "Saw Spear +6",
+"cat": "weapon",
+"id": 7100600
+},
+"7100700": {
+"name": "Saw Spear +7",
+"cat": "weapon",
+"id": 7100700
+},
+"7100800": {
+"name": "Saw Spear +8",
+"cat": "weapon",
+"id": 7100800
+},
+"7100900": {
+"name": "Saw Spear +9",
+"cat": "weapon",
+"id": 7100900
+},
+"7101000": {
+"name": "Saw Spear +10",
+"cat": "weapon",
+"id": 7101000
+},
+"7110000": {
+"name": "Uncanny Saw Spear",
+"cat": "weapon",
+"id": 7110000
+},
+"7110100": {
+"name": "Uncanny Saw Spear +1",
+"cat": "weapon",
+"id": 7110100
+},
+"7110200": {
+"name": "Uncanny Saw Spear +2",
+"cat": "weapon",
+"id": 7110200
+},
+"7110300": {
+"name": "Uncanny Saw Spear +3",
+"cat": "weapon",
+"id": 7110300
+},
+"7110400": {
+"name": "Uncanny Saw Spear +4",
+"cat": "weapon",
+"id": 7110400
+},
+"7110500": {
+"name": "Uncanny Saw Spear +5",
+"cat": "weapon",
+"id": 7110500
+},
+"7110600": {
+"name": "Uncanny Saw Spear +6",
+"cat": "weapon",
+"id": 7110600
+},
+"7110700": {
+"name": "Uncanny Saw Spear +7",
+"cat": "weapon",
+"id": 7110700
+},
+"7110800": {
+"name": "Uncanny Saw Spear +8",
+"cat": "weapon",
+"id": 7110800
+},
+"7110900": {
+"name": "Uncanny Saw Spear +9",
+"cat": "weapon",
+"id": 7110900
+},
+"7111000": {
+"name": "Uncanny Saw Spear +10",
+"cat": "weapon",
+"id": 7111000
+},
+"7120000": {
+"name": "Lost Saw Spear",
+"cat": "weapon",
+"id": 7120000
+},
+"7120100": {
+"name": "Lost Saw Spear +1",
+"cat": "weapon",
+"id": 7120100
+},
+"7120200": {
+"name": "Lost Saw Spear +2",
+"cat": "weapon",
+"id": 7120200
+},
+"7120300": {
+"name": "Lost Saw Spear +3",
+"cat": "weapon",
+"id": 7120300
+},
+"7120400": {
+"name": "Lost Saw Spear +4",
+"cat": "weapon",
+"id": 7120400
+},
+"7120500": {
+"name": "Lost Saw Spear +5",
+"cat": "weapon",
+"id": 7120500
+},
+"7120600": {
+"name": "Lost Saw Spear +6",
+"cat": "weapon",
+"id": 7120600
+},
+"7120700": {
+"name": "Lost Saw Spear +7",
+"cat": "weapon",
+"id": 7120700
+},
+"7120800": {
+"name": "Lost Saw Spear +8",
+"cat": "weapon",
+"id": 7120800
+},
+"7120900": {
+"name": "Lost Saw Spear +9",
+"cat": "weapon",
+"id": 7120900
+},
+"7121000": {
+"name": "Lost Saw Spear +10",
+"cat": "weapon",
+"id": 7121000
+},
+"7130000": {
+"name": "*",
+"cat": "weapon",
+"id": 7130000
+},
+"7130100": {
+"name": "*",
+"cat": "weapon",
+"id": 7130100
+},
+"7130200": {
+"name": "*",
+"cat": "weapon",
+"id": 7130200
+},
+"7130300": {
+"name": "*",
+"cat": "weapon",
+"id": 7130300
+},
+"7130400": {
+"name": "*",
+"cat": "weapon",
+"id": 7130400
+},
+"7130500": {
+"name": "*",
+"cat": "weapon",
+"id": 7130500
+},
+"7130600": {
+"name": "*",
+"cat": "weapon",
+"id": 7130600
+},
+"7130700": {
+"name": "*",
+"cat": "weapon",
+"id": 7130700
+},
+"7130800": {
+"name": "*",
+"cat": "weapon",
+"id": 7130800
+},
+"7130900": {
+"name": "*",
+"cat": "weapon",
+"id": 7130900
+},
+"7131000": {
+"name": "*",
+"cat": "weapon",
+"id": 7131000
+},
+"7190000": {
+"name": "*",
+"cat": "weapon",
+"id": 7190000
+},
+"8000000": {
+"name": "Kirkhammer",
+"cat": "weapon",
+"id": 8000000
+},
+"8000100": {
+"name": "Kirkhammer +1",
+"cat": "weapon",
+"id": 8000100
+},
+"8000200": {
+"name": "Kirkhammer +2",
+"cat": "weapon",
+"id": 8000200
+},
+"8000300": {
+"name": "Kirkhammer +3",
+"cat": "weapon",
+"id": 8000300
+},
+"8000400": {
+"name": "Kirkhammer +4",
+"cat": "weapon",
+"id": 8000400
+},
+"8000500": {
+"name": "Kirkhammer +5",
+"cat": "weapon",
+"id": 8000500
+},
+"8000600": {
+"name": "Kirkhammer +6",
+"cat": "weapon",
+"id": 8000600
+},
+"8000700": {
+"name": "Kirkhammer +7",
+"cat": "weapon",
+"id": 8000700
+},
+"8000800": {
+"name": "Kirkhammer +8",
+"cat": "weapon",
+"id": 8000800
+},
+"8000900": {
+"name": "Kirkhammer +9",
+"cat": "weapon",
+"id": 8000900
+},
+"8001000": {
+"name": "Kirkhammer +10",
+"cat": "weapon",
+"id": 8001000
+},
+"8010000": {
+"name": "Uncanny Kirkhammer",
+"cat": "weapon",
+"id": 8010000
+},
+"8010100": {
+"name": "Uncanny Kirkhammer +1",
+"cat": "weapon",
+"id": 8010100
+},
+"8010200": {
+"name": "Uncanny Kirkhammer +2",
+"cat": "weapon",
+"id": 8010200
+},
+"8010300": {
+"name": "Uncanny Kirkhammer +3",
+"cat": "weapon",
+"id": 8010300
+},
+"8010400": {
+"name": "Uncanny Kirkhammer +4",
+"cat": "weapon",
+"id": 8010400
+},
+"8010500": {
+"name": "Uncanny Kirkhammer +5",
+"cat": "weapon",
+"id": 8010500
+},
+"8010600": {
+"name": "Uncanny Kirkhammer +6",
+"cat": "weapon",
+"id": 8010600
+},
+"8010700": {
+"name": "Uncanny Kirkhammer +7",
+"cat": "weapon",
+"id": 8010700
+},
+"8010800": {
+"name": "Uncanny Kirkhammer +8",
+"cat": "weapon",
+"id": 8010800
+},
+"8010900": {
+"name": "Uncanny Kirkhammer +9",
+"cat": "weapon",
+"id": 8010900
+},
+"8011000": {
+"name": "Uncanny Kirkhammer +10",
+"cat": "weapon",
+"id": 8011000
+},
+"8020000": {
+"name": "Lost Kirkhammer",
+"cat": "weapon",
+"id": 8020000
+},
+"8020100": {
+"name": "Lost Kirkhammer +1",
+"cat": "weapon",
+"id": 8020100
+},
+"8020200": {
+"name": "Lost Kirkhammer +2",
+"cat": "weapon",
+"id": 8020200
+},
+"8020300": {
+"name": "Lost Kirkhammer +3",
+"cat": "weapon",
+"id": 8020300
+},
+"8020400": {
+"name": "Lost Kirkhammer +4",
+"cat": "weapon",
+"id": 8020400
+},
+"8020500": {
+"name": "Lost Kirkhammer +5",
+"cat": "weapon",
+"id": 8020500
+},
+"8020600": {
+"name": "Lost Kirkhammer +6",
+"cat": "weapon",
+"id": 8020600
+},
+"8020700": {
+"name": "Lost Kirkhammer +7",
+"cat": "weapon",
+"id": 8020700
+},
+"8020800": {
+"name": "Lost Kirkhammer +8",
+"cat": "weapon",
+"id": 8020800
+},
+"8020900": {
+"name": "Lost Kirkhammer +9",
+"cat": "weapon",
+"id": 8020900
+},
+"8021000": {
+"name": "Lost Kirkhammer +10",
+"cat": "weapon",
+"id": 8021000
+},
+"8030000": {
+"name": "*",
+"cat": "weapon",
+"id": 8030000
+},
+"8030100": {
+"name": "*",
+"cat": "weapon",
+"id": 8030100
+},
+"8030200": {
+"name": "*",
+"cat": "weapon",
+"id": 8030200
+},
+"8030300": {
+"name": "*",
+"cat": "weapon",
+"id": 8030300
+},
+"8030400": {
+"name": "*",
+"cat": "weapon",
+"id": 8030400
+},
+"8030500": {
+"name": "*",
+"cat": "weapon",
+"id": 8030500
+},
+"8030600": {
+"name": "*",
+"cat": "weapon",
+"id": 8030600
+},
+"8030700": {
+"name": "*",
+"cat": "weapon",
+"id": 8030700
+},
+"8030800": {
+"name": "*",
+"cat": "weapon",
+"id": 8030800
+},
+"8030900": {
+"name": "*",
+"cat": "weapon",
+"id": 8030900
+},
+"8031000": {
+"name": "*",
+"cat": "weapon",
+"id": 8031000
+},
+"8090000": {
+"name": "*",
+"cat": "weapon",
+"id": 8090000
+},
+"8090100": {
+"name": "*",
+"cat": "weapon",
+"id": 8090100
+},
+"8100000": {
+"name": "Ludwig's Holy Blade",
+"cat": "weapon",
+"id": 8100000
+},
+"8100100": {
+"name": "Ludwig's Holy Blade +1",
+"cat": "weapon",
+"id": 8100100
+},
+"8100200": {
+"name": "Ludwig's Holy Blade +2",
+"cat": "weapon",
+"id": 8100200
+},
+"8100300": {
+"name": "Ludwig's Holy Blade +3",
+"cat": "weapon",
+"id": 8100300
+},
+"8100400": {
+"name": "Ludwig's Holy Blade +4",
+"cat": "weapon",
+"id": 8100400
+},
+"8100500": {
+"name": "Ludwig's Holy Blade +5",
+"cat": "weapon",
+"id": 8100500
+},
+"8100600": {
+"name": "Ludwig's Holy Blade +6",
+"cat": "weapon",
+"id": 8100600
+},
+"8100700": {
+"name": "Ludwig's Holy Blade +7",
+"cat": "weapon",
+"id": 8100700
+},
+"8100800": {
+"name": "Ludwig's Holy Blade +8",
+"cat": "weapon",
+"id": 8100800
+},
+"8100900": {
+"name": "Ludwig's Holy Blade +9",
+"cat": "weapon",
+"id": 8100900
+},
+"8101000": {
+"name": "Ludwig's Holy Blade +10",
+"cat": "weapon",
+"id": 8101000
+},
+"8110000": {
+"name": "Ludwig's Uncanny Holy Blade",
+"cat": "weapon",
+"id": 8110000
+},
+"8110100": {
+"name": "Ludwig's Uncanny Holy Blade +1",
+"cat": "weapon",
+"id": 8110100
+},
+"8110200": {
+"name": "Ludwig's Uncanny Holy Blade +2",
+"cat": "weapon",
+"id": 8110200
+},
+"8110300": {
+"name": "Ludwig's Uncanny Holy Blade +3",
+"cat": "weapon",
+"id": 8110300
+},
+"8110400": {
+"name": "Ludwig's Uncanny Holy Blade +4",
+"cat": "weapon",
+"id": 8110400
+},
+"8110500": {
+"name": "Ludwig's Uncanny Holy Blade +5",
+"cat": "weapon",
+"id": 8110500
+},
+"8110600": {
+"name": "Ludwig's Uncanny Holy Blade +6",
+"cat": "weapon",
+"id": 8110600
+},
+"8110700": {
+"name": "Ludwig's Uncanny Holy Blade +7",
+"cat": "weapon",
+"id": 8110700
+},
+"8110800": {
+"name": "Ludwig's Uncanny Holy Blade +8",
+"cat": "weapon",
+"id": 8110800
+},
+"8110900": {
+"name": "Ludwig's Uncanny Holy Blade +9",
+"cat": "weapon",
+"id": 8110900
+},
+"8111000": {
+"name": "Ludwig's Uncanny Holy Blade +10",
+"cat": "weapon",
+"id": 8111000
+},
+"8120000": {
+"name": "Ludwig's Lost Holy Blade",
+"cat": "weapon",
+"id": 8120000
+},
+"8120100": {
+"name": "Ludwig's Lost Holy Blade +1",
+"cat": "weapon",
+"id": 8120100
+},
+"8120200": {
+"name": "Ludwig's Lost Holy Blade +2",
+"cat": "weapon",
+"id": 8120200
+},
+"8120300": {
+"name": "Ludwig's Lost Holy Blade +3",
+"cat": "weapon",
+"id": 8120300
+},
+"8120400": {
+"name": "Ludwig's Lost Holy Blade +4",
+"cat": "weapon",
+"id": 8120400
+},
+"8120500": {
+"name": "Ludwig's Lost Holy Blade +5",
+"cat": "weapon",
+"id": 8120500
+},
+"8120600": {
+"name": "Ludwig's Lost Holy Blade +6",
+"cat": "weapon",
+"id": 8120600
+},
+"8120700": {
+"name": "Ludwig's Lost Holy Blade +7",
+"cat": "weapon",
+"id": 8120700
+},
+"8120800": {
+"name": "Ludwig's Lost Holy Blade +8",
+"cat": "weapon",
+"id": 8120800
+},
+"8120900": {
+"name": "Ludwig's Lost Holy Blade +9",
+"cat": "weapon",
+"id": 8120900
+},
+"8121000": {
+"name": "Ludwig's Lost Holy Blade +10",
+"cat": "weapon",
+"id": 8121000
+},
+"8130000": {
+"name": "*",
+"cat": "weapon",
+"id": 8130000
+},
+"8130100": {
+"name": "*",
+"cat": "weapon",
+"id": 8130100
+},
+"8130200": {
+"name": "*",
+"cat": "weapon",
+"id": 8130200
+},
+"8130300": {
+"name": "*",
+"cat": "weapon",
+"id": 8130300
+},
+"8130400": {
+"name": "*",
+"cat": "weapon",
+"id": 8130400
+},
+"8130500": {
+"name": "*",
+"cat": "weapon",
+"id": 8130500
+},
+"8130600": {
+"name": "*",
+"cat": "weapon",
+"id": 8130600
+},
+"8130700": {
+"name": "*",
+"cat": "weapon",
+"id": 8130700
+},
+"8130800": {
+"name": "*",
+"cat": "weapon",
+"id": 8130800
+},
+"8130900": {
+"name": "*",
+"cat": "weapon",
+"id": 8130900
+},
+"8131000": {
+"name": "*",
+"cat": "weapon",
+"id": 8131000
+},
+"8190000": {
+"name": "*",
+"cat": "weapon",
+"id": 8190000
+},
+"9000000": {
+"name": "Beast Claw",
+"cat": "weapon",
+"id": 9000000
+},
+"9000100": {
+"name": "Beast Claw +1",
+"cat": "weapon",
+"id": 9000100
+},
+"9000200": {
+"name": "Beast Claw +2",
+"cat": "weapon",
+"id": 9000200
+},
+"9000300": {
+"name": "Beast Claw +3",
+"cat": "weapon",
+"id": 9000300
+},
+"9000400": {
+"name": "Beast Claw +4",
+"cat": "weapon",
+"id": 9000400
+},
+"9000500": {
+"name": "Beast Claw +5",
+"cat": "weapon",
+"id": 9000500
+},
+"9000600": {
+"name": "Beast Claw +6",
+"cat": "weapon",
+"id": 9000600
+},
+"9000700": {
+"name": "Beast Claw +7",
+"cat": "weapon",
+"id": 9000700
+},
+"9000800": {
+"name": "Beast Claw +8",
+"cat": "weapon",
+"id": 9000800
+},
+"9000900": {
+"name": "Beast Claw +9",
+"cat": "weapon",
+"id": 9000900
+},
+"9001000": {
+"name": "Beast Claw +10",
+"cat": "weapon",
+"id": 9001000
+},
+"9010000": {
+"name": "Uncanny Beast Claw",
+"cat": "weapon",
+"id": 9010000
+},
+"9010100": {
+"name": "Uncanny Beast Claw +1",
+"cat": "weapon",
+"id": 9010100
+},
+"9010200": {
+"name": "Uncanny Beast Claw +2",
+"cat": "weapon",
+"id": 9010200
+},
+"9010300": {
+"name": "Uncanny Beast Claw +3",
+"cat": "weapon",
+"id": 9010300
+},
+"9010400": {
+"name": "Uncanny Beast Claw +4",
+"cat": "weapon",
+"id": 9010400
+},
+"9010500": {
+"name": "Uncanny Beast Claw +5",
+"cat": "weapon",
+"id": 9010500
+},
+"9010600": {
+"name": "Uncanny Beast Claw +6",
+"cat": "weapon",
+"id": 9010600
+},
+"9010700": {
+"name": "Uncanny Beast Claw +7",
+"cat": "weapon",
+"id": 9010700
+},
+"9010800": {
+"name": "Uncanny Beast Claw +8",
+"cat": "weapon",
+"id": 9010800
+},
+"9010900": {
+"name": "Uncanny Beast Claw +9",
+"cat": "weapon",
+"id": 9010900
+},
+"9011000": {
+"name": "Uncanny Beast Claw +10",
+"cat": "weapon",
+"id": 9011000
+},
+"9020000": {
+"name": "Lost Beast Claw",
+"cat": "weapon",
+"id": 9020000
+},
+"9020100": {
+"name": "Lost Beast Claw +1",
+"cat": "weapon",
+"id": 9020100
+},
+"9020200": {
+"name": "Lost Beast Claw +2",
+"cat": "weapon",
+"id": 9020200
+},
+"9020300": {
+"name": "Lost Beast Claw +3",
+"cat": "weapon",
+"id": 9020300
+},
+"9020400": {
+"name": "Lost Beast Claw +4",
+"cat": "weapon",
+"id": 9020400
+},
+"9020500": {
+"name": "Lost Beast Claw +5",
+"cat": "weapon",
+"id": 9020500
+},
+"9020600": {
+"name": "Lost Beast Claw +6",
+"cat": "weapon",
+"id": 9020600
+},
+"9020700": {
+"name": "Lost Beast Claw +7",
+"cat": "weapon",
+"id": 9020700
+},
+"9020800": {
+"name": "Lost Beast Claw +8",
+"cat": "weapon",
+"id": 9020800
+},
+"9020900": {
+"name": "Lost Beast Claw +9",
+"cat": "weapon",
+"id": 9020900
+},
+"9021000": {
+"name": "Lost Beast Claw +10",
+"cat": "weapon",
+"id": 9021000
+},
+"9030000": {
+"name": "*",
+"cat": "weapon",
+"id": 9030000
+},
+"9030100": {
+"name": "*",
+"cat": "weapon",
+"id": 9030100
+},
+"9030200": {
+"name": "*",
+"cat": "weapon",
+"id": 9030200
+},
+"9030300": {
+"name": "*",
+"cat": "weapon",
+"id": 9030300
+},
+"9030400": {
+"name": "*",
+"cat": "weapon",
+"id": 9030400
+},
+"9030500": {
+"name": "*",
+"cat": "weapon",
+"id": 9030500
+},
+"9030600": {
+"name": "*",
+"cat": "weapon",
+"id": 9030600
+},
+"9030700": {
+"name": "*",
+"cat": "weapon",
+"id": 9030700
+},
+"9030800": {
+"name": "*",
+"cat": "weapon",
+"id": 9030800
+},
+"9030900": {
+"name": "*",
+"cat": "weapon",
+"id": 9030900
+},
+"9031000": {
+"name": "*",
+"cat": "weapon",
+"id": 9031000
+},
+"9090000": {
+"name": "*",
+"cat": "weapon",
+"id": 9090000
+},
+"10000000": {
+"name": "Rifle Spear",
+"cat": "weapon",
+"id": 10000000
+},
+"10000100": {
+"name": "Rifle Spear +1",
+"cat": "weapon",
+"id": 10000100
+},
+"10000200": {
+"name": "Rifle Spear +2",
+"cat": "weapon",
+"id": 10000200
+},
+"10000300": {
+"name": "Rifle Spear +3",
+"cat": "weapon",
+"id": 10000300
+},
+"10000400": {
+"name": "Rifle Spear +4",
+"cat": "weapon",
+"id": 10000400
+},
+"10000500": {
+"name": "Rifle Spear +5",
+"cat": "weapon",
+"id": 10000500
+},
+"10000600": {
+"name": "Rifle Spear +6",
+"cat": "weapon",
+"id": 10000600
+},
+"10000700": {
+"name": "Rifle Spear +7",
+"cat": "weapon",
+"id": 10000700
+},
+"10000800": {
+"name": "Rifle Spear +8",
+"cat": "weapon",
+"id": 10000800
+},
+"10000900": {
+"name": "Rifle Spear +9",
+"cat": "weapon",
+"id": 10000900
+},
+"10001000": {
+"name": "Rifle Spear +10",
+"cat": "weapon",
+"id": 10001000
+},
+"10010000": {
+"name": "Uncanny Rifle Spear",
+"cat": "weapon",
+"id": 10010000
+},
+"10010100": {
+"name": "Uncanny Rifle Spear +1",
+"cat": "weapon",
+"id": 10010100
+},
+"10010200": {
+"name": "Uncanny Rifle Spear +2",
+"cat": "weapon",
+"id": 10010200
+},
+"10010300": {
+"name": "Uncanny Rifle Spear +3",
+"cat": "weapon",
+"id": 10010300
+},
+"10010400": {
+"name": "Uncanny Rifle Spear +4",
+"cat": "weapon",
+"id": 10010400
+},
+"10010500": {
+"name": "Uncanny Rifle Spear +5",
+"cat": "weapon",
+"id": 10010500
+},
+"10010600": {
+"name": "Uncanny Rifle Spear +6",
+"cat": "weapon",
+"id": 10010600
+},
+"10010700": {
+"name": "Uncanny Rifle Spear +7",
+"cat": "weapon",
+"id": 10010700
+},
+"10010800": {
+"name": "Uncanny Rifle Spear +8",
+"cat": "weapon",
+"id": 10010800
+},
+"10010900": {
+"name": "Uncanny Rifle Spear +9",
+"cat": "weapon",
+"id": 10010900
+},
+"10011000": {
+"name": "Uncanny Rifle Spear +10",
+"cat": "weapon",
+"id": 10011000
+},
+"10020000": {
+"name": "Lost Rifle Spear",
+"cat": "weapon",
+"id": 10020000
+},
+"10020100": {
+"name": "Lost Rifle Spear +1",
+"cat": "weapon",
+"id": 10020100
+},
+"10020200": {
+"name": "Lost Rifle Spear +2",
+"cat": "weapon",
+"id": 10020200
+},
+"10020300": {
+"name": "Lost Rifle Spear +3",
+"cat": "weapon",
+"id": 10020300
+},
+"10020400": {
+"name": "Lost Rifle Spear +4",
+"cat": "weapon",
+"id": 10020400
+},
+"10020500": {
+"name": "Lost Rifle Spear +5",
+"cat": "weapon",
+"id": 10020500
+},
+"10020600": {
+"name": "Lost Rifle Spear +6",
+"cat": "weapon",
+"id": 10020600
+},
+"10020700": {
+"name": "Lost Rifle Spear +7",
+"cat": "weapon",
+"id": 10020700
+},
+"10020800": {
+"name": "Lost Rifle Spear +8",
+"cat": "weapon",
+"id": 10020800
+},
+"10020900": {
+"name": "Lost Rifle Spear +9",
+"cat": "weapon",
+"id": 10020900
+},
+"10021000": {
+"name": "Lost Rifle Spear +10",
+"cat": "weapon",
+"id": 10021000
+},
+"10030000": {
+"name": "*",
+"cat": "weapon",
+"id": 10030000
+},
+"10030100": {
+"name": "*",
+"cat": "weapon",
+"id": 10030100
+},
+"10030200": {
+"name": "*",
+"cat": "weapon",
+"id": 10030200
+},
+"10030300": {
+"name": "*",
+"cat": "weapon",
+"id": 10030300
+},
+"10030400": {
+"name": "*",
+"cat": "weapon",
+"id": 10030400
+},
+"10030500": {
+"name": "*",
+"cat": "weapon",
+"id": 10030500
+},
+"10030600": {
+"name": "*",
+"cat": "weapon",
+"id": 10030600
+},
+"10030700": {
+"name": "*",
+"cat": "weapon",
+"id": 10030700
+},
+"10030800": {
+"name": "*",
+"cat": "weapon",
+"id": 10030800
+},
+"10030900": {
+"name": "*",
+"cat": "weapon",
+"id": 10030900
+},
+"10031000": {
+"name": "*",
+"cat": "weapon",
+"id": 10031000
+},
+"10090000": {
+"name": "*",
+"cat": "weapon",
+"id": 10090000
+},
+"10100000": {
+"name": "Reiterpallasch",
+"cat": "weapon",
+"id": 10100000
+},
+"10100100": {
+"name": "Reiterpallasch +1",
+"cat": "weapon",
+"id": 10100100
+},
+"10100200": {
+"name": "Reiterpallasch +2",
+"cat": "weapon",
+"id": 10100200
+},
+"10100300": {
+"name": "Reiterpallasch +3",
+"cat": "weapon",
+"id": 10100300
+},
+"10100400": {
+"name": "Reiterpallasch +4",
+"cat": "weapon",
+"id": 10100400
+},
+"10100500": {
+"name": "Reiterpallasch +5",
+"cat": "weapon",
+"id": 10100500
+},
+"10100600": {
+"name": "Reiterpallasch +6",
+"cat": "weapon",
+"id": 10100600
+},
+"10100700": {
+"name": "Reiterpallasch +7",
+"cat": "weapon",
+"id": 10100700
+},
+"10100800": {
+"name": "Reiterpallasch +8",
+"cat": "weapon",
+"id": 10100800
+},
+"10100900": {
+"name": "Reiterpallasch +9",
+"cat": "weapon",
+"id": 10100900
+},
+"10101000": {
+"name": "Reiterpallasch +10",
+"cat": "weapon",
+"id": 10101000
+},
+"10110000": {
+"name": "Uncanny Reiterpallasch",
+"cat": "weapon",
+"id": 10110000
+},
+"10110100": {
+"name": "Uncanny Reiterpallasch +1",
+"cat": "weapon",
+"id": 10110100
+},
+"10110200": {
+"name": "Uncanny Reiterpallasch +2",
+"cat": "weapon",
+"id": 10110200
+},
+"10110300": {
+"name": "Uncanny Reiterpallasch +3",
+"cat": "weapon",
+"id": 10110300
+},
+"10110400": {
+"name": "Uncanny Reiterpallasch +4",
+"cat": "weapon",
+"id": 10110400
+},
+"10110500": {
+"name": "Uncanny Reiterpallasch +5",
+"cat": "weapon",
+"id": 10110500
+},
+"10110600": {
+"name": "Uncanny Reiterpallasch +6",
+"cat": "weapon",
+"id": 10110600
+},
+"10110700": {
+"name": "Uncanny Reiterpallasch +7",
+"cat": "weapon",
+"id": 10110700
+},
+"10110800": {
+"name": "Uncanny Reiterpallasch +8",
+"cat": "weapon",
+"id": 10110800
+},
+"10110900": {
+"name": "Uncanny Reiterpallasch +9",
+"cat": "weapon",
+"id": 10110900
+},
+"10111000": {
+"name": "Uncanny Reiterpallasch +10",
+"cat": "weapon",
+"id": 10111000
+},
+"10120000": {
+"name": "Lost Reiterpallasch",
+"cat": "weapon",
+"id": 10120000
+},
+"10120100": {
+"name": "Lost Reiterpallasch +1",
+"cat": "weapon",
+"id": 10120100
+},
+"10120200": {
+"name": "Lost Reiterpallasch +2",
+"cat": "weapon",
+"id": 10120200
+},
+"10120300": {
+"name": "Lost Reiterpallasch +3",
+"cat": "weapon",
+"id": 10120300
+},
+"10120400": {
+"name": "Lost Reiterpallasch +4",
+"cat": "weapon",
+"id": 10120400
+},
+"10120500": {
+"name": "Lost Reiterpallasch +5",
+"cat": "weapon",
+"id": 10120500
+},
+"10120600": {
+"name": "Lost Reiterpallasch +6",
+"cat": "weapon",
+"id": 10120600
+},
+"10120700": {
+"name": "Lost Reiterpallasch +7",
+"cat": "weapon",
+"id": 10120700
+},
+"10120800": {
+"name": "Lost Reiterpallasch +8",
+"cat": "weapon",
+"id": 10120800
+},
+"10120900": {
+"name": "Lost Reiterpallasch +9",
+"cat": "weapon",
+"id": 10120900
+},
+"10121000": {
+"name": "Lost Reiterpallasch +10",
+"cat": "weapon",
+"id": 10121000
+},
+"10130000": {
+"name": "*",
+"cat": "weapon",
+"id": 10130000
+},
+"10130100": {
+"name": "*",
+"cat": "weapon",
+"id": 10130100
+},
+"10130200": {
+"name": "*",
+"cat": "weapon",
+"id": 10130200
+},
+"10130300": {
+"name": "*",
+"cat": "weapon",
+"id": 10130300
+},
+"10130400": {
+"name": "*",
+"cat": "weapon",
+"id": 10130400
+},
+"10130500": {
+"name": "*",
+"cat": "weapon",
+"id": 10130500
+},
+"10130600": {
+"name": "*",
+"cat": "weapon",
+"id": 10130600
+},
+"10130700": {
+"name": "*",
+"cat": "weapon",
+"id": 10130700
+},
+"10130800": {
+"name": "*",
+"cat": "weapon",
+"id": 10130800
+},
+"10130900": {
+"name": "*",
+"cat": "weapon",
+"id": 10130900
+},
+"10131000": {
+"name": "*",
+"cat": "weapon",
+"id": 10131000
+},
+"10190000": {
+"name": "*",
+"cat": "weapon",
+"id": 10190000
+},
+"11000000": {
+"name": "Stake Driver",
+"cat": "weapon",
+"id": 11000000
+},
+"11000100": {
+"name": "Stake Driver +1",
+"cat": "weapon",
+"id": 11000100
+},
+"11000200": {
+"name": "Stake Driver +2",
+"cat": "weapon",
+"id": 11000200
+},
+"11000300": {
+"name": "Stake Driver +3",
+"cat": "weapon",
+"id": 11000300
+},
+"11000400": {
+"name": "Stake Driver +4",
+"cat": "weapon",
+"id": 11000400
+},
+"11000500": {
+"name": "Stake Driver +5",
+"cat": "weapon",
+"id": 11000500
+},
+"11000600": {
+"name": "Stake Driver +6",
+"cat": "weapon",
+"id": 11000600
+},
+"11000700": {
+"name": "Stake Driver +7",
+"cat": "weapon",
+"id": 11000700
+},
+"11000800": {
+"name": "Stake Driver +8",
+"cat": "weapon",
+"id": 11000800
+},
+"11000900": {
+"name": "Stake Driver +9",
+"cat": "weapon",
+"id": 11000900
+},
+"11001000": {
+"name": "Stake Driver +10",
+"cat": "weapon",
+"id": 11001000
+},
+"11010000": {
+"name": "Uncanny Stake Driver",
+"cat": "weapon",
+"id": 11010000
+},
+"11010100": {
+"name": "Uncanny Stake Driver +1",
+"cat": "weapon",
+"id": 11010100
+},
+"11010200": {
+"name": "Uncanny Stake Driver +2",
+"cat": "weapon",
+"id": 11010200
+},
+"11010300": {
+"name": "Uncanny Stake Driver +3",
+"cat": "weapon",
+"id": 11010300
+},
+"11010400": {
+"name": "Uncanny Stake Driver +4",
+"cat": "weapon",
+"id": 11010400
+},
+"11010500": {
+"name": "Uncanny Stake Driver +5",
+"cat": "weapon",
+"id": 11010500
+},
+"11010600": {
+"name": "Uncanny Stake Driver +6",
+"cat": "weapon",
+"id": 11010600
+},
+"11010700": {
+"name": "Uncanny Stake Driver +7",
+"cat": "weapon",
+"id": 11010700
+},
+"11010800": {
+"name": "Uncanny Stake Driver +8",
+"cat": "weapon",
+"id": 11010800
+},
+"11010900": {
+"name": "Uncanny Stake Driver +9",
+"cat": "weapon",
+"id": 11010900
+},
+"11011000": {
+"name": "Uncanny Stake Driver +10",
+"cat": "weapon",
+"id": 11011000
+},
+"11020000": {
+"name": "Lost Stake Driver",
+"cat": "weapon",
+"id": 11020000
+},
+"11020100": {
+"name": "Lost Stake Driver +1",
+"cat": "weapon",
+"id": 11020100
+},
+"11020200": {
+"name": "Lost Stake Driver +2",
+"cat": "weapon",
+"id": 11020200
+},
+"11020300": {
+"name": "Lost Stake Driver +3",
+"cat": "weapon",
+"id": 11020300
+},
+"11020400": {
+"name": "Lost Stake Driver +4",
+"cat": "weapon",
+"id": 11020400
+},
+"11020500": {
+"name": "Lost Stake Driver +5",
+"cat": "weapon",
+"id": 11020500
+},
+"11020600": {
+"name": "Lost Stake Driver +6",
+"cat": "weapon",
+"id": 11020600
+},
+"11020700": {
+"name": "Lost Stake Driver +7",
+"cat": "weapon",
+"id": 11020700
+},
+"11020800": {
+"name": "Lost Stake Driver +8",
+"cat": "weapon",
+"id": 11020800
+},
+"11020900": {
+"name": "Lost Stake Driver +9",
+"cat": "weapon",
+"id": 11020900
+},
+"11021000": {
+"name": "Lost Stake Driver +10",
+"cat": "weapon",
+"id": 11021000
+},
+"11030000": {
+"name": "*",
+"cat": "weapon",
+"id": 11030000
+},
+"11030100": {
+"name": "*",
+"cat": "weapon",
+"id": 11030100
+},
+"11030200": {
+"name": "*",
+"cat": "weapon",
+"id": 11030200
+},
+"11030300": {
+"name": "*",
+"cat": "weapon",
+"id": 11030300
+},
+"11030400": {
+"name": "*",
+"cat": "weapon",
+"id": 11030400
+},
+"11030500": {
+"name": "*",
+"cat": "weapon",
+"id": 11030500
+},
+"11030600": {
+"name": "*",
+"cat": "weapon",
+"id": 11030600
+},
+"11030700": {
+"name": "*",
+"cat": "weapon",
+"id": 11030700
+},
+"11030800": {
+"name": "*",
+"cat": "weapon",
+"id": 11030800
+},
+"11030900": {
+"name": "*",
+"cat": "weapon",
+"id": 11030900
+},
+"11031000": {
+"name": "*",
+"cat": "weapon",
+"id": 11031000
+},
+"11090000": {
+"name": "*",
+"cat": "weapon",
+"id": 11090000
+},
+"12000000": {
+"name": "Logarius' Wheel",
+"cat": "weapon",
+"id": 12000000
+},
+"12000100": {
+"name": "Logarius' Wheel +1",
+"cat": "weapon",
+"id": 12000100
+},
+"12000200": {
+"name": "Logarius' Wheel +2",
+"cat": "weapon",
+"id": 12000200
+},
+"12000300": {
+"name": "Logarius' Wheel +3",
+"cat": "weapon",
+"id": 12000300
+},
+"12000400": {
+"name": "Logarius' Wheel +4",
+"cat": "weapon",
+"id": 12000400
+},
+"12000500": {
+"name": "Logarius' Wheel +5",
+"cat": "weapon",
+"id": 12000500
+},
+"12000600": {
+"name": "Logarius' Wheel +6",
+"cat": "weapon",
+"id": 12000600
+},
+"12000700": {
+"name": "Logarius' Wheel +7",
+"cat": "weapon",
+"id": 12000700
+},
+"12000800": {
+"name": "Logarius' Wheel +8",
+"cat": "weapon",
+"id": 12000800
+},
+"12000900": {
+"name": "Logarius' Wheel +9",
+"cat": "weapon",
+"id": 12000900
+},
+"12001000": {
+"name": "Logarius' Wheel +10",
+"cat": "weapon",
+"id": 12001000
+},
+"12010000": {
+"name": "Logarius' Uncanny Wheel",
+"cat": "weapon",
+"id": 12010000
+},
+"12010100": {
+"name": "Logarius' Uncanny Wheel +1",
+"cat": "weapon",
+"id": 12010100
+},
+"12010200": {
+"name": "Logarius' Uncanny Wheel +2",
+"cat": "weapon",
+"id": 12010200
+},
+"12010300": {
+"name": "Logarius' Uncanny Wheel +3",
+"cat": "weapon",
+"id": 12010300
+},
+"12010400": {
+"name": "Logarius' Uncanny Wheel +4",
+"cat": "weapon",
+"id": 12010400
+},
+"12010500": {
+"name": "Logarius' Uncanny Wheel +5",
+"cat": "weapon",
+"id": 12010500
+},
+"12010600": {
+"name": "Logarius' Uncanny Wheel +6",
+"cat": "weapon",
+"id": 12010600
+},
+"12010700": {
+"name": "Logarius' Uncanny Wheel +7",
+"cat": "weapon",
+"id": 12010700
+},
+"12010800": {
+"name": "Logarius' Uncanny Wheel +8",
+"cat": "weapon",
+"id": 12010800
+},
+"12010900": {
+"name": "Logarius' Uncanny Wheel +9",
+"cat": "weapon",
+"id": 12010900
+},
+"12011000": {
+"name": "Logarius' Uncanny Wheel +10",
+"cat": "weapon",
+"id": 12011000
+},
+"12020000": {
+"name": "Logarius' Lost Wheel",
+"cat": "weapon",
+"id": 12020000
+},
+"12020100": {
+"name": "Logarius' Lost Wheel +1",
+"cat": "weapon",
+"id": 12020100
+},
+"12020200": {
+"name": "Logarius' Lost Wheel +2",
+"cat": "weapon",
+"id": 12020200
+},
+"12020300": {
+"name": "Logarius' Lost Wheel +3",
+"cat": "weapon",
+"id": 12020300
+},
+"12020400": {
+"name": "Logarius' Lost Wheel +4",
+"cat": "weapon",
+"id": 12020400
+},
+"12020500": {
+"name": "Logarius' Lost Wheel +5",
+"cat": "weapon",
+"id": 12020500
+},
+"12020600": {
+"name": "Logarius' Lost Wheel +6",
+"cat": "weapon",
+"id": 12020600
+},
+"12020700": {
+"name": "Logarius' Lost Wheel +7",
+"cat": "weapon",
+"id": 12020700
+},
+"12020800": {
+"name": "Logarius' Lost Wheel +8",
+"cat": "weapon",
+"id": 12020800
+},
+"12020900": {
+"name": "Logarius' Lost Wheel +9",
+"cat": "weapon",
+"id": 12020900
+},
+"12021000": {
+"name": "Logarius' Lost Wheel +10",
+"cat": "weapon",
+"id": 12021000
+},
+"12030000": {
+"name": "*",
+"cat": "weapon",
+"id": 12030000
+},
+"12030100": {
+"name": "*",
+"cat": "weapon",
+"id": 12030100
+},
+"12030200": {
+"name": "*",
+"cat": "weapon",
+"id": 12030200
+},
+"12030300": {
+"name": "*",
+"cat": "weapon",
+"id": 12030300
+},
+"12030400": {
+"name": "*",
+"cat": "weapon",
+"id": 12030400
+},
+"12030500": {
+"name": "*",
+"cat": "weapon",
+"id": 12030500
+},
+"12030600": {
+"name": "*",
+"cat": "weapon",
+"id": 12030600
+},
+"12030700": {
+"name": "*",
+"cat": "weapon",
+"id": 12030700
+},
+"12030800": {
+"name": "*",
+"cat": "weapon",
+"id": 12030800
+},
+"12030900": {
+"name": "*",
+"cat": "weapon",
+"id": 12030900
+},
+"12031000": {
+"name": "*",
+"cat": "weapon",
+"id": 12031000
+},
+"12080000": {
+"name": "*",
+"cat": "weapon",
+"id": 12080000
+},
+"12080100": {
+"name": "*",
+"cat": "weapon",
+"id": 12080100
+},
+"12080200": {
+"name": "*",
+"cat": "weapon",
+"id": 12080200
+},
+"12080300": {
+"name": "*",
+"cat": "weapon",
+"id": 12080300
+},
+"12080400": {
+"name": "*",
+"cat": "weapon",
+"id": 12080400
+},
+"12080500": {
+"name": "*",
+"cat": "weapon",
+"id": 12080500
+},
+"12080600": {
+"name": "*",
+"cat": "weapon",
+"id": 12080600
+},
+"12080700": {
+"name": "*",
+"cat": "weapon",
+"id": 12080700
+},
+"12080800": {
+"name": "*",
+"cat": "weapon",
+"id": 12080800
+},
+"12080900": {
+"name": "*",
+"cat": "weapon",
+"id": 12080900
+},
+"12081000": {
+"name": "*",
+"cat": "weapon",
+"id": 12081000
+},
+"12090000": {
+"name": "*",
+"cat": "weapon",
+"id": 12090000
+},
+"13000000": {
+"name": "Tonitrus",
+"cat": "weapon",
+"id": 13000000
+},
+"13000100": {
+"name": "Tonitrus +1",
+"cat": "weapon",
+"id": 13000100
+},
+"13000200": {
+"name": "Tonitrus +2",
+"cat": "weapon",
+"id": 13000200
+},
+"13000300": {
+"name": "Tonitrus +3",
+"cat": "weapon",
+"id": 13000300
+},
+"13000400": {
+"name": "Tonitrus +4",
+"cat": "weapon",
+"id": 13000400
+},
+"13000500": {
+"name": "Tonitrus +5",
+"cat": "weapon",
+"id": 13000500
+},
+"13000600": {
+"name": "Tonitrus +6",
+"cat": "weapon",
+"id": 13000600
+},
+"13000700": {
+"name": "Tonitrus +7",
+"cat": "weapon",
+"id": 13000700
+},
+"13000800": {
+"name": "Tonitrus +8",
+"cat": "weapon",
+"id": 13000800
+},
+"13000900": {
+"name": "Tonitrus +9",
+"cat": "weapon",
+"id": 13000900
+},
+"13001000": {
+"name": "Tonitrus +10",
+"cat": "weapon",
+"id": 13001000
+},
+"13010000": {
+"name": "Uncanny Tonitrus",
+"cat": "weapon",
+"id": 13010000
+},
+"13010100": {
+"name": "Uncanny Tonitrus +1",
+"cat": "weapon",
+"id": 13010100
+},
+"13010200": {
+"name": "Uncanny Tonitrus +2",
+"cat": "weapon",
+"id": 13010200
+},
+"13010300": {
+"name": "Uncanny Tonitrus +3",
+"cat": "weapon",
+"id": 13010300
+},
+"13010400": {
+"name": "Uncanny Tonitrus +4",
+"cat": "weapon",
+"id": 13010400
+},
+"13010500": {
+"name": "Uncanny Tonitrus +5",
+"cat": "weapon",
+"id": 13010500
+},
+"13010600": {
+"name": "Uncanny Tonitrus +6",
+"cat": "weapon",
+"id": 13010600
+},
+"13010700": {
+"name": "Uncanny Tonitrus +7",
+"cat": "weapon",
+"id": 13010700
+},
+"13010800": {
+"name": "Uncanny Tonitrus +8",
+"cat": "weapon",
+"id": 13010800
+},
+"13010900": {
+"name": "Uncanny Tonitrus +9",
+"cat": "weapon",
+"id": 13010900
+},
+"13011000": {
+"name": "Uncanny Tonitrus +10",
+"cat": "weapon",
+"id": 13011000
+},
+"13020000": {
+"name": "Lost Tonitrus",
+"cat": "weapon",
+"id": 13020000
+},
+"13020100": {
+"name": "Lost Tonitrus +1",
+"cat": "weapon",
+"id": 13020100
+},
+"13020200": {
+"name": "Lost Tonitrus +2",
+"cat": "weapon",
+"id": 13020200
+},
+"13020300": {
+"name": "Lost Tonitrus +3",
+"cat": "weapon",
+"id": 13020300
+},
+"13020400": {
+"name": "Lost Tonitrus +4",
+"cat": "weapon",
+"id": 13020400
+},
+"13020500": {
+"name": "Lost Tonitrus +5",
+"cat": "weapon",
+"id": 13020500
+},
+"13020600": {
+"name": "Lost Tonitrus +6",
+"cat": "weapon",
+"id": 13020600
+},
+"13020700": {
+"name": "Lost Tonitrus +7",
+"cat": "weapon",
+"id": 13020700
+},
+"13020800": {
+"name": "Lost Tonitrus +8",
+"cat": "weapon",
+"id": 13020800
+},
+"13020900": {
+"name": "Lost Tonitrus +9",
+"cat": "weapon",
+"id": 13020900
+},
+"13021000": {
+"name": "Lost Tonitrus +10",
+"cat": "weapon",
+"id": 13021000
+},
+"13030000": {
+"name": "*",
+"cat": "weapon",
+"id": 13030000
+},
+"13030100": {
+"name": "*",
+"cat": "weapon",
+"id": 13030100
+},
+"13030200": {
+"name": "*",
+"cat": "weapon",
+"id": 13030200
+},
+"13030300": {
+"name": "*",
+"cat": "weapon",
+"id": 13030300
+},
+"13030400": {
+"name": "*",
+"cat": "weapon",
+"id": 13030400
+},
+"13030500": {
+"name": "*",
+"cat": "weapon",
+"id": 13030500
+},
+"13030600": {
+"name": "*",
+"cat": "weapon",
+"id": 13030600
+},
+"13030700": {
+"name": "*",
+"cat": "weapon",
+"id": 13030700
+},
+"13030800": {
+"name": "*",
+"cat": "weapon",
+"id": 13030800
+},
+"13030900": {
+"name": "*",
+"cat": "weapon",
+"id": 13030900
+},
+"13031000": {
+"name": "*",
+"cat": "weapon",
+"id": 13031000
+},
+"13090000": {
+"name": "*",
+"cat": "weapon",
+"id": 13090000
+},
+"14000000": {
+"name": "Hunter Pistol",
+"cat": "weapon",
+"id": 14000000
+},
+"14000100": {
+"name": "Hunter Pistol +1",
+"cat": "weapon",
+"id": 14000100
+},
+"14000200": {
+"name": "Hunter Pistol +2",
+"cat": "weapon",
+"id": 14000200
+},
+"14000300": {
+"name": "Hunter Pistol +3",
+"cat": "weapon",
+"id": 14000300
+},
+"14000400": {
+"name": "Hunter Pistol +4",
+"cat": "weapon",
+"id": 14000400
+},
+"14000500": {
+"name": "Hunter Pistol +5",
+"cat": "weapon",
+"id": 14000500
+},
+"14000600": {
+"name": "Hunter Pistol +6",
+"cat": "weapon",
+"id": 14000600
+},
+"14000700": {
+"name": "Hunter Pistol +7",
+"cat": "weapon",
+"id": 14000700
+},
+"14000800": {
+"name": "Hunter Pistol +8",
+"cat": "weapon",
+"id": 14000800
+},
+"14000900": {
+"name": "Hunter Pistol +9",
+"cat": "weapon",
+"id": 14000900
+},
+"14001000": {
+"name": "Hunter Pistol +10",
+"cat": "weapon",
+"id": 14001000
+},
+"14090000": {
+"name": "*",
+"cat": "weapon",
+"id": 14090000
+},
+"14090100": {
+"name": "*",
+"cat": "weapon",
+"id": 14090100
+},
+"14100000": {
+"name": "Evelyn",
+"cat": "weapon",
+"id": 14100000
+},
+"14100100": {
+"name": "Evelyn +1",
+"cat": "weapon",
+"id": 14100100
+},
+"14100200": {
+"name": "Evelyn +2",
+"cat": "weapon",
+"id": 14100200
+},
+"14100300": {
+"name": "Evelyn +3",
+"cat": "weapon",
+"id": 14100300
+},
+"14100400": {
+"name": "Evelyn +4",
+"cat": "weapon",
+"id": 14100400
+},
+"14100500": {
+"name": "Evelyn +5",
+"cat": "weapon",
+"id": 14100500
+},
+"14100600": {
+"name": "Evelyn +6",
+"cat": "weapon",
+"id": 14100600
+},
+"14100700": {
+"name": "Evelyn +7",
+"cat": "weapon",
+"id": 14100700
+},
+"14100800": {
+"name": "Evelyn +8",
+"cat": "weapon",
+"id": 14100800
+},
+"14100900": {
+"name": "Evelyn +9",
+"cat": "weapon",
+"id": 14100900
+},
+"14101000": {
+"name": "Evelyn +10",
+"cat": "weapon",
+"id": 14101000
+},
+"14190000": {
+"name": "*",
+"cat": "weapon",
+"id": 14190000
+},
+"14200000": {
+"name": "Repeating Pistol",
+"cat": "weapon",
+"id": 14200000
+},
+"14200100": {
+"name": "Repeating Pistol +1",
+"cat": "weapon",
+"id": 14200100
+},
+"14200200": {
+"name": "Repeating Pistol +2",
+"cat": "weapon",
+"id": 14200200
+},
+"14200300": {
+"name": "Repeating Pistol +3",
+"cat": "weapon",
+"id": 14200300
+},
+"14200400": {
+"name": "Repeating Pistol +4",
+"cat": "weapon",
+"id": 14200400
+},
+"14200500": {
+"name": "Repeating Pistol +5",
+"cat": "weapon",
+"id": 14200500
+},
+"14200600": {
+"name": "Repeating Pistol +6",
+"cat": "weapon",
+"id": 14200600
+},
+"14200700": {
+"name": "Repeating Pistol +7",
+"cat": "weapon",
+"id": 14200700
+},
+"14200800": {
+"name": "Repeating Pistol +8",
+"cat": "weapon",
+"id": 14200800
+},
+"14200900": {
+"name": "Repeating Pistol +9",
+"cat": "weapon",
+"id": 14200900
+},
+"14201000": {
+"name": "Repeating Pistol +10",
+"cat": "weapon",
+"id": 14201000
+},
+"14290000": {
+"name": "*",
+"cat": "weapon",
+"id": 14290000
+},
+"15000000": {
+"name": "Cannon",
+"cat": "weapon",
+"id": 15000000
+},
+"15000100": {
+"name": "Cannon +1",
+"cat": "weapon",
+"id": 15000100
+},
+"15000200": {
+"name": "Cannon +2",
+"cat": "weapon",
+"id": 15000200
+},
+"15000300": {
+"name": "Cannon +3",
+"cat": "weapon",
+"id": 15000300
+},
+"15000400": {
+"name": "Cannon +4",
+"cat": "weapon",
+"id": 15000400
+},
+"15000500": {
+"name": "Cannon +5",
+"cat": "weapon",
+"id": 15000500
+},
+"15000600": {
+"name": "Cannon +6",
+"cat": "weapon",
+"id": 15000600
+},
+"15000700": {
+"name": "Cannon +7",
+"cat": "weapon",
+"id": 15000700
+},
+"15000800": {
+"name": "Cannon +8",
+"cat": "weapon",
+"id": 15000800
+},
+"15000900": {
+"name": "Cannon +9",
+"cat": "weapon",
+"id": 15000900
+},
+"15001000": {
+"name": "Cannon +10",
+"cat": "weapon",
+"id": 15001000
+},
+"15090000": {
+"name": "*",
+"cat": "weapon",
+"id": 15090000
+},
+"18000000": {
+"name": "Rosmarinus",
+"cat": "weapon",
+"id": 18000000
+},
+"18000100": {
+"name": "Rosmarinus +1",
+"cat": "weapon",
+"id": 18000100
+},
+"18000200": {
+"name": "Rosmarinus +2",
+"cat": "weapon",
+"id": 18000200
+},
+"18000300": {
+"name": "Rosmarinus +3",
+"cat": "weapon",
+"id": 18000300
+},
+"18000400": {
+"name": "Rosmarinus +4",
+"cat": "weapon",
+"id": 18000400
+},
+"18000500": {
+"name": "Rosmarinus +5",
+"cat": "weapon",
+"id": 18000500
+},
+"18000600": {
+"name": "Rosmarinus +6",
+"cat": "weapon",
+"id": 18000600
+},
+"18000700": {
+"name": "Rosmarinus +7",
+"cat": "weapon",
+"id": 18000700
+},
+"18000800": {
+"name": "Rosmarinus +8",
+"cat": "weapon",
+"id": 18000800
+},
+"18000900": {
+"name": "Rosmarinus +9",
+"cat": "weapon",
+"id": 18000900
+},
+"18001000": {
+"name": "Rosmarinus +10",
+"cat": "weapon",
+"id": 18001000
+},
+"18090000": {
+"name": "*",
+"cat": "weapon",
+"id": 18090000
+},
+"18100000": {
+"name": "Flamesprayer",
+"cat": "weapon",
+"id": 18100000
+},
+"18100100": {
+"name": "Flamesprayer +1",
+"cat": "weapon",
+"id": 18100100
+},
+"18100200": {
+"name": "Flamesprayer +2",
+"cat": "weapon",
+"id": 18100200
+},
+"18100300": {
+"name": "Flamesprayer +3",
+"cat": "weapon",
+"id": 18100300
+},
+"18100400": {
+"name": "Flamesprayer +4",
+"cat": "weapon",
+"id": 18100400
+},
+"18100500": {
+"name": "Flamesprayer +5",
+"cat": "weapon",
+"id": 18100500
+},
+"18100600": {
+"name": "Flamesprayer +6",
+"cat": "weapon",
+"id": 18100600
+},
+"18100700": {
+"name": "Flamesprayer +7",
+"cat": "weapon",
+"id": 18100700
+},
+"18100800": {
+"name": "Flamesprayer +8",
+"cat": "weapon",
+"id": 18100800
+},
+"18100900": {
+"name": "Flamesprayer +9",
+"cat": "weapon",
+"id": 18100900
+},
+"18101000": {
+"name": "Flamesprayer +10",
+"cat": "weapon",
+"id": 18101000
+},
+"18190000": {
+"name": "*",
+"cat": "weapon",
+"id": 18190000
+},
+"19000000": {
+"name": "Wooden Shield",
+"cat": "weapon",
+"id": 19000000
+},
+"19000100": {
+"name": "Wooden Shield +1",
+"cat": "weapon",
+"id": 19000100
+},
+"19000200": {
+"name": "Wooden Shield +2",
+"cat": "weapon",
+"id": 19000200
+},
+"19000300": {
+"name": "Wooden Shield +3",
+"cat": "weapon",
+"id": 19000300
+},
+"19000400": {
+"name": "Wooden Shield +4",
+"cat": "weapon",
+"id": 19000400
+},
+"19000500": {
+"name": "Wooden Shield +5",
+"cat": "weapon",
+"id": 19000500
+},
+"19000600": {
+"name": "Wooden Shield +6",
+"cat": "weapon",
+"id": 19000600
+},
+"19000700": {
+"name": "Wooden Shield +7",
+"cat": "weapon",
+"id": 19000700
+},
+"19000800": {
+"name": "Wooden Shield +8",
+"cat": "weapon",
+"id": 19000800
+},
+"19000900": {
+"name": "Wooden Shield +9",
+"cat": "weapon",
+"id": 19000900
+},
+"19001000": {
+"name": "Wooden Shield +10",
+"cat": "weapon",
+"id": 19001000
+},
+"19090000": {
+"name": "*",
+"cat": "weapon",
+"id": 19090000
+},
+"19100000": {
+"name": "Loch Shield",
+"cat": "weapon",
+"id": 19100000
+},
+"19100100": {
+"name": "Loch Shield +1",
+"cat": "weapon",
+"id": 19100100
+},
+"19100200": {
+"name": "Loch Shield +2",
+"cat": "weapon",
+"id": 19100200
+},
+"19100300": {
+"name": "Loch Shield +3",
+"cat": "weapon",
+"id": 19100300
+},
+"19100400": {
+"name": "Loch Shield +4",
+"cat": "weapon",
+"id": 19100400
+},
+"19100500": {
+"name": "Loch Shield +5",
+"cat": "weapon",
+"id": 19100500
+},
+"19100600": {
+"name": "Loch Shield +6",
+"cat": "weapon",
+"id": 19100600
+},
+"19100700": {
+"name": "Loch Shield +7",
+"cat": "weapon",
+"id": 19100700
+},
+"19100800": {
+"name": "Loch Shield +8",
+"cat": "weapon",
+"id": 19100800
+},
+"19100900": {
+"name": "Loch Shield +9",
+"cat": "weapon",
+"id": 19100900
+},
+"19101000": {
+"name": "Loch Shield +10",
+"cat": "weapon",
+"id": 19101000
+},
+"20000000": {
+"name": "Hunter's Torch",
+"cat": "weapon",
+"id": 20000000
+},
+"20000100": {
+"name": "Hunter's Torch +1",
+"cat": "weapon",
+"id": 20000100
+},
+"20000200": {
+"name": "Hunter's Torch +2",
+"cat": "weapon",
+"id": 20000200
+},
+"20000300": {
+"name": "Hunter's Torch +3",
+"cat": "weapon",
+"id": 20000300
+},
+"20000400": {
+"name": "Hunter's Torch +4",
+"cat": "weapon",
+"id": 20000400
+},
+"20000500": {
+"name": "Hunter's Torch +5",
+"cat": "weapon",
+"id": 20000500
+},
+"20000600": {
+"name": "Hunter's Torch +6",
+"cat": "weapon",
+"id": 20000600
+},
+"20000700": {
+"name": "Hunter's Torch +7",
+"cat": "weapon",
+"id": 20000700
+},
+"20000800": {
+"name": "Hunter's Torch +8",
+"cat": "weapon",
+"id": 20000800
+},
+"20000900": {
+"name": "Hunter's Torch +9",
+"cat": "weapon",
+"id": 20000900
+},
+"20001000": {
+"name": "Hunter's Torch +10",
+"cat": "weapon",
+"id": 20001000
+},
+"20090000": {
+"name": "*",
+"cat": "weapon",
+"id": 20090000
+},
+"20090100": {
+"name": "*",
+"cat": "weapon",
+"id": 20090100
+},
+"20100000": {
+"name": "Torch",
+"cat": "weapon",
+"id": 20100000
+},
+"20100100": {
+"name": "Torch +1",
+"cat": "weapon",
+"id": 20100100
+},
+"20100200": {
+"name": "Torch +2",
+"cat": "weapon",
+"id": 20100200
+},
+"20100300": {
+"name": "Torch +3",
+"cat": "weapon",
+"id": 20100300
+},
+"20100400": {
+"name": "Torch +4",
+"cat": "weapon",
+"id": 20100400
+},
+"20100500": {
+"name": "Torch +5",
+"cat": "weapon",
+"id": 20100500
+},
+"20100600": {
+"name": "Torch +6",
+"cat": "weapon",
+"id": 20100600
+},
+"20100700": {
+"name": "Torch +7",
+"cat": "weapon",
+"id": 20100700
+},
+"20100800": {
+"name": "Torch +8",
+"cat": "weapon",
+"id": 20100800
+},
+"20100900": {
+"name": "Torch +9",
+"cat": "weapon",
+"id": 20100900
+},
+"20101000": {
+"name": "Torch +10",
+"cat": "weapon",
+"id": 20101000
+},
+"22000000": {
+"name": "Threaded Cane",
+"cat": "weapon",
+"id": 22000000
+},
+"22000100": {
+"name": "Threaded Cane +1",
+"cat": "weapon",
+"id": 22000100
+},
+"22000200": {
+"name": "Threaded Cane +2",
+"cat": "weapon",
+"id": 22000200
+},
+"22000300": {
+"name": "Threaded Cane +3",
+"cat": "weapon",
+"id": 22000300
+},
+"22000400": {
+"name": "Threaded Cane +4",
+"cat": "weapon",
+"id": 22000400
+},
+"22000500": {
+"name": "Threaded Cane +5",
+"cat": "weapon",
+"id": 22000500
+},
+"22000600": {
+"name": "Threaded Cane +6",
+"cat": "weapon",
+"id": 22000600
+},
+"22000700": {
+"name": "Threaded Cane +7",
+"cat": "weapon",
+"id": 22000700
+},
+"22000800": {
+"name": "Threaded Cane +8",
+"cat": "weapon",
+"id": 22000800
+},
+"22000900": {
+"name": "Threaded Cane +9",
+"cat": "weapon",
+"id": 22000900
+},
+"22001000": {
+"name": "Threaded Cane +10",
+"cat": "weapon",
+"id": 22001000
+},
+"22010000": {
+"name": "Uncanny Threaded Cane",
+"cat": "weapon",
+"id": 22010000
+},
+"22010100": {
+"name": "Uncanny Threaded Cane +1",
+"cat": "weapon",
+"id": 22010100
+},
+"22010200": {
+"name": "Uncanny Threaded Cane +2",
+"cat": "weapon",
+"id": 22010200
+},
+"22010300": {
+"name": "Uncanny Threaded Cane +3",
+"cat": "weapon",
+"id": 22010300
+},
+"22010400": {
+"name": "Uncanny Threaded Cane +4",
+"cat": "weapon",
+"id": 22010400
+},
+"22010500": {
+"name": "Uncanny Threaded Cane +5",
+"cat": "weapon",
+"id": 22010500
+},
+"22010600": {
+"name": "Uncanny Threaded Cane +6",
+"cat": "weapon",
+"id": 22010600
+},
+"22010700": {
+"name": "Uncanny Threaded Cane +7",
+"cat": "weapon",
+"id": 22010700
+},
+"22010800": {
+"name": "Uncanny Threaded Cane +8",
+"cat": "weapon",
+"id": 22010800
+},
+"22010900": {
+"name": "Uncanny Threaded Cane +9",
+"cat": "weapon",
+"id": 22010900
+},
+"22011000": {
+"name": "Uncanny Threaded Cane +10",
+"cat": "weapon",
+"id": 22011000
+},
+"22020000": {
+"name": "Lost Threaded Cane",
+"cat": "weapon",
+"id": 22020000
+},
+"22020100": {
+"name": "Lost Threaded Cane +1",
+"cat": "weapon",
+"id": 22020100
+},
+"22020200": {
+"name": "Lost Threaded Cane +2",
+"cat": "weapon",
+"id": 22020200
+},
+"22020300": {
+"name": "Lost Threaded Cane +3",
+"cat": "weapon",
+"id": 22020300
+},
+"22020400": {
+"name": "Lost Threaded Cane +4",
+"cat": "weapon",
+"id": 22020400
+},
+"22020500": {
+"name": "Lost Threaded Cane +5",
+"cat": "weapon",
+"id": 22020500
+},
+"22020600": {
+"name": "Lost Threaded Cane +6",
+"cat": "weapon",
+"id": 22020600
+},
+"22020700": {
+"name": "Lost Threaded Cane +7",
+"cat": "weapon",
+"id": 22020700
+},
+"22020800": {
+"name": "Lost Threaded Cane +8",
+"cat": "weapon",
+"id": 22020800
+},
+"22020900": {
+"name": "Lost Threaded Cane +9",
+"cat": "weapon",
+"id": 22020900
+},
+"22021000": {
+"name": "Lost Threaded Cane +10",
+"cat": "weapon",
+"id": 22021000
+},
+"22030000": {
+"name": "*",
+"cat": "weapon",
+"id": 22030000
+},
+"22030100": {
+"name": "*",
+"cat": "weapon",
+"id": 22030100
+},
+"22030200": {
+"name": "*",
+"cat": "weapon",
+"id": 22030200
+},
+"22030300": {
+"name": "*",
+"cat": "weapon",
+"id": 22030300
+},
+"22030400": {
+"name": "*",
+"cat": "weapon",
+"id": 22030400
+},
+"22030500": {
+"name": "*",
+"cat": "weapon",
+"id": 22030500
+},
+"22030600": {
+"name": "*",
+"cat": "weapon",
+"id": 22030600
+},
+"22030700": {
+"name": "*",
+"cat": "weapon",
+"id": 22030700
+},
+"22030800": {
+"name": "*",
+"cat": "weapon",
+"id": 22030800
+},
+"22030900": {
+"name": "*",
+"cat": "weapon",
+"id": 22030900
+},
+"22031000": {
+"name": "*",
+"cat": "weapon",
+"id": 22031000
+},
+"22090000": {
+"name": "*",
+"cat": "weapon",
+"id": 22090000
+},
+"23000000": {
+"name": "Beasthunter Saif",
+"cat": "weapon",
+"id": 23000000
+},
+"23000100": {
+"name": "Beasthunter Saif +1",
+"cat": "weapon",
+"id": 23000100
+},
+"23000200": {
+"name": "Beasthunter Saif +2",
+"cat": "weapon",
+"id": 23000200
+},
+"23000300": {
+"name": "Beasthunter Saif +3",
+"cat": "weapon",
+"id": 23000300
+},
+"23000400": {
+"name": "Beasthunter Saif +4",
+"cat": "weapon",
+"id": 23000400
+},
+"23000500": {
+"name": "Beasthunter Saif +5",
+"cat": "weapon",
+"id": 23000500
+},
+"23000600": {
+"name": "Beasthunter Saif +6",
+"cat": "weapon",
+"id": 23000600
+},
+"23000700": {
+"name": "Beasthunter Saif +7",
+"cat": "weapon",
+"id": 23000700
+},
+"23000800": {
+"name": "Beasthunter Saif +8",
+"cat": "weapon",
+"id": 23000800
+},
+"23000900": {
+"name": "Beasthunter Saif +9",
+"cat": "weapon",
+"id": 23000900
+},
+"23001000": {
+"name": "Beasthunter Saif +10",
+"cat": "weapon",
+"id": 23001000
+},
+"23010000": {
+"name": "Uncanny Beasthunter Saif",
+"cat": "weapon",
+"id": 23010000
+},
+"23010100": {
+"name": "Uncanny Beasthunter Saif +1",
+"cat": "weapon",
+"id": 23010100
+},
+"23010200": {
+"name": "Uncanny Beasthunter Saif +2",
+"cat": "weapon",
+"id": 23010200
+},
+"23010300": {
+"name": "Uncanny Beasthunter Saif +3",
+"cat": "weapon",
+"id": 23010300
+},
+"23010400": {
+"name": "Uncanny Beasthunter Saif +4",
+"cat": "weapon",
+"id": 23010400
+},
+"23010500": {
+"name": "Uncanny Beasthunter Saif +5",
+"cat": "weapon",
+"id": 23010500
+},
+"23010600": {
+"name": "Uncanny Beasthunter Saif +6",
+"cat": "weapon",
+"id": 23010600
+},
+"23010700": {
+"name": "Uncanny Beasthunter Saif +7",
+"cat": "weapon",
+"id": 23010700
+},
+"23010800": {
+"name": "Uncanny Beasthunter Saif +8",
+"cat": "weapon",
+"id": 23010800
+},
+"23010900": {
+"name": "Uncanny Beasthunter Saif +9",
+"cat": "weapon",
+"id": 23010900
+},
+"23011000": {
+"name": "Uncanny Beasthunter Saif +10",
+"cat": "weapon",
+"id": 23011000
+},
+"23020000": {
+"name": "Lost Beasthunter Saif",
+"cat": "weapon",
+"id": 23020000
+},
+"23020100": {
+"name": "Lost Beasthunter Saif +1",
+"cat": "weapon",
+"id": 23020100
+},
+"23020200": {
+"name": "Lost Beasthunter Saif +2",
+"cat": "weapon",
+"id": 23020200
+},
+"23020300": {
+"name": "Lost Beasthunter Saif +3",
+"cat": "weapon",
+"id": 23020300
+},
+"23020400": {
+"name": "Lost Beasthunter Saif +4",
+"cat": "weapon",
+"id": 23020400
+},
+"23020500": {
+"name": "Lost Beasthunter Saif +5",
+"cat": "weapon",
+"id": 23020500
+},
+"23020600": {
+"name": "Lost Beasthunter Saif +6",
+"cat": "weapon",
+"id": 23020600
+},
+"23020700": {
+"name": "Lost Beasthunter Saif +7",
+"cat": "weapon",
+"id": 23020700
+},
+"23020800": {
+"name": "Lost Beasthunter Saif +8",
+"cat": "weapon",
+"id": 23020800
+},
+"23020900": {
+"name": "Lost Beasthunter Saif +9",
+"cat": "weapon",
+"id": 23020900
+},
+"23021000": {
+"name": "Lost Beasthunter Saif +10",
+"cat": "weapon",
+"id": 23021000
+},
+"24000000": {
+"name": "Beast Cutter",
+"cat": "weapon",
+"id": 24000000
+},
+"24000100": {
+"name": "Beast Cutter +1",
+"cat": "weapon",
+"id": 24000100
+},
+"24000200": {
+"name": "Beast Cutter +2",
+"cat": "weapon",
+"id": 24000200
+},
+"24000300": {
+"name": "Beast Cutter +3",
+"cat": "weapon",
+"id": 24000300
+},
+"24000400": {
+"name": "Beast Cutter +4",
+"cat": "weapon",
+"id": 24000400
+},
+"24000500": {
+"name": "Beast Cutter +5",
+"cat": "weapon",
+"id": 24000500
+},
+"24000600": {
+"name": "Beast Cutter +6",
+"cat": "weapon",
+"id": 24000600
+},
+"24000700": {
+"name": "Beast Cutter +7",
+"cat": "weapon",
+"id": 24000700
+},
+"24000800": {
+"name": "Beast Cutter +8",
+"cat": "weapon",
+"id": 24000800
+},
+"24000900": {
+"name": "Beast Cutter +9",
+"cat": "weapon",
+"id": 24000900
+},
+"24001000": {
+"name": "Beast Cutter +10",
+"cat": "weapon",
+"id": 24001000
+},
+"24010000": {
+"name": "Uncanny Beast Cutter",
+"cat": "weapon",
+"id": 24010000
+},
+"24010100": {
+"name": "Uncanny Beast Cutter +1",
+"cat": "weapon",
+"id": 24010100
+},
+"24010200": {
+"name": "Uncanny Beast Cutter +2",
+"cat": "weapon",
+"id": 24010200
+},
+"24010300": {
+"name": "Uncanny Beast Cutter +3",
+"cat": "weapon",
+"id": 24010300
+},
+"24010400": {
+"name": "Uncanny Beast Cutter +4",
+"cat": "weapon",
+"id": 24010400
+},
+"24010500": {
+"name": "Uncanny Beast Cutter +5",
+"cat": "weapon",
+"id": 24010500
+},
+"24010600": {
+"name": "Uncanny Beast Cutter +6",
+"cat": "weapon",
+"id": 24010600
+},
+"24010700": {
+"name": "Uncanny Beast Cutter +7",
+"cat": "weapon",
+"id": 24010700
+},
+"24010800": {
+"name": "Uncanny Beast Cutter +8",
+"cat": "weapon",
+"id": 24010800
+},
+"24010900": {
+"name": "Uncanny Beast Cutter +9",
+"cat": "weapon",
+"id": 24010900
+},
+"24011000": {
+"name": "Uncanny Beast Cutter +10",
+"cat": "weapon",
+"id": 24011000
+},
+"24020000": {
+"name": "Lost Beast Cutter",
+"cat": "weapon",
+"id": 24020000
+},
+"24020100": {
+"name": "Lost Beast Cutter +1",
+"cat": "weapon",
+"id": 24020100
+},
+"24020200": {
+"name": "Lost Beast Cutter +2",
+"cat": "weapon",
+"id": 24020200
+},
+"24020300": {
+"name": "Lost Beast Cutter +3",
+"cat": "weapon",
+"id": 24020300
+},
+"24020400": {
+"name": "Lost Beast Cutter +4",
+"cat": "weapon",
+"id": 24020400
+},
+"24020500": {
+"name": "Lost Beast Cutter +5",
+"cat": "weapon",
+"id": 24020500
+},
+"24020600": {
+"name": "Lost Beast Cutter +6",
+"cat": "weapon",
+"id": 24020600
+},
+"24020700": {
+"name": "Lost Beast Cutter +7",
+"cat": "weapon",
+"id": 24020700
+},
+"24020800": {
+"name": "Lost Beast Cutter +8",
+"cat": "weapon",
+"id": 24020800
+},
+"24020900": {
+"name": "Lost Beast Cutter +9",
+"cat": "weapon",
+"id": 24020900
+},
+"24021000": {
+"name": "Lost Beast Cutter +10",
+"cat": "weapon",
+"id": 24021000
+},
+"25000000": {
+"name": "Amygdalan Arm",
+"cat": "weapon",
+"id": 25000000
+},
+"25000100": {
+"name": "Amygdalan Arm +1",
+"cat": "weapon",
+"id": 25000100
+},
+"25000200": {
+"name": "Amygdalan Arm +2",
+"cat": "weapon",
+"id": 25000200
+},
+"25000300": {
+"name": "Amygdalan Arm +3",
+"cat": "weapon",
+"id": 25000300
+},
+"25000400": {
+"name": "Amygdalan Arm +4",
+"cat": "weapon",
+"id": 25000400
+},
+"25000500": {
+"name": "Amygdalan Arm +5",
+"cat": "weapon",
+"id": 25000500
+},
+"25000600": {
+"name": "Amygdalan Arm +6",
+"cat": "weapon",
+"id": 25000600
+},
+"25000700": {
+"name": "Amygdalan Arm +7",
+"cat": "weapon",
+"id": 25000700
+},
+"25000800": {
+"name": "Amygdalan Arm +8",
+"cat": "weapon",
+"id": 25000800
+},
+"25000900": {
+"name": "Amygdalan Arm +9",
+"cat": "weapon",
+"id": 25000900
+},
+"25001000": {
+"name": "Amygdalan Arm +10",
+"cat": "weapon",
+"id": 25001000
+},
+"25010000": {
+"name": "Uncanny Amygdalan Arm",
+"cat": "weapon",
+"id": 25010000
+},
+"25010100": {
+"name": "Uncanny Amygdalan Arm +1",
+"cat": "weapon",
+"id": 25010100
+},
+"25010200": {
+"name": "Uncanny Amygdalan Arm +2",
+"cat": "weapon",
+"id": 25010200
+},
+"25010300": {
+"name": "Uncanny Amygdalan Arm +3",
+"cat": "weapon",
+"id": 25010300
+},
+"25010400": {
+"name": "Uncanny Amygdalan Arm +4",
+"cat": "weapon",
+"id": 25010400
+},
+"25010500": {
+"name": "Uncanny Amygdalan Arm +5",
+"cat": "weapon",
+"id": 25010500
+},
+"25010600": {
+"name": "Uncanny Amygdalan Arm +6",
+"cat": "weapon",
+"id": 25010600
+},
+"25010700": {
+"name": "Uncanny Amygdalan Arm +7",
+"cat": "weapon",
+"id": 25010700
+},
+"25010800": {
+"name": "Uncanny Amygdalan Arm +8",
+"cat": "weapon",
+"id": 25010800
+},
+"25010900": {
+"name": "Uncanny Amygdalan Arm +9",
+"cat": "weapon",
+"id": 25010900
+},
+"25011000": {
+"name": "Uncanny Amygdalan Arm +10",
+"cat": "weapon",
+"id": 25011000
+},
+"25020000": {
+"name": "Lost Amygdalan Arm",
+"cat": "weapon",
+"id": 25020000
+},
+"25020100": {
+"name": "Lost Amygdalan Arm +1",
+"cat": "weapon",
+"id": 25020100
+},
+"25020200": {
+"name": "Lost Amygdalan Arm +2",
+"cat": "weapon",
+"id": 25020200
+},
+"25020300": {
+"name": "Lost Amygdalan Arm +3",
+"cat": "weapon",
+"id": 25020300
+},
+"25020400": {
+"name": "Lost Amygdalan Arm +4",
+"cat": "weapon",
+"id": 25020400
+},
+"25020500": {
+"name": "Lost Amygdalan Arm +5",
+"cat": "weapon",
+"id": 25020500
+},
+"25020600": {
+"name": "Lost Amygdalan Arm +6",
+"cat": "weapon",
+"id": 25020600
+},
+"25020700": {
+"name": "Lost Amygdalan Arm +7",
+"cat": "weapon",
+"id": 25020700
+},
+"25020800": {
+"name": "Lost Amygdalan Arm +8",
+"cat": "weapon",
+"id": 25020800
+},
+"25020900": {
+"name": "Lost Amygdalan Arm +9",
+"cat": "weapon",
+"id": 25020900
+},
+"25021000": {
+"name": "Lost Amygdalan Arm +10",
+"cat": "weapon",
+"id": 25021000
+},
+"26000000": {
+"name": "Holy Moonlight Sword",
+"cat": "weapon",
+"id": 26000000
+},
+"26000100": {
+"name": "Holy Moonlight Sword +1",
+"cat": "weapon",
+"id": 26000100
+},
+"26000200": {
+"name": "Holy Moonlight Sword +2",
+"cat": "weapon",
+"id": 26000200
+},
+"26000300": {
+"name": "Holy Moonlight Sword +3",
+"cat": "weapon",
+"id": 26000300
+},
+"26000400": {
+"name": "Holy Moonlight Sword +4",
+"cat": "weapon",
+"id": 26000400
+},
+"26000500": {
+"name": "Holy Moonlight Sword +5",
+"cat": "weapon",
+"id": 26000500
+},
+"26000600": {
+"name": "Holy Moonlight Sword +6",
+"cat": "weapon",
+"id": 26000600
+},
+"26000700": {
+"name": "Holy Moonlight Sword +7",
+"cat": "weapon",
+"id": 26000700
+},
+"26000800": {
+"name": "Holy Moonlight Sword +8",
+"cat": "weapon",
+"id": 26000800
+},
+"26000900": {
+"name": "Holy Moonlight Sword +9",
+"cat": "weapon",
+"id": 26000900
+},
+"26001000": {
+"name": "Holy Moonlight Sword +10",
+"cat": "weapon",
+"id": 26001000
+},
+"26010000": {
+"name": "Uncanny Holy Moonlight Sword",
+"cat": "weapon",
+"id": 26010000
+},
+"26010100": {
+"name": "Uncanny Holy Moonlight Sword +1",
+"cat": "weapon",
+"id": 26010100
+},
+"26010200": {
+"name": "Uncanny Holy Moonlight Sword +2",
+"cat": "weapon",
+"id": 26010200
+},
+"26010300": {
+"name": "Uncanny Holy Moonlight Sword +3",
+"cat": "weapon",
+"id": 26010300
+},
+"26010400": {
+"name": "Uncanny Holy Moonlight Sword +4",
+"cat": "weapon",
+"id": 26010400
+},
+"26010500": {
+"name": "Uncanny Holy Moonlight Sword +5",
+"cat": "weapon",
+"id": 26010500
+},
+"26010600": {
+"name": "Uncanny Holy Moonlight Sword +6",
+"cat": "weapon",
+"id": 26010600
+},
+"26010700": {
+"name": "Uncanny Holy Moonlight Sword +7",
+"cat": "weapon",
+"id": 26010700
+},
+"26010800": {
+"name": "Uncanny Holy Moonlight Sword +8",
+"cat": "weapon",
+"id": 26010800
+},
+"26010900": {
+"name": "Uncanny Holy Moonlight Sword +9",
+"cat": "weapon",
+"id": 26010900
+},
+"26011000": {
+"name": "Uncanny Holy Moonlight Sword +10",
+"cat": "weapon",
+"id": 26011000
+},
+"26020000": {
+"name": "Lost Holy Moonlight Sword",
+"cat": "weapon",
+"id": 26020000
+},
+"26020100": {
+"name": "Lost Holy Moonlight Sword +1",
+"cat": "weapon",
+"id": 26020100
+},
+"26020200": {
+"name": "Lost Holy Moonlight Sword +2",
+"cat": "weapon",
+"id": 26020200
+},
+"26020300": {
+"name": "Lost Holy Moonlight Sword +3",
+"cat": "weapon",
+"id": 26020300
+},
+"26020400": {
+"name": "Lost Holy Moonlight Sword +4",
+"cat": "weapon",
+"id": 26020400
+},
+"26020500": {
+"name": "Lost Holy Moonlight Sword +5",
+"cat": "weapon",
+"id": 26020500
+},
+"26020600": {
+"name": "Lost Holy Moonlight Sword +6",
+"cat": "weapon",
+"id": 26020600
+},
+"26020700": {
+"name": "Lost Holy Moonlight Sword +7",
+"cat": "weapon",
+"id": 26020700
+},
+"26020800": {
+"name": "Lost Holy Moonlight Sword +8",
+"cat": "weapon",
+"id": 26020800
+},
+"26020900": {
+"name": "Lost Holy Moonlight Sword +9",
+"cat": "weapon",
+"id": 26020900
+},
+"26021000": {
+"name": "Lost Holy Moonlight Sword +10",
+"cat": "weapon",
+"id": 26021000
+},
+"27000000": {
+"name": "Rakuyo",
+"cat": "weapon",
+"id": 27000000
+},
+"27000100": {
+"name": "Rakuyo +1",
+"cat": "weapon",
+"id": 27000100
+},
+"27000200": {
+"name": "Rakuyo +2",
+"cat": "weapon",
+"id": 27000200
+},
+"27000300": {
+"name": "Rakuyo +3",
+"cat": "weapon",
+"id": 27000300
+},
+"27000400": {
+"name": "Rakuyo +4",
+"cat": "weapon",
+"id": 27000400
+},
+"27000500": {
+"name": "Rakuyo +5",
+"cat": "weapon",
+"id": 27000500
+},
+"27000600": {
+"name": "Rakuyo +6",
+"cat": "weapon",
+"id": 27000600
+},
+"27000700": {
+"name": "Rakuyo +7",
+"cat": "weapon",
+"id": 27000700
+},
+"27000800": {
+"name": "Rakuyo +8",
+"cat": "weapon",
+"id": 27000800
+},
+"27000900": {
+"name": "Rakuyo +9",
+"cat": "weapon",
+"id": 27000900
+},
+"27001000": {
+"name": "Rakuyo +10",
+"cat": "weapon",
+"id": 27001000
+},
+"27010000": {
+"name": "Uncanny Rakuyo",
+"cat": "weapon",
+"id": 27010000
+},
+"27010100": {
+"name": "Uncanny Rakuyo +1",
+"cat": "weapon",
+"id": 27010100
+},
+"27010200": {
+"name": "Uncanny Rakuyo +2",
+"cat": "weapon",
+"id": 27010200
+},
+"27010300": {
+"name": "Uncanny Rakuyo +3",
+"cat": "weapon",
+"id": 27010300
+},
+"27010400": {
+"name": "Uncanny Rakuyo +4",
+"cat": "weapon",
+"id": 27010400
+},
+"27010500": {
+"name": "Uncanny Rakuyo +5",
+"cat": "weapon",
+"id": 27010500
+},
+"27010600": {
+"name": "Uncanny Rakuyo +6",
+"cat": "weapon",
+"id": 27010600
+},
+"27010700": {
+"name": "Uncanny Rakuyo +7",
+"cat": "weapon",
+"id": 27010700
+},
+"27010800": {
+"name": "Uncanny Rakuyo +8",
+"cat": "weapon",
+"id": 27010800
+},
+"27010900": {
+"name": "Uncanny Rakuyo +9",
+"cat": "weapon",
+"id": 27010900
+},
+"27011000": {
+"name": "Uncanny Rakuyo +10",
+"cat": "weapon",
+"id": 27011000
+},
+"27020000": {
+"name": "Lost Rakuyo",
+"cat": "weapon",
+"id": 27020000
+},
+"27020100": {
+"name": "Lost Rakuyo +1",
+"cat": "weapon",
+"id": 27020100
+},
+"27020200": {
+"name": "Lost Rakuyo +2",
+"cat": "weapon",
+"id": 27020200
+},
+"27020300": {
+"name": "Lost Rakuyo +3",
+"cat": "weapon",
+"id": 27020300
+},
+"27020400": {
+"name": "Lost Rakuyo +4",
+"cat": "weapon",
+"id": 27020400
+},
+"27020500": {
+"name": "Lost Rakuyo +5",
+"cat": "weapon",
+"id": 27020500
+},
+"27020600": {
+"name": "Lost Rakuyo +6",
+"cat": "weapon",
+"id": 27020600
+},
+"27020700": {
+"name": "Lost Rakuyo +7",
+"cat": "weapon",
+"id": 27020700
+},
+"27020800": {
+"name": "Lost Rakuyo +8",
+"cat": "weapon",
+"id": 27020800
+},
+"27020900": {
+"name": "Lost Rakuyo +9",
+"cat": "weapon",
+"id": 27020900
+},
+"27021000": {
+"name": "Lost Rakuyo +10",
+"cat": "weapon",
+"id": 27021000
+},
+"28000000": {
+"name": "Boom Hammer",
+"cat": "weapon",
+"id": 28000000
+},
+"28000100": {
+"name": "Boom Hammer +1",
+"cat": "weapon",
+"id": 28000100
+},
+"28000200": {
+"name": "Boom Hammer +2",
+"cat": "weapon",
+"id": 28000200
+},
+"28000300": {
+"name": "Boom Hammer +3",
+"cat": "weapon",
+"id": 28000300
+},
+"28000400": {
+"name": "Boom Hammer +4",
+"cat": "weapon",
+"id": 28000400
+},
+"28000500": {
+"name": "Boom Hammer +5",
+"cat": "weapon",
+"id": 28000500
+},
+"28000600": {
+"name": "Boom Hammer +6",
+"cat": "weapon",
+"id": 28000600
+},
+"28000700": {
+"name": "Boom Hammer +7",
+"cat": "weapon",
+"id": 28000700
+},
+"28000800": {
+"name": "Boom Hammer +8",
+"cat": "weapon",
+"id": 28000800
+},
+"28000900": {
+"name": "Boom Hammer +9",
+"cat": "weapon",
+"id": 28000900
+},
+"28001000": {
+"name": "Boom Hammer +10",
+"cat": "weapon",
+"id": 28001000
+},
+"28010000": {
+"name": "Uncanny Boom Hammer",
+"cat": "weapon",
+"id": 28010000
+},
+"28010100": {
+"name": "Uncanny Boom Hammer +1",
+"cat": "weapon",
+"id": 28010100
+},
+"28010200": {
+"name": "Uncanny Boom Hammer +2",
+"cat": "weapon",
+"id": 28010200
+},
+"28010300": {
+"name": "Uncanny Boom Hammer +3",
+"cat": "weapon",
+"id": 28010300
+},
+"28010400": {
+"name": "Uncanny Boom Hammer +4",
+"cat": "weapon",
+"id": 28010400
+},
+"28010500": {
+"name": "Uncanny Boom Hammer +5",
+"cat": "weapon",
+"id": 28010500
+},
+"28010600": {
+"name": "Uncanny Boom Hammer +6",
+"cat": "weapon",
+"id": 28010600
+},
+"28010700": {
+"name": "Uncanny Boom Hammer +7",
+"cat": "weapon",
+"id": 28010700
+},
+"28010800": {
+"name": "Uncanny Boom Hammer +8",
+"cat": "weapon",
+"id": 28010800
+},
+"28010900": {
+"name": "Uncanny Boom Hammer +9",
+"cat": "weapon",
+"id": 28010900
+},
+"28011000": {
+"name": "Uncanny Boom Hammer +10",
+"cat": "weapon",
+"id": 28011000
+},
+"28020000": {
+"name": "Lost Boom Hammer",
+"cat": "weapon",
+"id": 28020000
+},
+"28020100": {
+"name": "Lost Boom Hammer +1",
+"cat": "weapon",
+"id": 28020100
+},
+"28020200": {
+"name": "Lost Boom Hammer +2",
+"cat": "weapon",
+"id": 28020200
+},
+"28020300": {
+"name": "Lost Boom Hammer +3",
+"cat": "weapon",
+"id": 28020300
+},
+"28020400": {
+"name": "Lost Boom Hammer +4",
+"cat": "weapon",
+"id": 28020400
+},
+"28020500": {
+"name": "Lost Boom Hammer +5",
+"cat": "weapon",
+"id": 28020500
+},
+"28020600": {
+"name": "Lost Boom Hammer +6",
+"cat": "weapon",
+"id": 28020600
+},
+"28020700": {
+"name": "Lost Boom Hammer +7",
+"cat": "weapon",
+"id": 28020700
+},
+"28020800": {
+"name": "Lost Boom Hammer +8",
+"cat": "weapon",
+"id": 28020800
+},
+"28020900": {
+"name": "Lost Boom Hammer +9",
+"cat": "weapon",
+"id": 28020900
+},
+"28021000": {
+"name": "Lost Boom Hammer +10",
+"cat": "weapon",
+"id": 28021000
+},
+"29000000": {
+"name": "Bloodletter",
+"cat": "weapon",
+"id": 29000000
+},
+"29000100": {
+"name": "Bloodletter +1",
+"cat": "weapon",
+"id": 29000100
+},
+"29000200": {
+"name": "Bloodletter +2",
+"cat": "weapon",
+"id": 29000200
+},
+"29000300": {
+"name": "Bloodletter +3",
+"cat": "weapon",
+"id": 29000300
+},
+"29000400": {
+"name": "Bloodletter +4",
+"cat": "weapon",
+"id": 29000400
+},
+"29000500": {
+"name": "Bloodletter +5",
+"cat": "weapon",
+"id": 29000500
+},
+"29000600": {
+"name": "Bloodletter +6",
+"cat": "weapon",
+"id": 29000600
+},
+"29000700": {
+"name": "Bloodletter +7",
+"cat": "weapon",
+"id": 29000700
+},
+"29000800": {
+"name": "Bloodletter +8",
+"cat": "weapon",
+"id": 29000800
+},
+"29000900": {
+"name": "Bloodletter +9",
+"cat": "weapon",
+"id": 29000900
+},
+"29001000": {
+"name": "Bloodletter +10",
+"cat": "weapon",
+"id": 29001000
+},
+"29010000": {
+"name": "Uncanny Bloodletter",
+"cat": "weapon",
+"id": 29010000
+},
+"29010100": {
+"name": "Uncanny Bloodletter +1",
+"cat": "weapon",
+"id": 29010100
+},
+"29010200": {
+"name": "Uncanny Bloodletter +2",
+"cat": "weapon",
+"id": 29010200
+},
+"29010300": {
+"name": "Uncanny Bloodletter +3",
+"cat": "weapon",
+"id": 29010300
+},
+"29010400": {
+"name": "Uncanny Bloodletter +4",
+"cat": "weapon",
+"id": 29010400
+},
+"29010500": {
+"name": "Uncanny Bloodletter +5",
+"cat": "weapon",
+"id": 29010500
+},
+"29010600": {
+"name": "Uncanny Bloodletter +6",
+"cat": "weapon",
+"id": 29010600
+},
+"29010700": {
+"name": "Uncanny Bloodletter +7",
+"cat": "weapon",
+"id": 29010700
+},
+"29010800": {
+"name": "Uncanny Bloodletter +8",
+"cat": "weapon",
+"id": 29010800
+},
+"29010900": {
+"name": "Uncanny Bloodletter +9",
+"cat": "weapon",
+"id": 29010900
+},
+"29011000": {
+"name": "Uncanny Bloodletter +10",
+"cat": "weapon",
+"id": 29011000
+},
+"29020000": {
+"name": "Lost Bloodletter",
+"cat": "weapon",
+"id": 29020000
+},
+"29020100": {
+"name": "Lost Bloodletter +1",
+"cat": "weapon",
+"id": 29020100
+},
+"29020200": {
+"name": "Lost Bloodletter +2",
+"cat": "weapon",
+"id": 29020200
+},
+"29020300": {
+"name": "Lost Bloodletter +3",
+"cat": "weapon",
+"id": 29020300
+},
+"29020400": {
+"name": "Lost Bloodletter +4",
+"cat": "weapon",
+"id": 29020400
+},
+"29020500": {
+"name": "Lost Bloodletter +5",
+"cat": "weapon",
+"id": 29020500
+},
+"29020600": {
+"name": "Lost Bloodletter +6",
+"cat": "weapon",
+"id": 29020600
+},
+"29020700": {
+"name": "Lost Bloodletter +7",
+"cat": "weapon",
+"id": 29020700
+},
+"29020800": {
+"name": "Lost Bloodletter +8",
+"cat": "weapon",
+"id": 29020800
+},
+"29020900": {
+"name": "Lost Bloodletter +9",
+"cat": "weapon",
+"id": 29020900
+},
+"29021000": {
+"name": "Lost Bloodletter +10",
+"cat": "weapon",
+"id": 29021000
+},
+"30000000": {
+"name": "Church Pick",
+"cat": "weapon",
+"id": 30000000
+},
+"30000100": {
+"name": "Church Pick +1",
+"cat": "weapon",
+"id": 30000100
+},
+"30000200": {
+"name": "Church Pick +2",
+"cat": "weapon",
+"id": 30000200
+},
+"30000300": {
+"name": "Church Pick +3",
+"cat": "weapon",
+"id": 30000300
+},
+"30000400": {
+"name": "Church Pick +4",
+"cat": "weapon",
+"id": 30000400
+},
+"30000500": {
+"name": "Church Pick +5",
+"cat": "weapon",
+"id": 30000500
+},
+"30000600": {
+"name": "Church Pick +6",
+"cat": "weapon",
+"id": 30000600
+},
+"30000700": {
+"name": "Church Pick +7",
+"cat": "weapon",
+"id": 30000700
+},
+"30000800": {
+"name": "Church Pick +8",
+"cat": "weapon",
+"id": 30000800
+},
+"30000900": {
+"name": "Church Pick +9",
+"cat": "weapon",
+"id": 30000900
+},
+"30001000": {
+"name": "Church Pick +10",
+"cat": "weapon",
+"id": 30001000
+},
+"30010000": {
+"name": "Uncanny Church Pick",
+"cat": "weapon",
+"id": 30010000
+},
+"30010100": {
+"name": "Uncanny Church Pick +1",
+"cat": "weapon",
+"id": 30010100
+},
+"30010200": {
+"name": "Uncanny Church Pick +2",
+"cat": "weapon",
+"id": 30010200
+},
+"30010300": {
+"name": "Uncanny Church Pick +3",
+"cat": "weapon",
+"id": 30010300
+},
+"30010400": {
+"name": "Uncanny Church Pick +4",
+"cat": "weapon",
+"id": 30010400
+},
+"30010500": {
+"name": "Uncanny Church Pick +5",
+"cat": "weapon",
+"id": 30010500
+},
+"30010600": {
+"name": "Uncanny Church Pick +6",
+"cat": "weapon",
+"id": 30010600
+},
+"30010700": {
+"name": "Uncanny Church Pick +7",
+"cat": "weapon",
+"id": 30010700
+},
+"30010800": {
+"name": "Uncanny Church Pick +8",
+"cat": "weapon",
+"id": 30010800
+},
+"30010900": {
+"name": "Uncanny Church Pick +9",
+"cat": "weapon",
+"id": 30010900
+},
+"30011000": {
+"name": "Uncanny Church Pick +10",
+"cat": "weapon",
+"id": 30011000
+},
+"30020000": {
+"name": "Lost Church Pick",
+"cat": "weapon",
+"id": 30020000
+},
+"30020100": {
+"name": "Lost Church Pick +1",
+"cat": "weapon",
+"id": 30020100
+},
+"30020200": {
+"name": "Lost Church Pick +2",
+"cat": "weapon",
+"id": 30020200
+},
+"30020300": {
+"name": "Lost Church Pick +3",
+"cat": "weapon",
+"id": 30020300
+},
+"30020400": {
+"name": "Lost Church Pick +4",
+"cat": "weapon",
+"id": 30020400
+},
+"30020500": {
+"name": "Lost Church Pick +5",
+"cat": "weapon",
+"id": 30020500
+},
+"30020600": {
+"name": "Lost Church Pick +6",
+"cat": "weapon",
+"id": 30020600
+},
+"30020700": {
+"name": "Lost Church Pick +7",
+"cat": "weapon",
+"id": 30020700
+},
+"30020800": {
+"name": "Lost Church Pick +8",
+"cat": "weapon",
+"id": 30020800
+},
+"30020900": {
+"name": "Lost Church Pick +9",
+"cat": "weapon",
+"id": 30020900
+},
+"30021000": {
+"name": "Lost Church Pick +10",
+"cat": "weapon",
+"id": 30021000
+},
+"31000000": {
+"name": "Whirligig Saw",
+"cat": "weapon",
+"id": 31000000
+},
+"31000100": {
+"name": "Whirligig Saw +1",
+"cat": "weapon",
+"id": 31000100
+},
+"31000200": {
+"name": "Whirligig Saw +2",
+"cat": "weapon",
+"id": 31000200
+},
+"31000300": {
+"name": "Whirligig Saw +3",
+"cat": "weapon",
+"id": 31000300
+},
+"31000400": {
+"name": "Whirligig Saw +4",
+"cat": "weapon",
+"id": 31000400
+},
+"31000500": {
+"name": "Whirligig Saw +5",
+"cat": "weapon",
+"id": 31000500
+},
+"31000600": {
+"name": "Whirligig Saw +6",
+"cat": "weapon",
+"id": 31000600
+},
+"31000700": {
+"name": "Whirligig Saw +7",
+"cat": "weapon",
+"id": 31000700
+},
+"31000800": {
+"name": "Whirligig Saw +8",
+"cat": "weapon",
+"id": 31000800
+},
+"31000900": {
+"name": "Whirligig Saw +9",
+"cat": "weapon",
+"id": 31000900
+},
+"31001000": {
+"name": "Whirligig Saw +10",
+"cat": "weapon",
+"id": 31001000
+},
+"31010000": {
+"name": "Uncanny Whirligig Saw",
+"cat": "weapon",
+"id": 31010000
+},
+"31010100": {
+"name": "Uncanny Whirligig Saw +1",
+"cat": "weapon",
+"id": 31010100
+},
+"31010200": {
+"name": "Uncanny Whirligig Saw +2",
+"cat": "weapon",
+"id": 31010200
+},
+"31010300": {
+"name": "Uncanny Whirligig Saw +3",
+"cat": "weapon",
+"id": 31010300
+},
+"31010400": {
+"name": "Uncanny Whirligig Saw +4",
+"cat": "weapon",
+"id": 31010400
+},
+"31010500": {
+"name": "Uncanny Whirligig Saw +5",
+"cat": "weapon",
+"id": 31010500
+},
+"31010600": {
+"name": "Uncanny Whirligig Saw +6",
+"cat": "weapon",
+"id": 31010600
+},
+"31010700": {
+"name": "Uncanny Whirligig Saw +7",
+"cat": "weapon",
+"id": 31010700
+},
+"31010800": {
+"name": "Uncanny Whirligig Saw +8",
+"cat": "weapon",
+"id": 31010800
+},
+"31010900": {
+"name": "Uncanny Whirligig Saw +9",
+"cat": "weapon",
+"id": 31010900
+},
+"31011000": {
+"name": "Uncanny Whirligig Saw +10",
+"cat": "weapon",
+"id": 31011000
+},
+"31020000": {
+"name": "Lost Whirligig Saw",
+"cat": "weapon",
+"id": 31020000
+},
+"31020100": {
+"name": "Lost Whirligig Saw +1",
+"cat": "weapon",
+"id": 31020100
+},
+"31020200": {
+"name": "Lost Whirligig Saw +2",
+"cat": "weapon",
+"id": 31020200
+},
+"31020300": {
+"name": "Lost Whirligig Saw +3",
+"cat": "weapon",
+"id": 31020300
+},
+"31020400": {
+"name": "Lost Whirligig Saw +4",
+"cat": "weapon",
+"id": 31020400
+},
+"31020500": {
+"name": "Lost Whirligig Saw +5",
+"cat": "weapon",
+"id": 31020500
+},
+"31020600": {
+"name": "Lost Whirligig Saw +6",
+"cat": "weapon",
+"id": 31020600
+},
+"31020700": {
+"name": "Lost Whirligig Saw +7",
+"cat": "weapon",
+"id": 31020700
+},
+"31020800": {
+"name": "Lost Whirligig Saw +8",
+"cat": "weapon",
+"id": 31020800
+},
+"31020900": {
+"name": "Lost Whirligig Saw +9",
+"cat": "weapon",
+"id": 31020900
+},
+"31021000": {
+"name": "Lost Whirligig Saw +10",
+"cat": "weapon",
+"id": 31021000
+},
+"32000000": {
+"name": "Simon's Bowblade",
+"cat": "weapon",
+"id": 32000000
+},
+"32000100": {
+"name": "Simon's Bowblade +1",
+"cat": "weapon",
+"id": 32000100
+},
+"32000200": {
+"name": "Simon's Bowblade +2",
+"cat": "weapon",
+"id": 32000200
+},
+"32000300": {
+"name": "Simon's Bowblade +3",
+"cat": "weapon",
+"id": 32000300
+},
+"32000400": {
+"name": "Simon's Bowblade +4",
+"cat": "weapon",
+"id": 32000400
+},
+"32000500": {
+"name": "Simon's Bowblade +5",
+"cat": "weapon",
+"id": 32000500
+},
+"32000600": {
+"name": "Simon's Bowblade +6",
+"cat": "weapon",
+"id": 32000600
+},
+"32000700": {
+"name": "Simon's Bowblade +7",
+"cat": "weapon",
+"id": 32000700
+},
+"32000800": {
+"name": "Simon's Bowblade +8",
+"cat": "weapon",
+"id": 32000800
+},
+"32000900": {
+"name": "Simon's Bowblade +9",
+"cat": "weapon",
+"id": 32000900
+},
+"32001000": {
+"name": "Simon's Bowblade +10",
+"cat": "weapon",
+"id": 32001000
+},
+"32010000": {
+"name": "Uncanny Bowblade",
+"cat": "weapon",
+"id": 32010000
+},
+"32010100": {
+"name": "Uncanny Bowblade +1",
+"cat": "weapon",
+"id": 32010100
+},
+"32010200": {
+"name": "Uncanny Bowblade +2",
+"cat": "weapon",
+"id": 32010200
+},
+"32010300": {
+"name": "Uncanny Bowblade +3",
+"cat": "weapon",
+"id": 32010300
+},
+"32010400": {
+"name": "Uncanny Bowblade +4",
+"cat": "weapon",
+"id": 32010400
+},
+"32010500": {
+"name": "Uncanny Bowblade +5",
+"cat": "weapon",
+"id": 32010500
+},
+"32010600": {
+"name": "Uncanny Bowblade +6",
+"cat": "weapon",
+"id": 32010600
+},
+"32010700": {
+"name": "Uncanny Bowblade +7",
+"cat": "weapon",
+"id": 32010700
+},
+"32010800": {
+"name": "Uncanny Bowblade +8",
+"cat": "weapon",
+"id": 32010800
+},
+"32010900": {
+"name": "Uncanny Bowblade +9",
+"cat": "weapon",
+"id": 32010900
+},
+"32011000": {
+"name": "Uncanny Bowblade +10",
+"cat": "weapon",
+"id": 32011000
+},
+"32020000": {
+"name": "Lost Bowblade",
+"cat": "weapon",
+"id": 32020000
+},
+"32020100": {
+"name": "Lost Bowblade +1",
+"cat": "weapon",
+"id": 32020100
+},
+"32020200": {
+"name": "Lost Bowblade +2",
+"cat": "weapon",
+"id": 32020200
+},
+"32020300": {
+"name": "Lost Bowblade +3",
+"cat": "weapon",
+"id": 32020300
+},
+"32020400": {
+"name": "Lost Bowblade +4",
+"cat": "weapon",
+"id": 32020400
+},
+"32020500": {
+"name": "Lost Bowblade +5",
+"cat": "weapon",
+"id": 32020500
+},
+"32020600": {
+"name": "Lost Bowblade +6",
+"cat": "weapon",
+"id": 32020600
+},
+"32020700": {
+"name": "Lost Bowblade +7",
+"cat": "weapon",
+"id": 32020700
+},
+"32020800": {
+"name": "Lost Bowblade +8",
+"cat": "weapon",
+"id": 32020800
+},
+"32020900": {
+"name": "Lost Bowblade +9",
+"cat": "weapon",
+"id": 32020900
+},
+"32021000": {
+"name": "Lost Bowblade +10",
+"cat": "weapon",
+"id": 32021000
+},
+"33000000": {
+"name": "Gatling Gun",
+"cat": "weapon",
+"id": 33000000
+},
+"33000100": {
+"name": "Gatling Gun +1",
+"cat": "weapon",
+"id": 33000100
+},
+"33000200": {
+"name": "Gatling Gun +2",
+"cat": "weapon",
+"id": 33000200
+},
+"33000300": {
+"name": "Gatling Gun +3",
+"cat": "weapon",
+"id": 33000300
+},
+"33000400": {
+"name": "Gatling Gun +4",
+"cat": "weapon",
+"id": 33000400
+},
+"33000500": {
+"name": "Gatling Gun +5",
+"cat": "weapon",
+"id": 33000500
+},
+"33000600": {
+"name": "Gatling Gun +6",
+"cat": "weapon",
+"id": 33000600
+},
+"33000700": {
+"name": "Gatling Gun +7",
+"cat": "weapon",
+"id": 33000700
+},
+"33000800": {
+"name": "Gatling Gun +8",
+"cat": "weapon",
+"id": 33000800
+},
+"33000900": {
+"name": "Gatling Gun +9",
+"cat": "weapon",
+"id": 33000900
+},
+"33001000": {
+"name": "Gatling Gun +10",
+"cat": "weapon",
+"id": 33001000
+},
+"34000000": {
+"name": "Fist of Gratia",
+"cat": "weapon",
+"id": 34000000
+},
+"34000100": {
+"name": "Fist of Gratia +1",
+"cat": "weapon",
+"id": 34000100
+},
+"34000200": {
+"name": "Fist of Gratia +2",
+"cat": "weapon",
+"id": 34000200
+},
+"34000300": {
+"name": "Fist of Gratia +3",
+"cat": "weapon",
+"id": 34000300
+},
+"34000400": {
+"name": "Fist of Gratia +4",
+"cat": "weapon",
+"id": 34000400
+},
+"34000500": {
+"name": "Fist of Gratia +5",
+"cat": "weapon",
+"id": 34000500
+},
+"34000600": {
+"name": "Fist of Gratia +6",
+"cat": "weapon",
+"id": 34000600
+},
+"34000700": {
+"name": "Fist of Gratia +7",
+"cat": "weapon",
+"id": 34000700
+},
+"34000800": {
+"name": "Fist of Gratia +8",
+"cat": "weapon",
+"id": 34000800
+},
+"34000900": {
+"name": "Fist of Gratia +9",
+"cat": "weapon",
+"id": 34000900
+},
+"34001000": {
+"name": "Fist of Gratia +10",
+"cat": "weapon",
+"id": 34001000
+},
+"35000000": {
+"name": "Church Cannon",
+"cat": "weapon",
+"id": 35000000
+},
+"35000100": {
+"name": "Church Cannon +1",
+"cat": "weapon",
+"id": 35000100
+},
+"35000200": {
+"name": "Church Cannon +2",
+"cat": "weapon",
+"id": 35000200
+},
+"35000300": {
+"name": "Church Cannon +3",
+"cat": "weapon",
+"id": 35000300
+},
+"35000400": {
+"name": "Church Cannon +4",
+"cat": "weapon",
+"id": 35000400
+},
+"35000500": {
+"name": "Church Cannon +5",
+"cat": "weapon",
+"id": 35000500
+},
+"35000600": {
+"name": "Church Cannon +6",
+"cat": "weapon",
+"id": 35000600
+},
+"35000700": {
+"name": "Church Cannon +7",
+"cat": "weapon",
+"id": 35000700
+},
+"35000800": {
+"name": "Church Cannon +8",
+"cat": "weapon",
+"id": 35000800
+},
+"35000900": {
+"name": "Church Cannon +9",
+"cat": "weapon",
+"id": 35000900
+},
+"35001000": {
+"name": "Church Cannon +10",
+"cat": "weapon",
+"id": 35001000
+},
+"36000000": {
+"name": "Piercing Rifle",
+"cat": "weapon",
+"id": 36000000
+},
+"36000100": {
+"name": "Piercing Rifle +1",
+"cat": "weapon",
+"id": 36000100
+},
+"36000200": {
+"name": "Piercing Rifle +2",
+"cat": "weapon",
+"id": 36000200
+},
+"36000300": {
+"name": "Piercing Rifle +3",
+"cat": "weapon",
+"id": 36000300
+},
+"36000400": {
+"name": "Piercing Rifle +4",
+"cat": "weapon",
+"id": 36000400
+},
+"36000500": {
+"name": "Piercing Rifle +5",
+"cat": "weapon",
+"id": 36000500
+},
+"36000600": {
+"name": "Piercing Rifle +6",
+"cat": "weapon",
+"id": 36000600
+},
+"36000700": {
+"name": "Piercing Rifle +7",
+"cat": "weapon",
+"id": 36000700
+},
+"36000800": {
+"name": "Piercing Rifle +8",
+"cat": "weapon",
+"id": 36000800
+},
+"36000900": {
+"name": "Piercing Rifle +9",
+"cat": "weapon",
+"id": 36000900
+},
+"36001000": {
+"name": "Piercing Rifle +10",
+"cat": "weapon",
+"id": 36001000
+},
+"38000000": {
+"name": "Kos Parasite",
+"cat": "weapon",
+"id": 38000000
+},
+"38000100": {
+"name": "Kos Parasite +1",
+"cat": "weapon",
+"id": 38000100
+},
+"38000200": {
+"name": "Kos Parasite +2",
+"cat": "weapon",
+"id": 38000200
+},
+"38000300": {
+"name": "Kos Parasite +3",
+"cat": "weapon",
+"id": 38000300
+},
+"38000400": {
+"name": "Kos Parasite +4",
+"cat": "weapon",
+"id": 38000400
+},
+"38000500": {
+"name": "Kos Parasite +5",
+"cat": "weapon",
+"id": 38000500
+},
+"38000600": {
+"name": "Kos Parasite +6",
+"cat": "weapon",
+"id": 38000600
+},
+"38000700": {
+"name": "Kos Parasite +7",
+"cat": "weapon",
+"id": 38000700
+},
+"38000800": {
+"name": "Kos Parasite +8",
+"cat": "weapon",
+"id": 38000800
+},
+"38000900": {
+"name": "Kos Parasite +9",
+"cat": "weapon",
+"id": 38000900
+},
+"38001000": {
+"name": "Kos Parasite +10",
+"cat": "weapon",
+"id": 38001000
+},
+"38010000": {
+"name": "Uncanny Parasite",
+"cat": "weapon",
+"id": 38010000
+},
+"38010100": {
+"name": "Uncanny Parasite +1",
+"cat": "weapon",
+"id": 38010100
+},
+"38010200": {
+"name": "Uncanny Parasite +2",
+"cat": "weapon",
+"id": 38010200
+},
+"38010300": {
+"name": "Uncanny Parasite +3",
+"cat": "weapon",
+"id": 38010300
+},
+"38010400": {
+"name": "Uncanny Parasite +4",
+"cat": "weapon",
+"id": 38010400
+},
+"38010500": {
+"name": "Uncanny Parasite +5",
+"cat": "weapon",
+"id": 38010500
+},
+"38010600": {
+"name": "Uncanny Parasite +6",
+"cat": "weapon",
+"id": 38010600
+},
+"38010700": {
+"name": "Uncanny Parasite +7",
+"cat": "weapon",
+"id": 38010700
+},
+"38010800": {
+"name": "Uncanny Parasite +8",
+"cat": "weapon",
+"id": 38010800
+},
+"38010900": {
+"name": "Uncanny Parasite +9",
+"cat": "weapon",
+"id": 38010900
+},
+"38011000": {
+"name": "Uncanny Parasite +10",
+"cat": "weapon",
+"id": 38011000
+},
+"38020000": {
+"name": "Lost Parasite",
+"cat": "weapon",
+"id": 38020000
+},
+"38020100": {
+"name": "Lost Parasite +1",
+"cat": "weapon",
+"id": 38020100
+},
+"38020200": {
+"name": "Lost Parasite +2",
+"cat": "weapon",
+"id": 38020200
+},
+"38020300": {
+"name": "Lost Parasite +3",
+"cat": "weapon",
+"id": 38020300
+},
+"38020400": {
+"name": "Lost Parasite +4",
+"cat": "weapon",
+"id": 38020400
+},
+"38020500": {
+"name": "Lost Parasite +5",
+"cat": "weapon",
+"id": 38020500
+},
+"38020600": {
+"name": "Lost Parasite +6",
+"cat": "weapon",
+"id": 38020600
+},
+"38020700": {
+"name": "Lost Parasite +7",
+"cat": "weapon",
+"id": 38020700
+},
+"38020800": {
+"name": "Lost Parasite +8",
+"cat": "weapon",
+"id": 38020800
+},
+"38020900": {
+"name": "Lost Parasite +9",
+"cat": "weapon",
+"id": 38020900
+},
+"38021000": {
+"name": "Lost Parasite +10",
+"cat": "weapon",
+"id": 38021000
+},
+"268436456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1000
+},
+"268436556": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1100
+},
+"268436656": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1200
+},
+"268436756": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1300
+},
+"268436856": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1400
+},
+"268436956": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1500
+},
+"268437056": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1600
+},
+"268437156": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1700
+},
+"268437256": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1800
+},
+"268437356": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 1900
+},
+"268438456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3000
+},
+"268438556": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3100
+},
+"268438656": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3200
+},
+"268438756": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3300
+},
+"268438856": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3400
+},
+"268438956": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3500
+},
+"268439056": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3600
+},
+"268439156": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3700
+},
+"268439256": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3800
+},
+"268439356": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 3900
+},
+"268440456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 5000
+},
+"268445456": {
+"name": "Gray Wolf Cap",
+"cat": "armor",
+"id": 10000
+},
+"268446456": {
+"name": "Charred Hunter Garb",
+"cat": "armor",
+"id": 11000
+},
+"268447456": {
+"name": "Charred Hunter Gloves",
+"cat": "armor",
+"id": 12000
+},
+"268448456": {
+"name": "Charred Hunter Trousers",
+"cat": "armor",
+"id": 13000
+},
+"268455456": {
+"name": "Black Hooded Iron Helm",
+"cat": "armor",
+"id": 20000
+},
+"268456456": {
+"name": "Yahar'gul Black Garb",
+"cat": "armor",
+"id": 21000
+},
+"268457456": {
+"name": "Yahar'gul Black Gloves",
+"cat": "armor",
+"id": 22000
+},
+"268458456": {
+"name": "Yahar'gul Black Trousers",
+"cat": "armor",
+"id": 23000
+},
+"268465456": {
+"name": "Graveguard Mask",
+"cat": "armor",
+"id": 30000
+},
+"268466456": {
+"name": "Graveguard Robe",
+"cat": "armor",
+"id": 31000
+},
+"268467456": {
+"name": "Graveguard Manchettes",
+"cat": "armor",
+"id": 32000
+},
+"268468456": {
+"name": "Graveguard Kilt",
+"cat": "armor",
+"id": 33000
+},
+"268475456": {
+"name": "Bone Ash Mask",
+"cat": "armor",
+"id": 40000
+},
+"268476456": {
+"name": "Bone Ash Armor",
+"cat": "armor",
+"id": 41000
+},
+"268477456": {
+"name": "Bone Ash Gauntlets",
+"cat": "armor",
+"id": 42000
+},
+"268478456": {
+"name": "Bone Ash Leggings",
+"cat": "armor",
+"id": 43000
+},
+"268485456": {
+"name": "Henryk's Hunter Cap",
+"cat": "armor",
+"id": 50000
+},
+"268486456": {
+"name": "Henryk's Hunter Garb",
+"cat": "armor",
+"id": 51000
+},
+"268487456": {
+"name": "Henryk's Hunter Gloves",
+"cat": "armor",
+"id": 52000
+},
+"268488456": {
+"name": "Henryk's Hunter Trousers",
+"cat": "armor",
+"id": 53000
+},
+"268495456": {
+"name": "Yharnam Hunter Cap",
+"cat": "armor",
+"id": 60000
+},
+"268496456": {
+"name": "Yharnam Hunter Garb",
+"cat": "armor",
+"id": 61000
+},
+"268497456": {
+"name": "Yharnam Hunter Gloves",
+"cat": "armor",
+"id": 62000
+},
+"268498456": {
+"name": "Yharnam Hunter Trousers",
+"cat": "armor",
+"id": 63000
+},
+"268505456": {
+"name": "Hunter Hat",
+"cat": "armor",
+"id": 70000
+},
+"268506456": {
+"name": "Hunter Garb",
+"cat": "armor",
+"id": 71000
+},
+"268507456": {
+"name": "Hunter Gloves",
+"cat": "armor",
+"id": 72000
+},
+"268508456": {
+"name": "Hunter Trousers",
+"cat": "armor",
+"id": 73000
+},
+"268515456": {
+"name": "Knight's Wig",
+"cat": "armor",
+"id": 80000
+},
+"268516456": {
+"name": "Knight's Garb",
+"cat": "armor",
+"id": 81000
+},
+"268517456": {
+"name": "Knight's Gloves",
+"cat": "armor",
+"id": 82000
+},
+"268518456": {
+"name": "Knight's Trousers/Dress",
+"cat": "armor",
+"id": 83000
+},
+"268525456": {
+"name": "en5304",
+"cat": "armor",
+"id": 90000
+},
+"268526456": {
+"name": "en5305",
+"cat": "armor",
+"id": 91000
+},
+"268535456": {
+"name": "Cainhurst Helmet",
+"cat": "armor",
+"id": 100000
+},
+"268536456": {
+"name": "Cainhurst Armor",
+"cat": "armor",
+"id": 101000
+},
+"268537456": {
+"name": "Cainhurst Gauntlets",
+"cat": "armor",
+"id": 102000
+},
+"268538456": {
+"name": "Cainhurst Leggings",
+"cat": "armor",
+"id": 103000
+},
+"268545456": {
+"name": "Black Church Hat",
+"cat": "armor",
+"id": 110000
+},
+"268546456": {
+"name": "Black Church Garb",
+"cat": "armor",
+"id": 111000
+},
+"268547456": {
+"name": "Surgical Long Gloves",
+"cat": "armor",
+"id": 112000
+},
+"268548456": {
+"name": "Black Church Trousers/Dress",
+"cat": "armor",
+"id": 113000
+},
+"268555456": {
+"name": "Blindfold Cap",
+"cat": "armor",
+"id": 120000
+},
+"268556456": {
+"name": "Choir Garb",
+"cat": "armor",
+"id": 121000
+},
+"268557456": {
+"name": "Choir Gloves",
+"cat": "armor",
+"id": 122000
+},
+"268558456": {
+"name": "Choir Trousers",
+"cat": "armor",
+"id": 123000
+},
+"268565456": {
+"name": "Gascoigne's Cap",
+"cat": "armor",
+"id": 130000
+},
+"268566456": {
+"name": "Gascoigne's Garb",
+"cat": "armor",
+"id": 131000
+},
+"268567456": {
+"name": "Gascoigne's Gloves",
+"cat": "armor",
+"id": 132000
+},
+"268568456": {
+"name": "Gascoigne's Trousers",
+"cat": "armor",
+"id": 133000
+},
+"268575456": {
+"name": "Tomb Prospector Hood",
+"cat": "armor",
+"id": 140000
+},
+"268576456": {
+"name": "Tomb Prospector Garb",
+"cat": "armor",
+"id": 141000
+},
+"268577456": {
+"name": "Tomb Prospector Gloves",
+"cat": "armor",
+"id": 142000
+},
+"268578456": {
+"name": "Tomb Prospector Trousers",
+"cat": "armor",
+"id": 143000
+},
+"268585456": {
+"name": "Gold Ardeo",
+"cat": "armor",
+"id": 150000
+},
+"268586456": {
+"name": "Executioner Garb",
+"cat": "armor",
+"id": 151000
+},
+"268587456": {
+"name": "Executioner Gauntlets",
+"cat": "armor",
+"id": 152000
+},
+"268588456": {
+"name": "Executioner Trousers",
+"cat": "armor",
+"id": 153000
+},
+"268595456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 160000
+},
+"268596456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 161000
+},
+"268597456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 162000
+},
+"268598456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 163000
+},
+"268605456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 170000
+},
+"268606456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 171000
+},
+"268607456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 172000
+},
+"268608456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 173000
+},
+"268615456": {
+"name": "Beak Mask",
+"cat": "armor",
+"id": 180000
+},
+"268616456": {
+"name": "Crowfeather Garb",
+"cat": "armor",
+"id": 181000
+},
+"268617456": {
+"name": "Crowfeather Manchettes",
+"cat": "armor",
+"id": 182000
+},
+"268618456": {
+"name": "Crowfeather Trousers",
+"cat": "armor",
+"id": 183000
+},
+"268625456": {
+"name": "Mensis Cage",
+"cat": "armor",
+"id": 190000
+},
+"268626456": {
+"name": "Student Uniform",
+"cat": "armor",
+"id": 191000
+},
+"268627456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 192000
+},
+"268628456": {
+"name": "Student Trousers",
+"cat": "armor",
+"id": 193000
+},
+"268635456": {
+"name": "Gehrman's Hunter Cap",
+"cat": "armor",
+"id": 200000
+},
+"268636456": {
+"name": "Gehrman's Hunter Garb",
+"cat": "armor",
+"id": 201000
+},
+"268638456": {
+"name": "Gehrman's Hunter Trousers",
+"cat": "armor",
+"id": 203000
+},
+"268645456": {
+"name": "Madman Hood",
+"cat": "armor",
+"id": 210000
+},
+"268646456": {
+"name": "Madman Garb",
+"cat": "armor",
+"id": 211000
+},
+"268647456": {
+"name": "Madman Manchettes",
+"cat": "armor",
+"id": 212000
+},
+"268648456": {
+"name": "Madman Leggings",
+"cat": "armor",
+"id": 213000
+},
+"268655456": {
+"name": "Doll Hat",
+"cat": "armor",
+"id": 220000
+},
+"268656456": {
+"name": "Doll Clothes",
+"cat": "armor",
+"id": 221000
+},
+"268657456": {
+"name": "Doll Gloves",
+"cat": "armor",
+"id": 222000
+},
+"268658456": {
+"name": "Doll Skirt",
+"cat": "armor",
+"id": 223000
+},
+"268665456": {
+"name": "Black Hood",
+"cat": "armor",
+"id": 230000
+},
+"268666456": {
+"name": "Foreign Garb",
+"cat": "armor",
+"id": 231000
+},
+"268667456": {
+"name": "Sullied Bandage",
+"cat": "armor",
+"id": 232000
+},
+"268668456": {
+"name": "Foreign Trousers",
+"cat": "armor",
+"id": 233000
+},
+"268675456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 240000
+},
+"268676456": {
+"name": "Ashen Hunter Garb",
+"cat": "armor",
+"id": 241000
+},
+"268677456": {
+"name": "Ashen Hunter Gloves",
+"cat": "armor",
+"id": 242000
+},
+"268678456": {
+"name": "Ashen Hunter Trousers",
+"cat": "armor",
+"id": 243000
+},
+"268685456": {
+"name": "Crown of Illusions",
+"cat": "armor",
+"id": 250000
+},
+"268695456": {
+"name": "Master's Iron Helm",
+"cat": "armor",
+"id": 260000
+},
+"268705456": {
+"name": "Iron Yahar'gul Helm",
+"cat": "armor",
+"id": 270000
+},
+"268715456": {
+"name": "Top Hat",
+"cat": "armor",
+"id": 280000
+},
+"268716456": {
+"name": "Hunter Garb",
+"cat": "armor",
+"id": 281000
+},
+"268725456": {
+"name": "White Church Hat",
+"cat": "armor",
+"id": 290000
+},
+"268726456": {
+"name": "White Church Garb",
+"cat": "armor",
+"id": 291000
+},
+"268728456": {
+"name": "White Church Trousers/Dress",
+"cat": "armor",
+"id": 293000
+},
+"268736456": {
+"name": "Student Uniform",
+"cat": "armor",
+"id": 301000
+},
+"268746456": {
+"name": "Noble Dress",
+"cat": "armor",
+"id": 311000
+},
+"268748456": {
+"name": "Arianna's Shoes",
+"cat": "armor",
+"id": 313000
+},
+"268755456": {
+"name": "Rumpled Yharnam Hat",
+"cat": "armor",
+"id": 320000
+},
+"268756456": {
+"name": "Sweaty Clothes",
+"cat": "armor",
+"id": 321000
+},
+"268765456": {
+"name": "Butcher Mask",
+"cat": "armor",
+"id": 330000
+},
+"268766456": {
+"name": "Butcher Garb",
+"cat": "armor",
+"id": 331000
+},
+"268767456": {
+"name": "Butcher Gloves",
+"cat": "armor",
+"id": 332000
+},
+"268768456": {
+"name": "Butcher Trousers",
+"cat": "armor",
+"id": 333000
+},
+"268775456": {
+"name": "Harrowed Hood",
+"cat": "armor",
+"id": 340000
+},
+"268776456": {
+"name": "Harrowed Garb",
+"cat": "armor",
+"id": 341000
+},
+"268777456": {
+"name": "Harrowed Gloves",
+"cat": "armor",
+"id": 342000
+},
+"268778456": {
+"name": "Harrowed Trousers",
+"cat": "armor",
+"id": 343000
+},
+"268785456": {
+"name": "Old Hunter Cap",
+"cat": "armor",
+"id": 350000
+},
+"268786456": {
+"name": "Old Hunter Garb",
+"cat": "armor",
+"id": 351000
+},
+"268787456": {
+"name": "Old Hunter Gloves",
+"cat": "armor",
+"id": 352000
+},
+"268788456": {
+"name": "Old Hunter Trousers",
+"cat": "armor",
+"id": 353000
+},
+"268795456": {
+"name": "Old Hunter Top Hat",
+"cat": "armor",
+"id": 360000
+},
+"268796456": {
+"name": "Decorative Old Hunter Garb",
+"cat": "armor",
+"id": 361000
+},
+"268798456": {
+"name": "Decorative Old Hunter Trousers",
+"cat": "armor",
+"id": 363000
+},
+"268805456": {
+"name": "Maria Hunter Cap",
+"cat": "armor",
+"id": 370000
+},
+"268806456": {
+"name": "Maria Hunter Garb",
+"cat": "armor",
+"id": 371000
+},
+"268807456": {
+"name": "Maria Hunter Gloves",
+"cat": "armor",
+"id": 372000
+},
+"268808456": {
+"name": "Maria Hunter Trousers",
+"cat": "armor",
+"id": 373000
+},
+"268815456": {
+"name": "One-eyed Iron Helm",
+"cat": "armor",
+"id": 380000
+},
+"268816456": {
+"name": "Constable's Garb",
+"cat": "armor",
+"id": 381000
+},
+"268817456": {
+"name": "Constable's Gloves",
+"cat": "armor",
+"id": 382000
+},
+"268818456": {
+"name": "Constable's Trousers",
+"cat": "armor",
+"id": 383000
+},
+"268825456": {
+"name": "Brador's Testimony",
+"cat": "armor",
+"id": 390000
+},
+"268826456": {
+"name": "Beast Hide Garb",
+"cat": "armor",
+"id": 391000
+},
+"268827456": {
+"name": "Bloodied Arm Bands",
+"cat": "armor",
+"id": 392000
+},
+"268828456": {
+"name": "Bloodied Trousers",
+"cat": "armor",
+"id": 393000
+},
+"268835456": {
+"name": "Yamamura Hunter Hat",
+"cat": "armor",
+"id": 400000
+},
+"268836456": {
+"name": "Khaki Haori",
+"cat": "armor",
+"id": 401000
+},
+"268837456": {
+"name": "Old Hunter Arm Bands",
+"cat": "armor",
+"id": 402000
+},
+"268838456": {
+"name": "Wine Hakama",
+"cat": "armor",
+"id": 403000
+},
+"268865456": {
+"name": "Enlarged Head",
+"cat": "armor",
+"id": 430000
+},
+"268915456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 480000
+},
+"268916456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 481000
+},
+"268917456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 482000
+},
+"268918456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 483000
+},
+"268925456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 490000
+},
+"268926456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 491000
+},
+"268927456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 492000
+},
+"268928456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 493000
+},
+"268938456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 503000
+},
+"268946456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 511000
+},
+"268956456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 521000
+},
+"268976456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 541000
+},
+"268977456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 542000
+},
+"268978456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 543000
+},
+"268985456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 550000
+},
+"268998456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 563000
+},
+"269006456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 571000
+},
+"269008456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 573000
+},
+"269017456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 582000
+},
+"269027456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 592000
+},
+"269035456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 600000
+},
+"269037456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 602000
+},
+"269045456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 610000
+},
+"269046456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 611000
+},
+"269055456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 620000
+},
+"269056456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 621000
+},
+"269065456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 630000
+},
+"269076456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 641000
+},
+"269085456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 650000
+},
+"269086456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 651000
+},
+"269088456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 653000
+},
+"269095456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 660000
+},
+"269096456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 661000
+},
+"269106456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 671000
+},
+"269115456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 680000
+},
+"269117456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 682000
+},
+"269125456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 690000
+},
+"269135456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 700000
+},
+"269136456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 701000
+},
+"269138456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 703000
+},
+"269145456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 710000
+},
+"269147456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 712000
+},
+"269158456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 723000
+},
+"269165456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 730000
+},
+"269167456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 732000
+},
+"269175456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 740000
+},
+"269176456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 741000
+},
+"269178456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 743000
+},
+"269185456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 750000
+},
+"269186456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 751000
+},
+"269197456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 762000
+},
+"269207456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 772000
+},
+"269217456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 782000
+},
+"269225456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 790000
+},
+"269235456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 800000
+},
+"269246456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 811000
+},
+"269248456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 813000
+},
+"269255456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 820000
+},
+"269256456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 821000
+},
+"269266456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 831000
+},
+"269335456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 900000
+},
+"269336456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 901000
+},
+"269337456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 902000
+},
+"269338456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 903000
+},
+"269345456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 910000
+},
+"269346456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 911000
+},
+"269347456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 912000
+},
+"269348456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 913000
+},
+"269355456": {
+"name": "en5473",
+"cat": "armor",
+"id": 920000
+},
+"269385456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 950000
+},
+"269386456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 951000
+},
+"269387456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 952000
+},
+"269388456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 953000
+},
+"269395456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 960000
+},
+"269396456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 961000
+},
+"269397456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 962000
+},
+"269398456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 963000
+},
+"269405456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 970000
+},
+"269406456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 971000
+},
+"269407456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 972000
+},
+"269408456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 973000
+},
+"269415456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 980000
+},
+"269416456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 981000
+},
+"269417456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 982000
+},
+"269418456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 983000
+},
+"269425456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 990000
+},
+"269426456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 991000
+},
+"269427456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 992000
+},
+"269428456": {
+"name": "NOT NEEDED",
+"cat": "armor",
+"id": 993000
+},
+"1073741924": {
+"name": "Hunter's Mark",
+"cat": "goods",
+"id": 100
+},
+"1073741935": {
+"name": "Silencing Blank",
+"cat": "goods",
+"id": 111
+},
+"1073741944": {
+"name": "Notebook",
+"cat": "goods",
+"id": 120
+},
+"1073741954": {
+"name": "Vileblood Register",
+"cat": "goods",
+"id": 130
+},
+"1073741955": {
+"name": "League Staff",
+"cat": "goods",
+"id": 131
+},
+"1073742024": {
+"name": "Beckoning Bell",
+"cat": "goods",
+"id": 200
+},
+"1073742029": {
+"name": "Small Resonant Bell",
+"cat": "goods",
+"id": 205
+},
+"1073742049": {
+"name": "Sinister Resonant Bell",
+"cat": "goods",
+"id": 225
+},
+"1073742524": {
+"name": "Tiny Music Box",
+"cat": "goods",
+"id": 700
+},
+"1073742525": {
+"name": "Blood of Arianna",
+"cat": "goods",
+"id": 701
+},
+"1073742526": {
+"name": "Blood of Adella",
+"cat": "goods",
+"id": 702
+},
+"1073742527": {
+"name": "Iosefka's Blood Vial",
+"cat": "goods",
+"id": 703
+},
+"1073742528": {
+"name": "Blood Dreg",
+"cat": "goods",
+"id": 704
+},
+"1073742529": {
+"name": "Queenly Blood",
+"cat": "goods",
+"id": 705
+},
+"1073742530": {
+"name": "Blood of Adeline",
+"cat": "goods",
+"id": 706
+},
+"1073742624": {
+"name": "Point Forward",
+"cat": "goods",
+"id": 800
+},
+"1073742625": {
+"name": "Hunter's Salutation",
+"cat": "goods",
+"id": 801
+},
+"1073742626": {
+"name": "Conviction",
+"cat": "goods",
+"id": 802
+},
+"1073742627": {
+"name": "Joy",
+"cat": "goods",
+"id": 803
+},
+"1073742628": {
+"name": "Shake off Cape",
+"cat": "goods",
+"id": 804
+},
+"1073742629": {
+"name": "Church Bow (Male)",
+"cat": "goods",
+"id": 805
+},
+"1073742630": {
+"name": "Curtsy",
+"cat": "goods",
+"id": 806
+},
+"1073742631": {
+"name": "Church Bow (Female)",
+"cat": "goods",
+"id": 807
+},
+"1073742632": {
+"name": "Wave",
+"cat": "goods",
+"id": 808
+},
+"1073742633": {
+"name": "Pray",
+"cat": "goods",
+"id": 809
+},
+"1073742634": {
+"name": "Wait",
+"cat": "goods",
+"id": 810
+},
+"1073742635": {
+"name": "Shh!",
+"cat": "goods",
+"id": 811
+},
+"1073742636": {
+"name": "Hunter's Rally",
+"cat": "goods",
+"id": 812
+},
+"1073742637": {
+"name": "Triumph",
+"cat": "goods",
+"id": 813
+},
+"1073742638": {
+"name": "Approval",
+"cat": "goods",
+"id": 814
+},
+"1073742639": {
+"name": "Roar",
+"cat": "goods",
+"id": 815
+},
+"1073742640": {
+"name": "Beg for Life",
+"cat": "goods",
+"id": 816
+},
+"1073742641": {
+"name": "Brush off Dust",
+"cat": "goods",
+"id": 817
+},
+"1073742642": {
+"name": "Respect",
+"cat": "goods",
+"id": 818
+},
+"1073742643": {
+"name": "Deep Respect",
+"cat": "goods",
+"id": 819
+},
+"1073742644": {
+"name": "Make Contact",
+"cat": "goods",
+"id": 820
+},
+"1073742645": {
+"name": "Sit Down",
+"cat": "goods",
+"id": 821
+},
+"1073742646": {
+"name": "League Oath",
+"cat": "goods",
+"id": 822
+},
+"1073742724": {
+"name": "Quicksilver Bullets",
+"cat": "goods",
+"id": 900
+},
+"1073742725": {
+"name": "Blood Bullets",
+"cat": "goods",
+"id": 901
+},
+"1073742824": {
+"name": "Blood Vial",
+"cat": "goods",
+"id": 1000
+},
+"1073742844": {
+"name": "Quicksilver Bullets",
+"cat": "goods",
+"id": 1020
+},
+"1073742924": {
+"name": "Antidote",
+"cat": "goods",
+"id": 1100
+},
+"1073742925": {
+"name": "Sedative",
+"cat": "goods",
+"id": 1101
+},
+"1073742934": {
+"name": "Beast Blood Pellet",
+"cat": "goods",
+"id": 1110
+},
+"1073742944": {
+"name": "Blue Elixir",
+"cat": "goods",
+"id": 1120
+},
+"1073743024": {
+"name": "Molotov Cocktail",
+"cat": "goods",
+"id": 1200
+},
+"1073743025": {
+"name": "Delayed Molotov",
+"cat": "goods",
+"id": 1201
+},
+"1073743034": {
+"name": "Poison Knife",
+"cat": "goods",
+"id": 1210
+},
+"1073743044": {
+"name": "Oil Urn",
+"cat": "goods",
+"id": 1220
+},
+"1073743054": {
+"name": "Pebble",
+"cat": "goods",
+"id": 1230
+},
+"1073743064": {
+"name": "Throwing Knife",
+"cat": "goods",
+"id": 1240
+},
+"1073743074": {
+"name": "Rope Molotov Cocktail",
+"cat": "goods",
+"id": 1250
+},
+"1073743075": {
+"name": "Delayed Rope Molotov",
+"cat": "goods",
+"id": 1251
+},
+"1073743084": {
+"name": "Pungent Blood Cocktail",
+"cat": "goods",
+"id": 1260
+},
+"1073743094": {
+"name": "Numbing Mist",
+"cat": "goods",
+"id": 1270
+},
+"1073743124": {
+"name": "Fire Paper",
+"cat": "goods",
+"id": 1300
+},
+"1073743134": {
+"name": "Empty Phantasm Shell",
+"cat": "goods",
+"id": 1310
+},
+"1073743144": {
+"name": "Bolt Paper",
+"cat": "goods",
+"id": 1320
+},
+"1073743154": {
+"name": "Bone Marrow Ash",
+"cat": "goods",
+"id": 1330
+},
+"1073743224": {
+"name": "Bold Hunter's Mark",
+"cat": "goods",
+"id": 1400
+},
+"1073743234": {
+"name": "Shining Coins",
+"cat": "goods",
+"id": 1410
+},
+"1073743235": {
+"name": "Monocular",
+"cat": "goods",
+"id": 1411
+},
+"1073743236": {
+"name": "Hand Lantern",
+"cat": "goods",
+"id": 1412
+},
+"1073743324": {
+"name": "Madman's Knowledge",
+"cat": "goods",
+"id": 1500
+},
+"1073743325": {
+"name": "Great One's Wisdom",
+"cat": "goods",
+"id": 1501
+},
+"1073743334": {
+"name": "Coldblood Dew (1)",
+"cat": "goods",
+"id": 1510
+},
+"1073743335": {
+"name": "Coldblood Dew (2)",
+"cat": "goods",
+"id": 1511
+},
+"1073743336": {
+"name": "Coldblood Dew (3)",
+"cat": "goods",
+"id": 1512
+},
+"1073743337": {
+"name": "Thick Coldblood (4)",
+"cat": "goods",
+"id": 1513
+},
+"1073743338": {
+"name": "Thick Coldblood (5)",
+"cat": "goods",
+"id": 1514
+},
+"1073743339": {
+"name": "Thick Coldblood (6)",
+"cat": "goods",
+"id": 1515
+},
+"1073743340": {
+"name": "Frenzied Coldblood (7)",
+"cat": "goods",
+"id": 1516
+},
+"1073743341": {
+"name": "Frenzied Coldblood (8)",
+"cat": "goods",
+"id": 1517
+},
+"1073743342": {
+"name": "Frenzied Coldblood (9)",
+"cat": "goods",
+"id": 1518
+},
+"1073743343": {
+"name": "Kin Coldblood (10)",
+"cat": "goods",
+"id": 1519
+},
+"1073743414": {
+"name": "Kin Coldblood (11)",
+"cat": "goods",
+"id": 1590
+},
+"1073743415": {
+"name": "Kin Coldblood (12)",
+"cat": "goods",
+"id": 1591
+},
+"1073743416": {
+"name": "Great One Coldblood",
+"cat": "goods",
+"id": 1592
+},
+"1073743417": {
+"name": "Old Great One Coldblood",
+"cat": "goods",
+"id": 1593
+},
+"1073743418": {
+"name": "Revered Great One Coldblood",
+"cat": "goods",
+"id": 1594
+},
+"1073743424": {
+"name": "Caryll Rune: \"Clockwise Metamorphosis\"",
+"cat": "goods",
+"id": 1600
+},
+"1073743425": {
+"name": "Caryll Rune: \"Anti-Clockwise Metamorphosis\"",
+"cat": "goods",
+"id": 1601
+},
+"1073743426": {
+"name": "Caryll Rune: \"Communion\"",
+"cat": "goods",
+"id": 1602
+},
+"1073743427": {
+"name": "Caryll Rune: \"Oedon Liaison\"",
+"cat": "goods",
+"id": 1603
+},
+"1073743428": {
+"name": "Caryll Rune: \"Lake\"",
+"cat": "goods",
+"id": 1604
+},
+"1073743429": {
+"name": "Caryll Rune: \"Deep Sea\"",
+"cat": "goods",
+"id": 1605
+},
+"1073743430": {
+"name": "Caryll Rune: \"Destroyer\"",
+"cat": "goods",
+"id": 1606
+},
+"1073743431": {
+"name": "Caryll Rune: \"Reveler\"",
+"cat": "goods",
+"id": 1607
+},
+"1073743432": {
+"name": "Caryll Rune: \"Liaison\"",
+"cat": "goods",
+"id": 1608
+},
+"1073743433": {
+"name": "Caryll Rune: \"Heir\"",
+"cat": "goods",
+"id": 1609
+},
+"1073743434": {
+"name": "Caryll Rune: \"Beast\"",
+"cat": "goods",
+"id": 1610
+},
+"1073743435": {
+"name": "Caryll Rune: \"Moon\"",
+"cat": "goods",
+"id": 1611
+},
+"1073743436": {
+"name": "Caryll Rune: \"Eye\"",
+"cat": "goods",
+"id": 1612
+},
+"1073743474": {
+"name": "Petrified Blood Gem (1)",
+"cat": "goods",
+"id": 1650
+},
+"1073743475": {
+"name": "Petrified Blood Gem (2)",
+"cat": "goods",
+"id": 1651
+},
+"1073743476": {
+"name": "Petrified Blood Gem (3)",
+"cat": "goods",
+"id": 1652
+},
+"1073743477": {
+"name": "Petrified Blood Gem (4)",
+"cat": "goods",
+"id": 1653
+},
+"1073743478": {
+"name": "Petrified Blood Gem (5)",
+"cat": "goods",
+"id": 1654
+},
+"1073743479": {
+"name": "Petrified Blood Gem (6)",
+"cat": "goods",
+"id": 1655
+},
+"1073743480": {
+"name": "Petrified Abyssal Blood Gem",
+"cat": "goods",
+"id": 1656
+},
+"1073743481": {
+"name": "Petrified Blood Gem (1)",
+"cat": "goods",
+"id": 1657
+},
+"1073743482": {
+"name": "Petrified Blood Gem (2)",
+"cat": "goods",
+"id": 1658
+},
+"1073743483": {
+"name": "Petrified Blood Gem (3)",
+"cat": "goods",
+"id": 1659
+},
+"1073743484": {
+"name": "Petrified Blood Gem (4)",
+"cat": "goods",
+"id": 1660
+},
+"1073743485": {
+"name": "Petrified Blood Gem (5)",
+"cat": "goods",
+"id": 1661
+},
+"1073743486": {
+"name": "Petrified Blood Gem (6)",
+"cat": "goods",
+"id": 1662
+},
+"1073743487": {
+"name": "Petrified Abyssal Blood Gem",
+"cat": "goods",
+"id": 1663
+},
+"1073743488": {
+"name": "Petrified Blood Gem (1)",
+"cat": "goods",
+"id": 1664
+},
+"1073743489": {
+"name": "Petrified Blood Gem (2)",
+"cat": "goods",
+"id": 1665
+},
+"1073743490": {
+"name": "Petrified Blood Gem (3)",
+"cat": "goods",
+"id": 1666
+},
+"1073743491": {
+"name": "Petrified Blood Gem (4)",
+"cat": "goods",
+"id": 1667
+},
+"1073743492": {
+"name": "Petrified Blood Gem (5)",
+"cat": "goods",
+"id": 1668
+},
+"1073743493": {
+"name": "Petrified Blood Gem (6)",
+"cat": "goods",
+"id": 1669
+},
+"1073743494": {
+"name": "Petrified Abyssal Blood Gem",
+"cat": "goods",
+"id": 1670
+},
+"1073743495": {
+"name": "Petrified Blood Gem (1)",
+"cat": "goods",
+"id": 1671
+},
+"1073743496": {
+"name": "Petrified Blood Gem (2)",
+"cat": "goods",
+"id": 1672
+},
+"1073743497": {
+"name": "Petrified Blood Gem (3)",
+"cat": "goods",
+"id": 1673
+},
+"1073743498": {
+"name": "Petrified Blood Gem (4)",
+"cat": "goods",
+"id": 1674
+},
+"1073743499": {
+"name": "Petrified Blood Gem (5)",
+"cat": "goods",
+"id": 1675
+},
+"1073743500": {
+"name": "Petrified Blood Gem (6)",
+"cat": "goods",
+"id": 1676
+},
+"1073743501": {
+"name": "Petrified Abyssal Blood Gem",
+"cat": "goods",
+"id": 1677
+},
+"1073743502": {
+"name": "Petrified Blood Gem (1)",
+"cat": "goods",
+"id": 1678
+},
+"1073743503": {
+"name": "Petrified Blood Gem (2)",
+"cat": "goods",
+"id": 1679
+},
+"1073743504": {
+"name": "Petrified Blood Gem (3)",
+"cat": "goods",
+"id": 1680
+},
+"1073743505": {
+"name": "Petrified Blood Gem (4)",
+"cat": "goods",
+"id": 1681
+},
+"1073743506": {
+"name": "Petrified Blood Gem (5)",
+"cat": "goods",
+"id": 1682
+},
+"1073743507": {
+"name": "Petrified Blood Gem (6)",
+"cat": "goods",
+"id": 1683
+},
+"1073743508": {
+"name": "Petrified Abyssal Blood Gem",
+"cat": "goods",
+"id": 1684
+},
+"1073743524": {
+"name": "Vermin",
+"cat": "goods",
+"id": 1700
+},
+"1073743824": {
+"name": "Augur of Ebrietas",
+"cat": "goods",
+"id": 2000
+},
+"1073743834": {
+"name": "A Call Beyond",
+"cat": "goods",
+"id": 2010
+},
+"1073743844": {
+"name": "Beast Roar",
+"cat": "goods",
+"id": 2020
+},
+"1073743854": {
+"name": "Lead Elixir",
+"cat": "goods",
+"id": 2030
+},
+"1073743874": {
+"name": "Choir Bell",
+"cat": "goods",
+"id": 2050
+},
+"1073743884": {
+"name": "Old Hunter Bone",
+"cat": "goods",
+"id": 2060
+},
+"1073743894": {
+"name": "Tiny Tonitrus",
+"cat": "goods",
+"id": 2070
+},
+"1073743904": {
+"name": "Executioner's Gloves",
+"cat": "goods",
+"id": 2080
+},
+"1073743914": {
+"name": "Shaman Bone Blade",
+"cat": "goods",
+"id": 2090
+},
+"1073743934": {
+"name": "Messenger's Gift",
+"cat": "goods",
+"id": 2110
+},
+"1073743944": {
+"name": "Blacksky Eye",
+"cat": "goods",
+"id": 2120
+},
+"1073743954": {
+"name": "Accursed Brew",
+"cat": "goods",
+"id": 2130
+},
+"1073743964": {
+"name": "Madaras Whistle",
+"cat": "goods",
+"id": 2140
+},
+"1073744824": {
+"name": "Blood Stone Shard",
+"cat": "goods",
+"id": 3000
+},
+"1073744834": {
+"name": "Twin Blood Stone Shards",
+"cat": "goods",
+"id": 3010
+},
+"1073744844": {
+"name": "Blood Stone Chunk",
+"cat": "goods",
+"id": 3020
+},
+"1073744854": {
+"name": "Blood Rock",
+"cat": "goods",
+"id": 3030
+},
+"1073745824": {
+"name": "Oedon Tomb Key",
+"cat": "goods",
+"id": 4000
+},
+"1073745825": {
+"name": "Gold Pendant",
+"cat": "goods",
+"id": 4001
+},
+"1073745826": {
+"name": "*",
+"cat": "goods",
+"id": 4002
+},
+"1073745827": {
+"name": "Cainhurst Summons",
+"cat": "goods",
+"id": 4003
+},
+"1073745828": {
+"name": "*",
+"cat": "goods",
+"id": 4004
+},
+"1073745829": {
+"name": "*",
+"cat": "goods",
+"id": 4005
+},
+"1073745830": {
+"name": "Orphanage Key",
+"cat": "goods",
+"id": 4006
+},
+"1073745831": {
+"name": "*",
+"cat": "goods",
+"id": 4007
+},
+"1073745832": {
+"name": "*",
+"cat": "goods",
+"id": 4008
+},
+"1073745833": {
+"name": "Iron Door Key",
+"cat": "goods",
+"id": 4009
+},
+"1073745834": {
+"name": "Upper Cathedral Key",
+"cat": "goods",
+"id": 4010
+},
+"1073745835": {
+"name": "Hunter Chief Emblem",
+"cat": "goods",
+"id": 4011
+},
+"1073745836": {
+"name": "Lecture Theatre Key",
+"cat": "goods",
+"id": 4012
+},
+"1073745837": {
+"name": "Lunarium Key",
+"cat": "goods",
+"id": 4013
+},
+"1073745838": {
+"name": "Laurence's Skull",
+"cat": "goods",
+"id": 4014
+},
+"1073745839": {
+"name": "Underground Cell Inner Chamber Key",
+"cat": "goods",
+"id": 4015
+},
+"1073745841": {
+"name": "Eye Pendant",
+"cat": "goods",
+"id": 4017
+},
+"1073745842": {
+"name": "Underground Cell Key",
+"cat": "goods",
+"id": 4018
+},
+"1073745843": {
+"name": "Balcony Key",
+"cat": "goods",
+"id": 4019
+},
+"1073745844": {
+"name": "Astral Clocktower Key",
+"cat": "goods",
+"id": 4020
+},
+"1073745845": {
+"name": "Celestial Dial",
+"cat": "goods",
+"id": 4021
+},
+"1073745926": {
+"name": "Workshop Haze Extractor",
+"cat": "goods",
+"id": 4102
+},
+"1073745927": {
+"name": "Blood Gem Workshop Tool",
+"cat": "goods",
+"id": 4103
+},
+"1073745928": {
+"name": "Rune Workshop Tool",
+"cat": "goods",
+"id": 4104
+},
+"1073745929": {
+"name": "Short Ritual Root Chalice",
+"cat": "goods",
+"id": 4105
+},
+"1073745934": {
+"name": "Saw Hunter Badge",
+"cat": "goods",
+"id": 4110
+},
+"1073745935": {
+"name": "Crow Hunter Badge",
+"cat": "goods",
+"id": 4111
+},
+"1073745936": {
+"name": "Powder Keg Hunter Badge",
+"cat": "goods",
+"id": 4112
+},
+"1073745937": {
+"name": "Old Hunter Badge",
+"cat": "goods",
+"id": 4113
+},
+"1073745938": {
+"name": "Sword Hunter Badge",
+"cat": "goods",
+"id": 4114
+},
+"1073745939": {
+"name": "Radiant Sword Hunter Badge",
+"cat": "goods",
+"id": 4115
+},
+"1073745940": {
+"name": "Wheel Hunter Badge",
+"cat": "goods",
+"id": 4116
+},
+"1073745941": {
+"name": "Cainhurst Badge",
+"cat": "goods",
+"id": 4117
+},
+"1073745942": {
+"name": "Spark Hunter Badge",
+"cat": "goods",
+"id": 4118
+},
+"1073745943": {
+"name": "Cosmic Eye Watcher Badge",
+"cat": "goods",
+"id": 4119
+},
+"1073745944": {
+"name": "Firing Hammer Badge",
+"cat": "goods",
+"id": 4120
+},
+"1073746124": {
+"name": "Small Hair Ornament",
+"cat": "goods",
+"id": 4300
+},
+"1073746125": {
+"name": "Tear Stone",
+"cat": "goods",
+"id": 4301
+},
+"1073746128": {
+"name": "Ring of Betrothal",
+"cat": "goods",
+"id": 4304
+},
+"1073746129": {
+"name": "Queenly Flesh",
+"cat": "goods",
+"id": 4305
+},
+"1073746130": {
+"name": "Red Jeweled Brooch",
+"cat": "goods",
+"id": 4306
+},
+"1073746132": {
+"name": "Unopened Summons",
+"cat": "goods",
+"id": 4308
+},
+"1073746134": {
+"name": "Tonsil Stone",
+"cat": "goods",
+"id": 4310
+},
+"1073746135": {
+"name": "Eye of a Blood-drunk Hunter",
+"cat": "goods",
+"id": 4311
+},
+"1073746136": {
+"name": "Old Hunter Bell",
+"cat": "goods",
+"id": 4312
+},
+"1073746144": {
+"name": "One Third of Umbilical Cord",
+"cat": "goods",
+"id": 4320
+},
+"1073746145": {
+"name": "One Third of Umbilical Cord",
+"cat": "goods",
+"id": 4321
+},
+"1073746146": {
+"name": "One Third of Umbilical Cord",
+"cat": "goods",
+"id": 4322
+},
+"1073746147": {
+"name": "One Third of Umbilical Cord",
+"cat": "goods",
+"id": 4323
+},
+"1073746154": {
+"name": "Yharnam Stone",
+"cat": "goods",
+"id": 4330
+},
+"1073746164": {
+"name": "Brain Fluid",
+"cat": "goods",
+"id": 4340
+},
+"1073746165": {
+"name": "Brain Fluid",
+"cat": "goods",
+"id": 4341
+},
+"1073746166": {
+"name": "Brain Fluid",
+"cat": "goods",
+"id": 4342
+},
+"1073746724": {
+"name": "Yharnam Messenger Hat",
+"cat": "goods",
+"id": 4900
+},
+"1073746725": {
+"name": "Worn Messenger Top Hat",
+"cat": "goods",
+"id": 4901
+},
+"1073746726": {
+"name": "Messenger Head Bandage",
+"cat": "goods",
+"id": 4902
+},
+"1073746727": {
+"name": "White Messenger Ribbon",
+"cat": "goods",
+"id": 4903
+},
+"1073746728": {
+"name": "Red Messenger Ribbon",
+"cat": "goods",
+"id": 4904
+},
+"1073746729": {
+"name": "Messenger Top Hat",
+"cat": "goods",
+"id": 4905
+},
+"1073746730": {
+"name": "Black Messenger Hat",
+"cat": "goods",
+"id": 4906
+},
+"1073746731": {
+"name": "Bloody Messenger Head Bandage",
+"cat": "goods",
+"id": 4907
+},
+"1073746732": {
+"name": "Messenger Urn Festival",
+"cat": "goods",
+"id": 4908
+},
+"1073747924": {
+"name": "Pthumeru Root Chalice",
+"cat": "goods",
+"id": 6100
+},
+"1073747933": {
+"name": "Pthumeru Chalice",
+"cat": "goods",
+"id": 6109
+},
+"1073748024": {
+"name": "Central Pthumeru Root Chalice",
+"cat": "goods",
+"id": 6200
+},
+"1073748033": {
+"name": "Central Pthumeru Chalice",
+"cat": "goods",
+"id": 6209
+},
+"1073748034": {
+"name": "Hintertomb Root Chalice",
+"cat": "goods",
+"id": 6210
+},
+"1073748043": {
+"name": "Hintertomb Chalice",
+"cat": "goods",
+"id": 6219
+},
+"1073748124": {
+"name": "Lower Pthumeru Root Chalice",
+"cat": "goods",
+"id": 6300
+},
+"1073748126": {
+"name": "Sinister Lower Pthumeru Root Chalice",
+"cat": "goods",
+"id": 6302
+},
+"1073748133": {
+"name": "Lower Pthumeru Chalice",
+"cat": "goods",
+"id": 6309
+},
+"1073748134": {
+"name": "Lower Hintertomb Root Chalice",
+"cat": "goods",
+"id": 6310
+},
+"1073748136": {
+"name": "Sinister Hintertomb Root Chalice",
+"cat": "goods",
+"id": 6312
+},
+"1073748143": {
+"name": "Lower Hintertomb Chalice",
+"cat": "goods",
+"id": 6319
+},
+"1073748225": {
+"name": "Cursed and Defiled Root Chalice",
+"cat": "goods",
+"id": 6401
+},
+"1073748233": {
+"name": "Defiled Chalice",
+"cat": "goods",
+"id": 6409
+},
+"1073748244": {
+"name": "Ailing Loran Root Chalice",
+"cat": "goods",
+"id": 6420
+},
+"1073748253": {
+"name": "Ailing Loran Chalice",
+"cat": "goods",
+"id": 6429
+},
+"1073748324": {
+"name": "Pthumeru Ihyll Root Chalice",
+"cat": "goods",
+"id": 6500
+},
+"1073748326": {
+"name": "Sinister Pthumeru Ihyll Root Chalice",
+"cat": "goods",
+"id": 6502
+},
+"1073748333": {
+"name": "Great Pthumeru Ihyll Chalice",
+"cat": "goods",
+"id": 6509
+},
+"1073748344": {
+"name": "Lower Ailing Loran Root Chalice",
+"cat": "goods",
+"id": 6520
+},
+"1073748346": {
+"name": "Sinister Lower Loran Root Chalice",
+"cat": "goods",
+"id": 6522
+},
+"1073748353": {
+"name": "Lower Loran Chalice",
+"cat": "goods",
+"id": 6529
+},
+"1073748354": {
+"name": "Isz Root Chalice",
+"cat": "goods",
+"id": 6530
+},
+"1073748356": {
+"name": "Sinister Isz Root Chalice",
+"cat": "goods",
+"id": 6532
+},
+"1073748363": {
+"name": "Great Isz Chalice",
+"cat": "goods",
+"id": 6539
+},
+"1073748824": {
+"name": "Ritual Blood (1)",
+"cat": "goods",
+"id": 7000
+},
+"1073748825": {
+"name": "Ritual Blood (2)",
+"cat": "goods",
+"id": 7001
+},
+"1073748826": {
+"name": "Ritual Blood (3)",
+"cat": "goods",
+"id": 7002
+},
+"1073748827": {
+"name": "Ritual Blood (4)",
+"cat": "goods",
+"id": 7003
+},
+"1073748828": {
+"name": "Ritual Blood (5)",
+"cat": "goods",
+"id": 7004
+},
+"1073748829": {
+"name": "Ritual Vestige (6)",
+"cat": "goods",
+"id": 7005
+},
+"1073748830": {
+"name": "Perfect Ritual Vestige",
+"cat": "goods",
+"id": 7006
+},
+"1073748834": {
+"name": "Coldblood Flowerbud (1)",
+"cat": "goods",
+"id": 7010
+},
+"1073748835": {
+"name": "Coldblood Flowerbud (2)",
+"cat": "goods",
+"id": 7011
+},
+"1073748836": {
+"name": "Coldblood Flowerbud",
+"cat": "goods",
+"id": 7012
+},
+"1073748837": {
+"name": "Coldblood Flower Bulb",
+"cat": "goods",
+"id": 7013
+},
+"1073748838": {
+"name": "Blooming Coldblood Flower",
+"cat": "goods",
+"id": 7014
+},
+"1073748839": {
+"name": "Coldblood Flower Bulb (6)",
+"cat": "goods",
+"id": 7015
+},
+"1073748840": {
+"name": "Blooming Coldblood Flower",
+"cat": "goods",
+"id": 7016
+},
+"1073748844": {
+"name": "Tomb Mold (1)",
+"cat": "goods",
+"id": 7020
+},
+"1073748845": {
+"name": "Tomb Mold (2)",
+"cat": "goods",
+"id": 7021
+},
+"1073748846": {
+"name": "Tomb Mold (3)",
+"cat": "goods",
+"id": 7022
+},
+"1073748847": {
+"name": "Tomb Mold (4)",
+"cat": "goods",
+"id": 7023
+},
+"1073748848": {
+"name": "Tomb Mold (5)",
+"cat": "goods",
+"id": 7024
+},
+"1073748849": {
+"name": "Tomb Mold Spore (6)",
+"cat": "goods",
+"id": 7025
+},
+"1073748850": {
+"name": "Soaring Tomb Mold",
+"cat": "goods",
+"id": 7026
+},
+"1073748874": {
+"name": "Arcane Haze",
+"cat": "goods",
+"id": 7050
+},
+"1073748924": {
+"name": "Pearl Slug",
+"cat": "goods",
+"id": 7100
+},
+"1073748925": {
+"name": "Hidden Incoagulable Blood",
+"cat": "goods",
+"id": 7101
+},
+"1073748926": {
+"name": "Cursed Incoagulable Blood",
+"cat": "goods",
+"id": 7102
+},
+"1073748934": {
+"name": "Red Jelly",
+"cat": "goods",
+"id": 7110
+},
+"1073748935": {
+"name": "Vermiculum (not needed)",
+"cat": "goods",
+"id": 7111
+},
+"1073748936": {
+"name": "Radiant Eelworm (not needed)",
+"cat": "goods",
+"id": 7112
+},
+"1073748944": {
+"name": "Sage's Wrist",
+"cat": "goods",
+"id": 7120
+},
+"1073748945": {
+"name": "Sage's Hair",
+"cat": "goods",
+"id": 7121
+},
+"1073748952": {
+"name": "*",
+"cat": "goods",
+"id": 7128
+},
+"1073748954": {
+"name": "Inflicted Organ",
+"cat": "goods",
+"id": 7130
+},
+"1073748955": {
+"name": "Yellow Backbone",
+"cat": "goods",
+"id": 7131
+},
+"1073748964": {
+"name": "Bastard of Loran",
+"cat": "goods",
+"id": 7140
+},
+"1073748974": {
+"name": "Bloodshot Eyeball",
+"cat": "goods",
+"id": 7150
+},
+"1073749024": {
+"name": "Living String",
+"cat": "goods",
+"id": 7200
+},
+"1073752724": {
+"name": "*",
+"cat": "goods",
+"id": 10900
+},
+"1073752734": {
+"name": "*",
+"cat": "goods",
+"id": 10910
+},
+"1073752824": {
+"name": "*",
+"cat": "goods",
+"id": 11000
+},
+"1073752924": {
+"name": "*",
+"cat": "goods",
+"id": 11100
+},
+"1073752925": {
+"name": "*",
+"cat": "goods",
+"id": 11101
+},
+"1073752934": {
+"name": "*",
+"cat": "goods",
+"id": 11110
+},
+"1073752944": {
+"name": "*",
+"cat": "goods",
+"id": 11120
+},
+"1073752954": {
+"name": "*",
+"cat": "goods",
+"id": 11130
+},
+"1073753024": {
+"name": "*",
+"cat": "goods",
+"id": 11200
+},
+"1073753034": {
+"name": "*",
+"cat": "goods",
+"id": 11210
+},
+"1073753044": {
+"name": "*",
+"cat": "goods",
+"id": 11220
+},
+"1073753054": {
+"name": "*",
+"cat": "goods",
+"id": 11230
+},
+"1073753064": {
+"name": "*",
+"cat": "goods",
+"id": 11240
+},
+"1073753074": {
+"name": "*",
+"cat": "goods",
+"id": 11250
+},
+"1073753084": {
+"name": "*",
+"cat": "goods",
+"id": 11260
+},
+"1073753094": {
+"name": "*",
+"cat": "goods",
+"id": 11270
+},
+"1073753124": {
+"name": "*",
+"cat": "goods",
+"id": 11300
+},
+"1073753134": {
+"name": "*",
+"cat": "goods",
+"id": 11310
+},
+"1073753144": {
+"name": "*",
+"cat": "goods",
+"id": 11320
+},
+"1073753154": {
+"name": "*",
+"cat": "goods",
+"id": 11330
+},
+"1073753824": {
+"name": "*",
+"cat": "goods",
+"id": 12000
+},
+"1073753834": {
+"name": "*",
+"cat": "goods",
+"id": 12010
+},
+"1073753844": {
+"name": "*",
+"cat": "goods",
+"id": 12020
+},
+"1073753854": {
+"name": "*",
+"cat": "goods",
+"id": 12030
+},
+"1073753874": {
+"name": "*",
+"cat": "goods",
+"id": 12050
+},
+"1073753884": {
+"name": "*",
+"cat": "goods",
+"id": 12060
+},
+"1073753894": {
+"name": "*",
+"cat": "goods",
+"id": 12070
+},
+"1073753904": {
+"name": "*",
+"cat": "goods",
+"id": 12080
+},
+"1073753914": {
+"name": "*",
+"cat": "goods",
+"id": 12090
+},
+"1073753934": {
+"name": "*",
+"cat": "goods",
+"id": 12110
+}
+}

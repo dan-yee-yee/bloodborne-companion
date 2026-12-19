@@ -1,0 +1,320 @@
+{
+ "source": "JamesCicada/bb-tools DestinationCatalog.cs (1.09). lamp_id = area*100000 + block*10000 + 2950 + index; packed_map = area<<24 | block<<16 (matches actor+0x3F8)",
+ "lamps": [
+  {
+   "name": "Hunter's Dream",
+   "lamp_id": 2102950,
+   "area": 21,
+   "block": 0,
+   "packed_map": "0x15000000"
+  },
+  {
+   "name": "Abandoned Old Workshop",
+   "lamp_id": 2112950,
+   "area": 21,
+   "block": 1,
+   "packed_map": "0x15010000"
+  },
+  {
+   "name": "Hemwick Charnel Lane",
+   "lamp_id": 2202950,
+   "area": 22,
+   "block": 0,
+   "packed_map": "0x16000000"
+  },
+  {
+   "name": "Witch's Abode",
+   "lamp_id": 2202951,
+   "area": 22,
+   "block": 0,
+   "packed_map": "0x16000000"
+  },
+  {
+   "name": "Old Yharnam",
+   "lamp_id": 2302950,
+   "area": 23,
+   "block": 0,
+   "packed_map": "0x17000000"
+  },
+  {
+   "name": "Church of the Good Chalice",
+   "lamp_id": 2302951,
+   "area": 23,
+   "block": 0,
+   "packed_map": "0x17000000"
+  },
+  {
+   "name": "Graveyard of the Darkbeast",
+   "lamp_id": 2302952,
+   "area": 23,
+   "block": 0,
+   "packed_map": "0x17000000"
+  },
+  {
+   "name": "Cathedral Ward",
+   "lamp_id": 2402950,
+   "area": 24,
+   "block": 0,
+   "packed_map": "0x18000000"
+  },
+  {
+   "name": "Grand Cathedral",
+   "lamp_id": 2402951,
+   "area": 24,
+   "block": 0,
+   "packed_map": "0x18000000"
+  },
+  {
+   "name": "1st Floor Sickroom",
+   "lamp_id": 2412950,
+   "area": 24,
+   "block": 1,
+   "packed_map": "0x18010000"
+  },
+  {
+   "name": "Central Yharnam",
+   "lamp_id": 2412951,
+   "area": 24,
+   "block": 1,
+   "packed_map": "0x18010000"
+  },
+  {
+   "name": "Great Bridge",
+   "lamp_id": 2412952,
+   "area": 24,
+   "block": 1,
+   "packed_map": "0x18010000"
+  },
+  {
+   "name": "Tomb of Oedon",
+   "lamp_id": 2412953,
+   "area": 24,
+   "block": 1,
+   "packed_map": "0x18010000"
+  },
+  {
+   "name": "Upper Cathedral Ward",
+   "lamp_id": 2422950,
+   "area": 24,
+   "block": 2,
+   "packed_map": "0x18020000"
+  },
+  {
+   "name": "Altar of Despair",
+   "lamp_id": 2422951,
+   "area": 24,
+   "block": 2,
+   "packed_map": "0x18020000"
+  },
+  {
+   "name": "Lumenflower Gardens",
+   "lamp_id": 2422952,
+   "area": 24,
+   "block": 2,
+   "packed_map": "0x18020000"
+  },
+  {
+   "name": "Forsaken Castle Cainhurst",
+   "lamp_id": 2502950,
+   "area": 25,
+   "block": 0,
+   "packed_map": "0x19000000"
+  },
+  {
+   "name": "Vileblood Queen's Chamber",
+   "lamp_id": 2502951,
+   "area": 25,
+   "block": 0,
+   "packed_map": "0x19000000"
+  },
+  {
+   "name": "Logarius' Seat",
+   "lamp_id": 2502952,
+   "area": 25,
+   "block": 0,
+   "packed_map": "0x19000000"
+  },
+  {
+   "name": "Nightmare of Mensis",
+   "lamp_id": 2602950,
+   "area": 26,
+   "block": 0,
+   "packed_map": "0x1a000000"
+  },
+  {
+   "name": "Wet Nurse's Lunarium",
+   "lamp_id": 2602951,
+   "area": 26,
+   "block": 0,
+   "packed_map": "0x1a000000"
+  },
+  {
+   "name": "Mergo's Loft: Middle",
+   "lamp_id": 2602952,
+   "area": 26,
+   "block": 0,
+   "packed_map": "0x1a000000"
+  },
+  {
+   "name": "Mergo's Loft: Base",
+   "lamp_id": 2602953,
+   "area": 26,
+   "block": 0,
+   "packed_map": "0x1a000000"
+  },
+  {
+   "name": "Forbidden Woods",
+   "lamp_id": 2702950,
+   "area": 27,
+   "block": 0,
+   "packed_map": "0x1b000000"
+  },
+  {
+   "name": "Forbidden Grave",
+   "lamp_id": 2702951,
+   "area": 27,
+   "block": 0,
+   "packed_map": "0x1b000000"
+  },
+  {
+   "name": "Yahar'gul, Unseen Village",
+   "lamp_id": 2802950,
+   "area": 28,
+   "block": 0,
+   "packed_map": "0x1c000000"
+  },
+  {
+   "name": "Advent Plaza",
+   "lamp_id": 2802951,
+   "area": 28,
+   "block": 0,
+   "packed_map": "0x1c000000"
+  },
+  {
+   "name": "Hypogean Gaol",
+   "lamp_id": 2802952,
+   "area": 28,
+   "block": 0,
+   "packed_map": "0x1c000000"
+  },
+  {
+   "name": "Yahar'gul Chapel",
+   "lamp_id": 2802953,
+   "area": 28,
+   "block": 0,
+   "packed_map": "0x1c000000"
+  },
+  {
+   "name": "Byrgenwerth",
+   "lamp_id": 3202950,
+   "area": 32,
+   "block": 0,
+   "packed_map": "0x20000000"
+  },
+  {
+   "name": "Lecture Building",
+   "lamp_id": 3202951,
+   "area": 32,
+   "block": 0,
+   "packed_map": "0x20000000"
+  },
+  {
+   "name": "Moonside Lake",
+   "lamp_id": 3202952,
+   "area": 32,
+   "block": 0,
+   "packed_map": "0x20000000"
+  },
+  {
+   "name": "Lecture Building 2nd Floor",
+   "lamp_id": 3202953,
+   "area": 32,
+   "block": 0,
+   "packed_map": "0x20000000"
+  },
+  {
+   "name": "Nightmare Frontier",
+   "lamp_id": 3302950,
+   "area": 33,
+   "block": 0,
+   "packed_map": "0x21000000"
+  },
+  {
+   "name": "Amygdala's Chamber",
+   "lamp_id": 3302951,
+   "area": 33,
+   "block": 0,
+   "packed_map": "0x21000000"
+  },
+  {
+   "name": "[DLC] Hunter's Nightmare",
+   "lamp_id": 3402950,
+   "area": 34,
+   "block": 0,
+   "packed_map": "0x22000000"
+  },
+  {
+   "name": "[DLC] Nightmare Church",
+   "lamp_id": 3402951,
+   "area": 34,
+   "block": 0,
+   "packed_map": "0x22000000"
+  },
+  {
+   "name": "[DLC] Underground Corpse Pile",
+   "lamp_id": 3402952,
+   "area": 34,
+   "block": 0,
+   "packed_map": "0x22000000"
+  },
+  {
+   "name": "[DLC] Nightmare Grand Cathedral",
+   "lamp_id": 3402953,
+   "area": 34,
+   "block": 0,
+   "packed_map": "0x22000000"
+  },
+  {
+   "name": "[DLC] Research Hall",
+   "lamp_id": 3502950,
+   "area": 35,
+   "block": 0,
+   "packed_map": "0x23000000"
+  },
+  {
+   "name": "[DLC] Lumenwood Garden",
+   "lamp_id": 3502951,
+   "area": 35,
+   "block": 0,
+   "packed_map": "0x23000000"
+  },
+  {
+   "name": "[DLC] Astral Clocktower",
+   "lamp_id": 3502952,
+   "area": 35,
+   "block": 0,
+   "packed_map": "0x23000000"
+  },
+  {
+   "name": "[DLC] Fishing Hamlet",
+   "lamp_id": 3602950,
+   "area": 36,
+   "block": 0,
+   "packed_map": "0x24000000"
+  },
+  {
+   "name": "[DLC] Lighthouse Hut",
+   "lamp_id": 3602951,
+   "area": 36,
+   "block": 0,
+   "packed_map": "0x24000000"
+  },
+  {
+   "name": "[DLC] Coast",
+   "lamp_id": 3602952,
+   "area": 36,
+   "block": 0,
+   "packed_map": "0x24000000"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "afflicted-beggar",
+  "name": "Afflicted Beggar",
+  "aliases": [
+    "beggar",
+    "afflicted beggar",
+    "suspicious beggar",
+    "beast beggar",
+    "abhorrent beast"
+  ],
+  "category": "npc",
+  "giver": "Beggar eating corpses on a roof in the Forbidden Woods",
+  "summary": "A man-eating beast in human shape. In the chapel he kills everyone; the clinic or your weapon is the safe answer.",
+  "reward": [
+    "Beast Blood Pellets",
+    "Caryll rune when killed",
+    "Beast Blood Pellet x2 (clinic)"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m27 12700700-12700720, m24_00 12400610-12400629; talks 270317, 240317, 240338.",
+  "failure_rules": [
+    "NEVER send him to Oedon Chapel: after each reload he kills one of the people there.",
+    "Attack him and he turns into a very strong beast.",
+    "At the blood moon he leaves the woods."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Talk to him in the Forbidden Woods",
+      "area": "Forbidden Woods",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "text": "In the middle of the Forbidden Woods he sits among corpses on a roof near the windmill. Talk to him.",
+      "goal": {
+        "place": "Afflicted beggar (roof in the Forbidden Woods)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -296.9,
+          -89.9,
+          297.4
+        ],
+        "source": "MSB character 2700755 (talk 270317)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Meet him (talk, or fight)",
+          "any_flag": [
+            "beggar_gift_cocktail",
+            "beggar_state_beast_woods",
+            "beggar_state_to_chapel",
+            "beggar_state_chapel",
+            "beggar_state_chapel_beast",
+            "beggar_state_to_clinic",
+            "beggar_state_clinic",
+            "beggar_state_dead_woods",
+            "beggar_state_dead_chapel"
+          ]
+        }
+      ],
+      "missed": {
+        "any_flag": [
+          "beggar_state_satisfied"
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "name": "Deal with him",
+      "area": "Forbidden Woods",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "beggar_state_satisfied"
+        ]
+      },
+      "text": "Send him to Iosefka's clinic for a reward, or kill him. You can only offer a refuge you know: talk to the Oedon Chapel Dweller first (chapel), or to the voice at Iosefka's clinic door after Father Gascoigne (clinic).",
+      "goal": {
+        "place": "Afflicted beggar (roof in the Forbidden Woods)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -296.9,
+          -89.9,
+          297.4
+        ],
+        "source": "MSB character 2700755 (talk 270317)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Send him to the clinic or kill him",
+          "any_flag": [
+            "beggar_state_to_clinic",
+            "beggar_state_clinic",
+            "beggar_state_dead_woods",
+            "beggar_state_dead_chapel"
+          ]
+        },
+        {
+          "id": "s2.b",
+          "text": "In the clinic: Beast Blood Pellet x2 at the clinic door",
+          "flag": "clinic_reward_beggar",
+          "optional": true
+        },
+        {
+          "id": "s2.c",
+          "text": "Killed: take his Caryll rune",
+          "flag": "beggar_rune_looted",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "beggar_state_satisfied"
+      ],
+      "text": "He is gone (the blood moon came, or he killed everyone in the chapel)"
+    }
+  ],
+  "_note_flags": "Where his kills are counted: 72400934 narrow-minded man, 72400935 old woman, 72400936 Adella, 72400937 Chapel Dweller, 72400938 Arianna."
+}

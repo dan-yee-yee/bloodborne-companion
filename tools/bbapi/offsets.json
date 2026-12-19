@@ -1,0 +1,16 @@
+{
+  "_note": "status: verified = confirmed in our process; guess = unconfirmed. Offsets relative to the image base unless stated.",
+  "fingerprint": {"offset": "0x18C2D00", "bytes": "554889E54156534889FB4C8D3567BBC703", "status": "verified"},
+  "world_ptr": {"offset": "0x553E878", "status": "verified"},
+  "actor_from_world": {"offset": "0x60", "status": "verified"},
+  "chardata_ptr": {"offset": "0x553B130", "then_add": "0x8", "status": "verified"},
+  "actor": {"modules": "0x3B0", "packed_map": "0x3F8", "type": "0x78", "team": "0x88", "status": "modules/packed_map verified; type/team verified to read (values below are a guess)"},
+  "charlist": {"ptr": "0x553B098", "first": "0x8", "last": "0x10", "status": "verified 2026-11-23: 43 actors read in Central Yharnam, entry 0 = player"},
+  "enemy_rule": {"player_team": 19, "hostile_team": 23, "hostile_type": 5, "boss_max_hp": 3000, "status": "GUESS from live read (player 0/19, mobs 5/23, 3015-hp boss-like 7/23, 999/9999-hp dummies 5/26 and 5/22); not yet matched to a screenshot. actor+0x3F8 is 0 for non-player actors: same-map is by distance only"},
+  "modules": {"component": "0x20", "transform": "0x68", "status": "verified"},
+  "transform": {"yaw": "0x1D4", "pos": "0x1E0", "status": "verified"},
+  "component": {"hp": "0xF8", "max_hp": "0xFC", "stamina": "0x134", "max_stamina": "0x138", "status": "verified"},
+  "chardata": {"vigor": "0x40", "endurance": "0x48", "strength": "0x58", "skill": "0x60", "bloodtinge": "0x68", "arcane": "0x70", "level": "0x90", "echoes": "0x94", "status": "stats verified; level offset from community only"},
+  "camera": {"manager": "0x553E860", "frame": "0x2830", "right": "0x10", "up": "0x20", "forward": "0x30", "pos": "0x40", "fov": "0x50", "status": "verified 2026-12-10 (instance 1, Cainhurst): [image+manager]+frame -> rendered camera frame (bb-tools ShoulderCamera/FreeCamera layout). forward = unit xyz at +0x30; world heading atan2(fz,fx) matched cam->player direction, changed with rx= stick, and a ly=0 walk moved along it (1.071 vs 1.073 rad). Pitch not seen in the basis (forward y ~0): unverified"},
+  "heading": {"forward": "cos(yaw),sin(yaw) in (x,z)", "right_turn": "yaw increases", "vertical_axis": "y", "status": "verified by walking (forward and strafe-right tests)"}
+}

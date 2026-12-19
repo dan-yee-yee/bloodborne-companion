@@ -1,0 +1,214 @@
+{
+  "id": "arianna",
+  "name": "Arianna, Woman of Pleasure",
+  "aliases": [
+    "arianna",
+    "arianna's blood",
+    "woman of pleasure",
+    "prostitute"
+  ],
+  "category": "npc",
+  "giver": "Arianna (window in Cathedral Ward)",
+  "summary": "Send her to Oedon Chapel, take her blood, and keep her alive until after Micolash: her child carries an umbilical cord.",
+  "reward": [
+    "Blood of Arianna",
+    "Curtsy gesture",
+    "One Third of Umbilical Cord",
+    "Arianna's Shoes"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m24_00 12400520-12400524, 12400900, 12400629; m24_01 12410830-12410836; talks 240218, 240318, 240335, 240336, 241318.",
+  "failure_rules": [
+    "Send her somewhere before the blood moon (Rom), or she no longer answers.",
+    "Adella kills her if you keep taking Arianna's blood while Adella is in the chapel. Take Adella's blood too, or do not bring Adella.",
+    "The afflicted beggar kills everyone in the chapel: never send him there.",
+    "Sent to the clinic she is lost: no cord."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Talk to Arianna at her window",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "arianna_state_too_late"
+        ]
+      },
+      "text": "A window with a red lamp in the lanes west of the Cathedral Ward lamp. She only opens up after you have beaten a boss beyond Father Gascoigne (wiki). You can only offer a refuge you know: talk to the Oedon Chapel Dweller first (chapel), or to the voice at Iosefka's clinic door after Father Gascoigne (clinic).",
+      "goal": {
+        "place": "Arianna's window (Cathedral Ward)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -125.5,
+          -9.8,
+          143.5
+        ],
+        "source": "MSB character 2400752 (talk 240218)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to her",
+          "flag": "arianna_talk_window"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Send her to Oedon Chapel",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "arianna_state_too_late"
+        ]
+      },
+      "text": "Tell her about Oedon Chapel (safe, and needed for the cord). She then sits in the chapel beside the Cathedral Ward lamp.",
+      "goal": {
+        "place": "Arianna's window (Cathedral Ward)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          -125.5,
+          -9.8,
+          143.5
+        ],
+        "source": "MSB character 2400752 (talk 240218)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Send her to Oedon Chapel (or the clinic)",
+          "any_flag": [
+            "arianna_sent_chapel",
+            "arianna_sent_clinic",
+            "arianna_state_to_chapel",
+            "arianna_state_chapel",
+            "arianna_state_chapel_moon",
+            "arianna_state_pregnant",
+            "arianna_state_birth",
+            "arianna_state_birth_mad",
+            "arianna_state_to_clinic",
+            "arianna_state_clinic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Take her blood in the chapel",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "optional": true,
+      "missed": {
+        "any_flag": [
+          "arianna_state_killed",
+          "arianna_state_killed_by_adella",
+          "arianna_state_killed_by_beggar",
+          "arianna_state_too_late",
+          "arianna_state_to_clinic",
+          "arianna_state_clinic",
+          "arianna_state_chapel_moon",
+          "arianna_state_pregnant",
+          "arianna_state_birth",
+          "arianna_state_birth_mad"
+        ]
+      },
+      "text": "Talk to her in the chapel and accept her blood. Come back later for more, and refuse nothing to get the Curtsy gesture.",
+      "goal": {
+        "place": "Arianna (chair in Oedon Chapel)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          10.1,
+          -9.1,
+          103.5
+        ],
+        "source": "MSB character 2400750 (talk 240318)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Receive Blood of Arianna",
+          "flag": "arianna_blood_taken"
+        },
+        {
+          "id": "s3.b",
+          "text": "Curtsy gesture",
+          "flag": "arianna_gesture_curtsy",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Find Arianna's child after Micolash",
+      "area": "Central Yharnam",
+      "missable": true,
+      "text": "She falls ill after the blood moon and is pregnant after The One Reborn. After Micolash dies she is gone from her chair: go down the passage by the chapel into the sewer toward the Tomb of Oedon, where she sits crying. Kill the small creature beside her and take the cord.",
+      "goal": {
+        "place": "Arianna's child (sewer below Oedon Chapel)",
+        "map": "m24_01_00_00",
+        "packed_map": "0x18010000",
+        "pos": [
+          18.8,
+          -30.0,
+          108.7
+        ],
+        "source": "MSB character 2410771",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s4.a",
+          "text": "Defeat Micolash",
+          "flag": "boss_micolash"
+        },
+        {
+          "id": "s4.b",
+          "text": "Kill the child and take One Third of Umbilical Cord",
+          "flag": "arianna_cord_looted"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "arianna_state_killed"
+      ],
+      "text": "Arianna was killed in the chapel"
+    },
+    {
+      "any_flag": [
+        "arianna_state_killed_by_adella"
+      ],
+      "text": "Adella killed Arianna out of jealousy"
+    },
+    {
+      "any_flag": [
+        "arianna_state_killed_by_beggar"
+      ],
+      "text": "The afflicted beggar killed Arianna in the chapel"
+    },
+    {
+      "any_flag": [
+        "arianna_state_too_late"
+      ],
+      "text": "The blood moon came before you sent Arianna to safety"
+    },
+    {
+      "any_flag": [
+        "arianna_state_to_clinic",
+        "arianna_state_clinic"
+      ],
+      "text": "Arianna was sent to the clinic: she is lost and there is no cord"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "adella",
+  "name": "Adella the Nun",
+  "aliases": [
+    "adella",
+    "nun",
+    "nun adella",
+    "blood saint",
+    "blood of adella"
+  ],
+  "category": "npc",
+  "giver": "Adella (cell in the Hypogean Gaol)",
+  "summary": "A captive nun of the Healing Church. Wear Church attire, send her to Oedon Chapel and take her blood, but mind her jealousy of Arianna.",
+  "reward": [
+    "Blood of Adella",
+    "Church Bow gesture",
+    "Madman's Knowledge"
+  ],
+  "source": "Quest logic: Fextralife wiki, checked against and corrected by the game's own scripts. Events m28 12800901-12800911, m24_00 12400900-12400903; talks 280322, 240322, 240334, 240339, 240340. The attire check is in talk 280322 (IsEquipmentIDEquipped, chest pieces).",
+  "failure_rules": [
+    "Free her before the blood moon (Rom). To reach the Hypogean Gaol earlier, let a Snatcher (the big man with a sack) kill you after the Blood-starved Beast.",
+    "She only trusts you while you wear Church attire (for example the Black or White Church set).",
+    "If you take Arianna's blood again and again, jealous Adella kills Arianna.",
+    "The afflicted beggar kills her if he is in the chapel."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Gain her trust in the Hypogean Gaol",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "adella_state_too_late",
+          "adella_state_killed_gaol",
+          "adella_state_dead_gaol"
+        ]
+      },
+      "text": "From the Hypogean Gaol lamp go to the cell with the praying nun. Put on a piece of Healing Church chest attire and talk to her.",
+      "goal": {
+        "place": "Adella (cell in the Hypogean Gaol)",
+        "map": "m28_00_00_00",
+        "packed_map": "0x1c000000",
+        "pos": [
+          272.8,
+          -126.4,
+          -69.7
+        ],
+        "source": "MSB character 2800670 (talk 280322)",
+        "warp_lamp": "Hypogean Gaol"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Talk to her wearing Church attire",
+          "flag": "adella_talk_gaol"
+        },
+        {
+          "id": "s1.b",
+          "text": "Receive Madman's Knowledge",
+          "flag": "adella_gift_madman",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Send her to Oedon Chapel",
+      "area": "Yahar'gul, Unseen Village",
+      "missable": true,
+      "deadline": "before the blood moon (Rom)",
+      "missed": {
+        "any_flag": [
+          "adella_state_too_late",
+          "adella_state_killed_gaol",
+          "adella_state_dead_gaol"
+        ]
+      },
+      "text": "You can only offer a refuge you know: talk to the Oedon Chapel Dweller first (chapel), or to the voice at Iosefka's clinic door after Father Gascoigne (clinic). Tell her about Oedon Chapel.",
+      "goal": {
+        "place": "Adella (cell in the Hypogean Gaol)",
+        "map": "m28_00_00_00",
+        "packed_map": "0x1c000000",
+        "pos": [
+          272.8,
+          -126.4,
+          -69.7
+        ],
+        "source": "MSB character 2800670 (talk 280322)",
+        "warp_lamp": "Hypogean Gaol"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Send her to a refuge",
+          "any_flag": [
+            "adella_sent_first",
+            "adella_sent_second",
+            "adella_state_to_chapel",
+            "adella_state_to_clinic",
+            "adella_state_chapel",
+            "adella_state_jealous",
+            "adella_state_killed_arianna",
+            "adella_state_mad",
+            "adella_state_mad_killer",
+            "adella_state_clinic",
+            "adella_state_killed",
+            "adella_state_killed_mad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Take her blood in the chapel",
+      "area": "Cathedral Ward",
+      "missable": true,
+      "missed": {
+        "any_flag": [
+          "adella_state_killed",
+          "adella_state_killed_mad",
+          "adella_state_killed_by_beggar",
+          "adella_state_clinic",
+          "adella_state_to_clinic"
+        ]
+      },
+      "text": "Talk to her in the chapel and accept her blood.",
+      "goal": {
+        "place": "Adella (Oedon Chapel)",
+        "map": "m24_00_00_00",
+        "packed_map": "0x18000000",
+        "pos": [
+          3.8,
+          -11.0,
+          115.5
+        ],
+        "source": "MSB character 2400770 (talk 240322)",
+        "warp_lamp": "Cathedral Ward"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Receive Blood of Adella",
+          "flag": "adella_blood_taken"
+        },
+        {
+          "id": "s3.b",
+          "text": "'Church Bow' gesture",
+          "any_flag": [
+            "adella_gesture_church_bow",
+            "adella_gesture_church_bow_mad"
+          ],
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "adella_state_killed_gaol"
+      ],
+      "text": "Adella was killed in the gaol"
+    },
+    {
+      "any_flag": [
+        "adella_state_too_late",
+        "adella_state_dead_gaol"
+      ],
+      "text": "Adella stayed in the gaol past the blood moon"
+    },
+    {
+      "any_flag": [
+        "adella_state_clinic",
+        "adella_state_to_clinic"
+      ],
+      "text": "Adella was sent to the clinic and is lost"
+    },
+    {
+      "any_flag": [
+        "adella_state_killed_by_beggar"
+      ],
+      "text": "The afflicted beggar killed Adella"
+    },
+    {
+      "any_flag": [
+        "adella_state_killed",
+        "adella_state_killed_mad"
+      ],
+      "text": "Adella was killed in the chapel"
+    }
+  ]
+}

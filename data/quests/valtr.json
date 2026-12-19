@@ -1,0 +1,131 @@
+{
+  "id": "valtr",
+  "name": "Valtr and the League",
+  "aliases": [
+    "valtr",
+    "league",
+    "the league",
+    "vermin",
+    "league staff",
+    "impurity",
+    "beast eater"
+  ],
+  "category": "dlc",
+  "giver": "Valtr, Master of the League (Forbidden Woods)",
+  "summary": "Join the League, crush vermin and take over as its master.",
+  "reward": [
+    "Impurity covenant rune",
+    "League Staff and League Oath gesture",
+    "Master's Iron Helm"
+  ],
+  "source": "Quest logic: Fextralife wiki (The Old Hunters pages), checked against and corrected by the game's own scripts. Talk 270503; events m27 12700901-12700908, common 6780-6816. The League came with the DLC patch; its leader is placed only in the DLC map layer of the Forbidden Woods.",
+  "failure_rules": [
+    "Do not attack him: he turns hostile and the questline ends.",
+    "Vermin drop from enemies in other players' worlds or from the NPC invaders near each League helper (wiki). They only appear while the Impurity rune is equipped."
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "name": "Join the League",
+      "area": "Forbidden Woods",
+      "missable": false,
+      "text": "The hut next to the first Forbidden Woods lamp; the inside door is the shortcut you open from the other side. Talk to Valtr and agree to join.",
+      "goal": {
+        "place": "Valtr (hut beside the first Forbidden Woods lamp)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -203.5,
+          -75.7,
+          265.4
+        ],
+        "source": "MSB character 2700912 in the DLC map layer m27_00_00_01 (talk 270503)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s1.a",
+          "text": "Join: Impurity rune",
+          "flag": "dlc_league_joined"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Crush your first vermin",
+      "area": "Forbidden Woods",
+      "missable": false,
+      "text": "Equip the Impurity rune, collect a Vermin and crush it (use it from the inventory). Return to Valtr for the staff and the gesture.",
+      "goal": {
+        "place": "Valtr (hut beside the first Forbidden Woods lamp)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -203.5,
+          -75.7,
+          265.4
+        ],
+        "source": "MSB character 2700912 in the DLC map layer m27_00_00_01 (talk 270503)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s2.a",
+          "text": "Receive the League Staff",
+          "flag": "dlc_league_staff"
+        },
+        {
+          "id": "s2.b",
+          "text": "'League Oath' gesture",
+          "flag": "dlc_gesture_league_oath",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Become the master",
+      "area": "Forbidden Woods",
+      "missable": false,
+      "text": "Crush five vermin, talk to Valtr, go to the Hunter's Dream and come back. He is gone and his helmet stands on the floor. Take it. An invader waits outside.",
+      "goal": {
+        "place": "Valtr (hut beside the first Forbidden Woods lamp)",
+        "map": "m27_00_00_00",
+        "packed_map": "0x1b000000",
+        "pos": [
+          -203.5,
+          -75.7,
+          265.4
+        ],
+        "source": "MSB character 2700912 in the DLC map layer m27_00_00_01 (talk 270503)",
+        "warp_lamp": "Forbidden Woods"
+      },
+      "substeps": [
+        {
+          "id": "s3.a",
+          "text": "Talk to him after five vermin",
+          "flag": "dlc_valtr_last_talk"
+        },
+        {
+          "id": "s3.b",
+          "text": "Take the Master's Iron Helm",
+          "flag": "dlc_masters_helm"
+        }
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "any_flag": [
+        "dlc_valtr_killed"
+      ],
+      "text": "Valtr was killed"
+    },
+    {
+      "any_flag": [
+        "dlc_valtr_hostile"
+      ],
+      "text": "Valtr turned hostile"
+    }
+  ]
+}

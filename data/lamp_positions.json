@@ -1,0 +1,1906 @@
+{
+ "source": "game files: MSB spawn_points (entity_id = ReturnPointParam ReturnPointEntityID), region translate",
+ "count": 100,
+ "lamps": [
+  {
+   "entity_id": 2102950,
+   "name": "Hunter's Dream",
+   "event": "復活イベント00",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102951,
+   "name": null,
+   "event": "復活イベント01",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102952,
+   "name": null,
+   "event": "復活イベント02",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102953,
+   "name": null,
+   "event": "復活イベント03",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102954,
+   "name": null,
+   "event": "復活イベント04",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102955,
+   "name": null,
+   "event": "復活イベント05",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102956,
+   "name": null,
+   "event": "復活イベント06",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102957,
+   "name": null,
+   "event": "復活イベント07",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102958,
+   "name": null,
+   "event": "復活イベント08",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102959,
+   "name": null,
+   "event": "復活イベント09",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102960,
+   "name": null,
+   "event": "復活イベント10",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102961,
+   "name": null,
+   "event": "復活イベント11",
+   "region": "Event_復活ポイント11_拠点で死亡したときのリスタート地点",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2102962,
+   "name": null,
+   "event": "復活イベント12",
+   "region": "Event_復活ポイント12_初回死亡ポリ劇後",
+   "map": "m21_00_00_00",
+   "packed_map": "0x15000000",
+   "area": "Hunter's Dream",
+   "pos": [
+    -9.2,
+    -6.77,
+    -19.4
+   ],
+   "return_area_block": [
+    21,
+    0
+   ],
+   "is_regist_dead_return": 0
+  },
+  {
+   "entity_id": 2112950,
+   "name": "Abandoned Old Workshop",
+   "event": "Event_復活イベント00",
+   "region": "Event_復活ポイント00",
+   "map": "m21_01_00_00",
+   "packed_map": "0x15010000",
+   "area": "Abandoned Old Workshop",
+   "pos": [
+    129.8,
+    -19.96,
+    140.89
+   ],
+   "return_area_block": [
+    21,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2202950,
+   "name": "Hemwick Charnel Lane",
+   "event": "Event_復活イベント01",
+   "region": "Event_復帰ポイント01_入口",
+   "map": "m22_00_00_00",
+   "packed_map": "0x16000000",
+   "area": "Hemwick Charnel Lane",
+   "pos": [
+    -172.0,
+    -22.05,
+    485.5
+   ],
+   "return_area_block": [
+    22,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2202951,
+   "name": "Witch's Abode",
+   "event": "Event_復活イベント02",
+   "region": "Event_復帰ポイント02_ボス部屋",
+   "map": "m22_00_00_00",
+   "packed_map": "0x16000000",
+   "area": "Hemwick Charnel Lane",
+   "pos": [
+    -336.3,
+    2.5,
+    733.0
+   ],
+   "return_area_block": [
+    22,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302950,
+   "name": "Old Yharnam",
+   "event": "復活イベント00",
+   "region": "復活ポイント00",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    126.4,
+    -65.25,
+    36.0
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302950,
+   "name": "Old Yharnam",
+   "event": "復活イベント00",
+   "region": "復活ポイント00",
+   "map": "m23_00_00_01",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    126.4,
+    -65.25,
+    36.0
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302951,
+   "name": "Church of the Good Chalice",
+   "event": "復活イベント02",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    -139.98,
+    -126.75,
+    57.36
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302951,
+   "name": "Church of the Good Chalice",
+   "event": "復活イベント02",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m23_00_00_01",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    -139.98,
+    -126.75,
+    57.36
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302952,
+   "name": "Graveyard of the Darkbeast",
+   "event": "復活イベント03",
+   "region": "復活ポイント03_ボス部屋_嵐獣骨",
+   "map": "m23_00_00_00",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    115.25,
+    -120.8,
+    -66.5
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2302952,
+   "name": "Graveyard of the Darkbeast",
+   "event": "復活イベント03",
+   "region": "復活ポイント03_ボス部屋_嵐獣骨",
+   "map": "m23_00_00_01",
+   "packed_map": "0x17000000",
+   "area": "Old Yharnam",
+   "pos": [
+    115.25,
+    -120.8,
+    -66.5
+   ],
+   "return_area_block": [
+    23,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2402950,
+   "name": "Cathedral Ward",
+   "event": "復活イベント01",
+   "region": "復活ポイント01_スタート地点",
+   "map": "m24_00_00_00",
+   "packed_map": "0x18000000",
+   "area": "Cathedral Ward",
+   "pos": [
+    17.58,
+    -9.5,
+    102.65
+   ],
+   "return_area_block": [
+    24,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2402950,
+   "name": "Cathedral Ward",
+   "event": "復活イベント01",
+   "region": "復活ポイント01_スタート地点",
+   "map": "m24_00_00_01",
+   "packed_map": "0x18000000",
+   "area": "Cathedral Ward",
+   "pos": [
+    17.58,
+    -9.5,
+    102.65
+   ],
+   "return_area_block": [
+    24,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2402951,
+   "name": "Grand Cathedral",
+   "event": "復活イベント02",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m24_00_00_00",
+   "packed_map": "0x18000000",
+   "area": "Cathedral Ward",
+   "pos": [
+    67.85,
+    35.71,
+    339.75
+   ],
+   "return_area_block": [
+    24,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2402951,
+   "name": "Grand Cathedral",
+   "event": "復活イベント02",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m24_00_00_01",
+   "packed_map": "0x18000000",
+   "area": "Cathedral Ward",
+   "pos": [
+    67.85,
+    35.71,
+    339.75
+   ],
+   "return_area_block": [
+    24,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412950,
+   "name": "1st Floor Sickroom",
+   "event": "復活イベント00_聖堂街B診療所",
+   "region": "復活ポイント00_診療所",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -199.74,
+    -50.76,
+    179.42
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412950,
+   "name": "1st Floor Sickroom",
+   "event": "復活イベント00_聖堂街B診療所",
+   "region": "復活ポイント00_診療所",
+   "map": "m24_01_00_01",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -199.74,
+    -50.76,
+    179.42
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412950,
+   "name": "1st Floor Sickroom",
+   "event": "復活イベント00_聖堂街B診療所",
+   "region": "復活ポイント00_診療所",
+   "map": "m24_01_00_11",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -199.74,
+    -50.76,
+    179.42
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412951,
+   "name": "Central Yharnam",
+   "event": "復活イベント01_聖堂街B旧スタート地点",
+   "region": "復活ポイント01_はしごの上",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -193.4,
+    -28.65,
+    68.5
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412951,
+   "name": "Central Yharnam",
+   "event": "復活イベント01_聖堂街B旧スタート地点",
+   "region": "復活ポイント01_はしごの上",
+   "map": "m24_01_00_01",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -193.4,
+    -28.65,
+    68.5
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412951,
+   "name": "Central Yharnam",
+   "event": "復活イベント01_聖堂街B旧スタート地点",
+   "region": "復活ポイント01_はしごの上",
+   "map": "m24_01_00_11",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -193.4,
+    -28.65,
+    68.5
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412952,
+   "name": "Great Bridge",
+   "event": "復活イベント02_ボス部屋_教区長",
+   "region": "復活ポイント02_教区長",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -124.8,
+    -26.88,
+    64.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412952,
+   "name": "Great Bridge",
+   "event": "復活イベント02_ボス部屋_教区長",
+   "region": "復活ポイント02_教区長",
+   "map": "m24_01_00_01",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -124.8,
+    -26.88,
+    64.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412952,
+   "name": "Great Bridge",
+   "event": "復活イベント02_ボス部屋_教区長",
+   "region": "復活ポイント02_教区長",
+   "map": "m24_01_00_11",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -124.8,
+    -26.88,
+    64.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412953,
+   "name": "Tomb of Oedon",
+   "event": "復活イベント03_ボス部屋_ガスコイン神父",
+   "region": "復活ポイント03_ボス部屋_ガスコイン神父",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -36.85,
+    -40.75,
+    84.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412953,
+   "name": "Tomb of Oedon",
+   "event": "復活イベント03_ボス部屋_ガスコイン神父",
+   "region": "復活ポイント03_ボス部屋_ガスコイン神父",
+   "map": "m24_01_00_01",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -36.85,
+    -40.75,
+    84.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412953,
+   "name": "Tomb of Oedon",
+   "event": "復活イベント03_ボス部屋_ガスコイン神父",
+   "region": "復活ポイント03_ボス部屋_ガスコイン神父",
+   "map": "m24_01_00_11",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -36.85,
+    -40.75,
+    84.3
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412959,
+   "name": null,
+   "event": "復活イベント09_スタート地点（PG参照）",
+   "region": "復活ポイント_PG参照",
+   "map": "m24_01_00_00",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -195.6,
+    -40.53,
+    220.33
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412959,
+   "name": null,
+   "event": "復活イベント09_スタート地点（PG参照）",
+   "region": "復活ポイント_PG参照",
+   "map": "m24_01_00_01",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -195.6,
+    -40.53,
+    220.33
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2412959,
+   "name": null,
+   "event": "復活イベント09_スタート地点（PG参照）",
+   "region": "復活ポイント_PG参照",
+   "map": "m24_01_00_11",
+   "packed_map": "0x18010000",
+   "area": "Central Yharnam",
+   "pos": [
+    -195.6,
+    -40.53,
+    220.33
+   ],
+   "return_area_block": [
+    24,
+    1
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422950,
+   "name": "Upper Cathedral Ward",
+   "event": "復活イベント00",
+   "region": "復活ポイント00",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    -24.64,
+    40.79,
+    250.26
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422950,
+   "name": "Upper Cathedral Ward",
+   "event": "復活イベント00",
+   "region": "復活ポイント00",
+   "map": "m24_02_00_01",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    -24.64,
+    40.79,
+    250.26
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422951,
+   "name": "Altar of Despair",
+   "event": "復活イベント01",
+   "region": "復活ポイント01",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    114.86,
+    4.43,
+    425.02
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422951,
+   "name": "Altar of Despair",
+   "event": "復活イベント01",
+   "region": "復活ポイント01",
+   "map": "m24_02_00_01",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    114.86,
+    4.43,
+    425.02
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422952,
+   "name": "Lumenflower Gardens",
+   "event": "復活イベント02",
+   "region": "復活ポイント02",
+   "map": "m24_02_00_00",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    45.28,
+    51.39,
+    300.37
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2422952,
+   "name": "Lumenflower Gardens",
+   "event": "復活イベント02",
+   "region": "復活ポイント02",
+   "map": "m24_02_00_01",
+   "packed_map": "0x18020000",
+   "area": "Upper Cathedral Ward",
+   "pos": [
+    45.28,
+    51.39,
+    300.37
+   ],
+   "return_area_block": [
+    24,
+    2
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2502950,
+   "name": "Forsaken Castle Cainhurst",
+   "event": "古城スタート地点_復活イベント",
+   "region": "復活ポイント_古城スタート地点",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "area": "Forsaken Castle Cainhurst",
+   "pos": [
+    -4.55,
+    33.87,
+    -187.96
+   ],
+   "return_area_block": [
+    25,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2502951,
+   "name": "Vileblood Queen's Chamber",
+   "event": "古城女王の間_復活イベント",
+   "region": "復活ポイント_古城女王の間",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "area": "Forsaken Castle Cainhurst",
+   "pos": [
+    122.45,
+    129.2,
+    -454.97
+   ],
+   "return_area_block": [
+    25,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2502952,
+   "name": "Logarius' Seat",
+   "event": "古城ボス部屋_復活イベント",
+   "region": "復活ポイント_古城ボス部屋",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "area": "Forsaken Castle Cainhurst",
+   "pos": [
+    47.83,
+    111.87,
+    -350.42
+   ],
+   "return_area_block": [
+    25,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2502959,
+   "name": null,
+   "event": "馬車ワープ_復活イベント",
+   "region": "馬車ワープポイント_初期地点（ポイント）",
+   "map": "m25_00_00_00",
+   "packed_map": "0x19000000",
+   "area": "Forsaken Castle Cainhurst",
+   "pos": [
+    -23.5,
+    19.37,
+    -126.5
+   ],
+   "return_area_block": [
+    25,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2602950,
+   "name": "Nightmare of Mensis",
+   "event": "復活イベント_トラップロード橋の手前",
+   "region": "復活ポイント_トラップロード橋の手前",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "area": null,
+   "pos": [
+    -56.79,
+    974.05,
+    18.92
+   ],
+   "return_area_block": [
+    26,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2602951,
+   "name": "Wet Nurse's Lunarium",
+   "event": "復活イベント_トラップロードボス部屋（死と闇レッサー）",
+   "region": "復活ポイント_トラップロードボス部屋（死と闇レッサー）",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "area": null,
+   "pos": [
+    140.72,
+    1124.31,
+    -37.98
+   ],
+   "return_area_block": [
+    26,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2602952,
+   "name": "Mergo's Loft: Middle",
+   "event": "復活イベント_トラップロードボス部屋（悪夢の主）",
+   "region": "復活ポイント_トラップロードボス部屋（悪夢の主）",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "area": null,
+   "pos": [
+    136.69,
+    1061.26,
+    -14.86
+   ],
+   "return_area_block": [
+    26,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2602953,
+   "name": "Mergo's Loft: Base",
+   "event": "復活イベント_第一SCエレベーター前",
+   "region": "復活ポイント_第一SCエレベーター前",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "area": null,
+   "pos": [
+    84.58,
+    986.69,
+    -0.37
+   ],
+   "return_area_block": [
+    26,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2602959,
+   "name": null,
+   "event": "復活イベント_悪夢教室からのワープ先",
+   "region": "復活ポイント_悪夢教室からのワープ先",
+   "map": "m26_00_00_00",
+   "packed_map": "0x1a000000",
+   "area": null,
+   "pos": [
+    -185.3,
+    930.68,
+    -32.3
+   ],
+   "return_area_block": [
+    26,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2702950,
+   "name": "Forbidden Woods",
+   "event": "死亡時復活イベント00",
+   "region": "復活ポイント01_石像前",
+   "map": "m27_00_00_00",
+   "packed_map": "0x1b000000",
+   "area": null,
+   "pos": [
+    -190.12,
+    -76.29,
+    252.22
+   ],
+   "return_area_block": [
+    27,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2702950,
+   "name": "Forbidden Woods",
+   "event": "死亡時復活イベント00",
+   "region": "復活ポイント01_石像前",
+   "map": "m27_00_00_01",
+   "packed_map": "0x1b000000",
+   "area": null,
+   "pos": [
+    -190.12,
+    -76.29,
+    252.22
+   ],
+   "return_area_block": [
+    27,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2702951,
+   "name": "Forbidden Grave",
+   "event": "死亡時復活イベント01",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m27_00_00_00",
+   "packed_map": "0x1b000000",
+   "area": null,
+   "pos": [
+    -334.92,
+    -186.54,
+    479.0
+   ],
+   "return_area_block": [
+    27,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2702951,
+   "name": "Forbidden Grave",
+   "event": "死亡時復活イベント01",
+   "region": "復活ポイント02_ボス部屋",
+   "map": "m27_00_00_01",
+   "packed_map": "0x1b000000",
+   "area": null,
+   "pos": [
+    -334.92,
+    -186.54,
+    479.0
+   ],
+   "return_area_block": [
+    27,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802950,
+   "name": "Yahar'gul, Unseen Village",
+   "event": "Event_復活イベント00",
+   "region": "Event_復活ポイント00",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    257.4,
+    -51.41,
+    69.9
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802950,
+   "name": "Yahar'gul, Unseen Village",
+   "event": "Event_復活イベント00",
+   "region": "Event_復活ポイント00",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    257.4,
+    -51.41,
+    69.9
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802951,
+   "name": "Advent Plaza",
+   "event": "Event_復活イベント01",
+   "region": "Event_復活ポイント01",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    418.8,
+    -123.66,
+    -253.4
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802951,
+   "name": "Advent Plaza",
+   "event": "Event_復活イベント01",
+   "region": "Event_復活ポイント01",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    418.8,
+    -123.66,
+    -253.4
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802952,
+   "name": "Hypogean Gaol",
+   "event": "Event_復活イベント02",
+   "region": "Event_復活ポイント02",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    219.64,
+    -97.7,
+    -78.88
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802952,
+   "name": "Hypogean Gaol",
+   "event": "Event_復活イベント02",
+   "region": "Event_復活ポイント02",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    219.64,
+    -97.7,
+    -78.88
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802953,
+   "name": "Yahar'gul Chapel",
+   "event": "Event_復活イベント03",
+   "region": "Event_復活ポイント03",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    260.44,
+    -88.04,
+    -55.59
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802953,
+   "name": "Yahar'gul Chapel",
+   "event": "Event_復活イベント03",
+   "region": "Event_復活ポイント03",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    260.44,
+    -88.04,
+    -55.59
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802958,
+   "name": null,
+   "event": "Event_復活イベント08_大学クリア後",
+   "region": "Event_大学クリア後のワープ先",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    203.24,
+    -28.34,
+    150.16
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802958,
+   "name": null,
+   "event": "Event_復活イベント08_大学クリア後",
+   "region": "Event_大学クリア後のワープ先",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    203.24,
+    -28.34,
+    150.16
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802959,
+   "name": null,
+   "event": "Event_復活イベント09_地下牢",
+   "region": "Event_復活ポイント地下牢",
+   "map": "m28_00_00_00",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    256.0,
+    -114.47,
+    -66.1
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 2802959,
+   "name": null,
+   "event": "Event_復活イベント09_地下牢",
+   "region": "Event_復活ポイント地下牢",
+   "map": "m28_00_00_01",
+   "packed_map": "0x1c000000",
+   "area": null,
+   "pos": [
+    256.0,
+    -114.47,
+    -66.1
+   ],
+   "return_area_block": [
+    28,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202950,
+   "name": "Byrgenwerth",
+   "event": "Event_復活イベント00",
+   "region": "Event_復活ポイント00_スタート",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -400.47,
+    -180.84,
+    414.6
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202950,
+   "name": "Byrgenwerth",
+   "event": "Event_復活イベント00",
+   "region": "Event_復活ポイント00_スタート",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -400.47,
+    -180.84,
+    414.6
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202951,
+   "name": "Lecture Building",
+   "event": "Event_復活イベント01",
+   "region": "Event_復活ポイント01_悪夢校舎1F",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -472.37,
+    -185.25,
+    594.9
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202951,
+   "name": "Lecture Building",
+   "event": "Event_復活イベント01",
+   "region": "Event_復活ポイント01_悪夢校舎1F",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -472.37,
+    -185.25,
+    594.9
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202952,
+   "name": "Moonside Lake",
+   "event": "Event_復活イベント02",
+   "region": "Event_復活ポイント02_白痴の蜘蛛",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -508.98,
+    -271.24,
+    371.03
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202952,
+   "name": "Moonside Lake",
+   "event": "Event_復活イベント02",
+   "region": "Event_復活ポイント02_白痴の蜘蛛",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -508.98,
+    -271.24,
+    371.03
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202953,
+   "name": "Lecture Building 2nd Floor",
+   "event": "Event_復活イベント03",
+   "region": "Event_復活ポイント03_悪夢校舎2F",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -444.22,
+    -177.25,
+    514.19
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202953,
+   "name": "Lecture Building 2nd Floor",
+   "event": "Event_復活イベント03",
+   "region": "Event_復活ポイント03_悪夢校舎2F",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -444.22,
+    -177.25,
+    514.19
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202958,
+   "name": null,
+   "event": "Event_復活イベント09_なり邪後からのワープ先",
+   "region": "Event_復活ポイント09_邪神投げからのワープ先",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -477.37,
+    -185.25,
+    592.3
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202958,
+   "name": null,
+   "event": "Event_復活イベント09_なり邪後からのワープ先",
+   "region": "Event_復活ポイント09_邪神投げからのワープ先",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -477.37,
+    -185.25,
+    592.3
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202959,
+   "name": null,
+   "event": "Event_復活イベント08_邪神投げからのワープ先",
+   "region": "Event_復活ポイント08_なり邪後からのワープ先",
+   "map": "m32_00_00_00",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -448.07,
+    -177.25,
+    512.8
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3202959,
+   "name": null,
+   "event": "Event_復活イベント08_邪神投げからのワープ先",
+   "region": "Event_復活ポイント08_なり邪後からのワープ先",
+   "map": "m32_00_00_01",
+   "packed_map": "0x20000000",
+   "area": "Byrgenwerth / Lecture Building",
+   "pos": [
+    -448.07,
+    -177.25,
+    512.8
+   ],
+   "return_area_block": [
+    32,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3302950,
+   "name": "Nightmare Frontier",
+   "event": "Event_復帰ポイント00_スタート地点",
+   "region": "Event_復帰ポイント00_スタート地点",
+   "map": "m33_00_00_00",
+   "packed_map": "0x21000000",
+   "area": "Nightmare Frontier",
+   "pos": [
+    0.35,
+    1500.0,
+    0.0
+   ],
+   "return_area_block": [
+    33,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3302951,
+   "name": "Amygdala's Chamber",
+   "event": "Event_復帰ポイント01_ボス部屋",
+   "region": "Event_復帰ポイント01_ボス部屋",
+   "map": "m33_00_00_00",
+   "packed_map": "0x21000000",
+   "area": "Nightmare Frontier",
+   "pos": [
+    -104.65,
+    1462.3,
+    -42.65
+   ],
+   "return_area_block": [
+    33,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3302959,
+   "name": null,
+   "event": "Event_復帰ポイント03",
+   "region": "Event_復帰ポイント03",
+   "map": "m33_00_00_00",
+   "packed_map": "0x21000000",
+   "area": "Nightmare Frontier",
+   "pos": [
+    0.35,
+    1500.0,
+    0.0
+   ],
+   "return_area_block": [
+    33,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402950,
+   "name": "[DLC] Hunter's Nightmare",
+   "event": "復活イベント00聖堂街Dスタート地点",
+   "region": "復活ポイント00スタート地点",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -481.68,
+    1490.49,
+    -497.73
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402951,
+   "name": "[DLC] Nightmare Church",
+   "event": "復活イベント01聖堂街D中間地点",
+   "region": "復活ポイント01中間地点",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -434.08,
+    1503.18,
+    -594.52
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402952,
+   "name": "[DLC] Underground Corpse Pile",
+   "event": "復活イベント02聖堂街Dボス部屋(ルドウイーク)",
+   "region": "復活ポイント02ボス部屋(ルドウイーク)",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -406.81,
+    1503.79,
+    -743.0
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402953,
+   "name": "[DLC] Nightmare Grand Cathedral",
+   "event": "復活イベント03聖堂街Dボス部屋(教区長Ω)",
+   "region": "復活ポイント03ボス部屋(教区長Ω)",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -433.09,
+    1535.71,
+    -261.57
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402955,
+   "name": null,
+   "event": "復活イベント05TGS版専用",
+   "region": "復活ポイント05TGS版専用",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -349.05,
+    1493.09,
+    -540.37
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402958,
+   "name": null,
+   "event": "復活イベント08聖堂街Aからワープしてきたとき2",
+   "region": "復活ポイント09聖堂街Aからのワープ先",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -476.9,
+    1490.49,
+    -500.52
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3402959,
+   "name": null,
+   "event": "復活イベント09聖堂街Aからワープしてきたとき",
+   "region": "復活ポイント09聖堂街Aからのワープ先",
+   "map": "m34_00_00_00",
+   "packed_map": "0x22000000",
+   "area": "Hunter's Nightmare",
+   "pos": [
+    -476.9,
+    1490.49,
+    -500.52
+   ],
+   "return_area_block": [
+    34,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3502950,
+   "name": "[DLC] Research Hall",
+   "event": "復活ポイントイベント00時計塔スタート地点",
+   "region": "復活ポイント00スタート地点",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "area": "Research Hall",
+   "pos": [
+    -318.67,
+    1553.02,
+    -824.22
+   ],
+   "return_area_block": [
+    35,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3502951,
+   "name": "[DLC] Lumenwood Garden",
+   "event": "復活ポイントイベント01前座ボス部屋",
+   "region": "復活ポイント01前座ボス部屋",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "area": "Research Hall",
+   "pos": [
+    -432.15,
+    1592.89,
+    -824.37
+   ],
+   "return_area_block": [
+    35,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3502952,
+   "name": "[DLC] Astral Clocktower",
+   "event": "復活ポイントイベント02時計塔ボス部屋",
+   "region": "復活ポイント02ボス部屋",
+   "map": "m35_00_00_00",
+   "packed_map": "0x23000000",
+   "area": "Research Hall",
+   "pos": [
+    -454.88,
+    1595.57,
+    -824.44
+   ],
+   "return_area_block": [
+    35,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3602950,
+   "name": "[DLC] Fishing Hamlet",
+   "event": "復活イベント00漁村スタート地点",
+   "region": "復活ポイント00スタート地点",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "area": "Fishing Hamlet",
+   "pos": [
+    -619.2,
+    1594.66,
+    -817.2
+   ],
+   "return_area_block": [
+    36,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3602951,
+   "name": "[DLC] Lighthouse Hut",
+   "event": "復活ポイント01漁村中間地点",
+   "region": "復活ポイント01中間地点",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "area": "Fishing Hamlet",
+   "pos": [
+    -645.2,
+    1614.6,
+    -867.2
+   ],
+   "return_area_block": [
+    36,
+    0
+   ],
+   "is_regist_dead_return": 1
+  },
+  {
+   "entity_id": 3602952,
+   "name": "[DLC] Coast",
+   "event": "復活ポイント02漁村ボス部屋",
+   "region": "復活ポイント02ボス部屋",
+   "map": "m36_00_00_00",
+   "packed_map": "0x24000000",
+   "area": "Fishing Hamlet",
+   "pos": [
+    -695.2,
+    1577.28,
+    -943.2
+   ],
+   "return_area_block": [
+    36,
+    0
+   ],
+   "is_regist_dead_return": 1
+  }
+ ]
+}

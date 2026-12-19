@@ -1,0 +1,173 @@
+{
+ "source": "JamesCicada/bb-tools BossDestinations.cs: standpoints in the same x,y,z/yaw/packed-map frame as actor+0x3F8 and transform+0x1E0 (verified: our start street 0x18010000 at -179,-44,70 is near Cleric Beast)",
+ "bosses": [
+  {
+   "name": "Cleric Beast",
+   "packed_map": "0x18010000",
+   "x": -155.167533,
+   "y": -26.87,
+   "z": 34.383928,
+   "yaw": -2.326873
+  },
+  {
+   "name": "Father Gascoigne",
+   "packed_map": "0x18010000",
+   "x": -50.90374,
+   "y": -40.67,
+   "z": 70.099589,
+   "yaw": -2.34677
+  },
+  {
+   "name": "Blood-starved Beast",
+   "packed_map": "0x17000000",
+   "x": -86.885996,
+   "y": -126.29,
+   "z": 12.871555,
+   "yaw": 2.265874
+  },
+  {
+   "name": "Vicar Amelia",
+   "packed_map": "0x18000000",
+   "x": 51.01,
+   "y": 35.86,
+   "z": 310.703975,
+   "yaw": -2.617994
+  },
+  {
+   "name": "The Witch of Hemwick",
+   "packed_map": "0x16000000",
+   "x": -329.75,
+   "y": 2.616,
+   "z": 697.21,
+   "yaw": 3.141593
+  },
+  {
+   "name": "Darkbeast Paarl",
+   "packed_map": "0x17000000",
+   "x": 136.36106,
+   "y": -119.68,
+   "z": -86.170749,
+   "yaw": 1.980949
+  },
+  {
+   "name": "Shadow of Yharnam",
+   "packed_map": "0x1b000000",
+   "x": -322.218626,
+   "y": -185.718,
+   "z": 495.102829,
+   "yaw": 0.781541
+  },
+  {
+   "name": "Rom, the Vacuous Spider",
+   "packed_map": "0x20000000",
+   "x": -451.934307,
+   "y": -174.88,
+   "z": 392.99202,
+   "yaw": 1.22173
+  },
+  {
+   "name": "The One Reborn",
+   "packed_map": "0x1c000000",
+   "x": 380.459893,
+   "y": -122.34,
+   "z": -214.875893,
+   "yaw": -0.785398
+  },
+  {
+   "name": "Martyr Logarius",
+   "packed_map": "0x19000000",
+   "x": 33.356424,
+   "y": 112.47,
+   "z": -329.740848,
+   "yaw": -0.610865
+  },
+  {
+   "name": "Amygdala",
+   "packed_map": "0x21000000",
+   "x": -46.255816,
+   "y": 1462.003,
+   "z": -69.415607,
+   "yaw": 1.954769
+  },
+  {
+   "name": "Celestial Emissary",
+   "packed_map": "0x18020000",
+   "x": -6.336025,
+   "y": 55.486,
+   "z": 293.91,
+   "yaw": -1.047198
+  },
+  {
+   "name": "Ebrietas, Daughter of the Cosmos",
+   "packed_map": "0x18020000",
+   "x": 93.511242,
+   "y": 4.35,
+   "z": 386.127581,
+   "yaw": -2.630927
+  },
+  {
+   "name": "Micolash, Host of the Nightmare",
+   "packed_map": "0x1a000000",
+   "x": 144.877,
+   "y": 1033.097,
+   "z": -14.742,
+   "yaw": -1.570796
+  },
+  {
+   "name": "Gehrman / Moon Presence",
+   "packed_map": "0x15000000",
+   "x": 12.167805,
+   "y": -9.828,
+   "z": -36.448844,
+   "yaw": -1.48353
+  },
+  {
+   "name": "Mergo's Wet Nurse",
+   "packed_map": "0x1a000000",
+   "x": 121.14,
+   "y": 1125.334,
+   "z": -37.839,
+   "yaw": -1.570796
+  },
+  {
+   "name": "[DLC] Ludwig, the Holy Blade",
+   "packed_map": "0x22000000",
+   "x": -407.93,
+   "y": 1503.95,
+   "z": -715.45,
+   "yaw": 0.0
+  },
+  {
+   "name": "[DLC] Living Failures",
+   "packed_map": "0x23000000",
+   "x": -377.54,
+   "y": 1593.05,
+   "z": -824.55,
+   "yaw": 1.570796
+  },
+  {
+   "name": "[DLC] Lady Maria",
+   "packed_map": "0x23000000",
+   "x": -451.0,
+   "y": 1595.66,
+   "z": -824.41,
+   "yaw": 1.570796
+  },
+  {
+   "name": "[DLC] Laurence, the First Vicar",
+   "packed_map": "0x22000000",
+   "x": -451.4,
+   "y": 1535.86,
+   "z": -293.556025,
+   "yaw": -2.617994
+  },
+  {
+   "name": "[DLC] Orphan of Kos",
+   "packed_map": "0x24000000",
+   "x": -700.2,
+   "y": 1580.65,
+   "z": -905.2,
+   "yaw": 0.0
+  }
+ ]
+}
